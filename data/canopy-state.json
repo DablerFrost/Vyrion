@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-11-28T08:31:28.042Z",
+    "generatedAt": "2026-11-28T20:37:13.212Z",
     "layersLoaded": 3,
     "layersTotal": 4,
     "layerStatus": {
@@ -13,20 +13,19 @@
   },
   "synthesis": {
     "hazardSummary": {
-      "totalEvents": 51,
+      "totalEvents": 50,
       "categories": {
-        "Wildfires": 27,
-        "Sea and Lake Ice": 11,
-        "Severe Storms": 1
+        "Wildfires": 24,
+        "Sea and Lake Ice": 11
       },
-      "seismicCount": 12,
+      "seismicCount": 15,
       "maxMagnitude": 6.8
     },
     "atmosphericSummary": {
       "referencePointCount": 6,
-      "avgTemperature_2m": 5.57,
-      "minTemperature_2m": -22.4,
-      "maxTemperature_2m": 27.4
+      "avgTemperature_2m": null,
+      "minTemperature_2m": null,
+      "maxTemperature_2m": null
     },
     "planetaryHealth": {
       "conscienceAvailable": false,
@@ -40,19 +39,19 @@
     },
     "shield": {
       "meta": {
-        "generated": "2026-11-28T07:36:07.775Z",
+        "generated": "2026-11-28T19:56:18.660Z",
         "generated_date": "2026-11-28",
         "script_version": "1.1",
         "window_days": 14,
         "window_start": "2026-11-14",
         "window_end": "2026-11-28",
-        "runtime_ms": 261,
+        "runtime_ms": 383,
         "seismic_live": true,
         "eonet_live": true
       },
       "threat": {
         "level": "CRITICAL",
-        "score": 15.4
+        "score": 16.9
       },
       "seismic": {
         "events": [
@@ -63,6 +62,14 @@
             "time": "2026-11-21T09:42:09.120Z",
             "depth_km": 132.1,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij"
+          },
+          {
+            "id": "us6000ue3p",
+            "magnitude": 6.7,
+            "place": "62 km NNW of Yelizovo, Russia",
+            "time": "2026-11-28T13:15:07.475Z",
+            "depth_km": 191,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"
           },
           {
             "id": "us6000ucfm",
@@ -169,6 +176,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc4v"
           },
           {
+            "id": "us6000ue4w",
+            "magnitude": 5.5,
+            "place": "189 km N of Hicks Bay, New Zealand",
+            "time": "2026-11-28T17:10:04.081Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w"
+          },
+          {
             "id": "us6000udm8",
             "magnitude": 5.5,
             "place": "204 km S of Taliwang, Indonesia",
@@ -199,14 +214,6 @@
             "time": "2026-11-15T05:15:02.697Z",
             "depth_km": 469.9,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyca"
-          },
-          {
-            "id": "us7000ty84",
-            "magnitude": 5.5,
-            "place": "northern Mid-Atlantic Ridge",
-            "time": "2026-11-14T09:26:13.032Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty84"
           },
           {
             "id": "us6000ucx6",
@@ -311,6 +318,14 @@
             "time": "2026-11-18T00:46:31.418Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyw6"
+          },
+          {
+            "id": "us6000ue52",
+            "magnitude": 5.2,
+            "place": "169 km N of Hicks Bay, New Zealand",
+            "time": "2026-11-28T17:38:14.430Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue52"
           },
           {
             "id": "us6000ue1h",
@@ -479,6 +494,14 @@
             "time": "2026-11-15T15:41:14.978Z",
             "depth_km": 487.4,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyf4"
+          },
+          {
+            "id": "ci41581136",
+            "magnitude": 5,
+            "place": "5 km SW of Manhattan Beach, CA",
+            "time": "2026-11-28T17:30:29.730Z",
+            "depth_km": 12.8,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
           },
           {
             "id": "us6000udua",
@@ -785,22 +808,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyga"
           },
           {
-            "id": "us7000ty9l",
-            "magnitude": 4.9,
-            "place": "7 km SE of Tagbina, Philippines",
-            "time": "2026-11-14T16:04:22.205Z",
-            "depth_km": 154.1,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty9l"
-          },
-          {
-            "id": "us7000ty90",
-            "magnitude": 4.9,
-            "place": "south of the Kermadec Islands",
-            "time": "2026-11-14T13:17:20.799Z",
-            "depth_km": 12,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty90"
-          },
-          {
             "id": "us6000ue1a",
             "magnitude": 4.8,
             "place": "167 km N of Hicks Bay, New Zealand",
@@ -943,6 +950,14 @@
             "time": "2026-11-15T22:38:18.982Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tygk"
+          },
+          {
+            "id": "us6000ue3f",
+            "magnitude": 4.7,
+            "place": "46 km S of Tobelo, Indonesia",
+            "time": "2026-11-28T11:07:21.794Z",
+            "depth_km": 161.1,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3f"
           },
           {
             "id": "us6000ue1d",
@@ -1121,12 +1136,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyay"
           },
           {
-            "id": "us7000ty9z",
-            "magnitude": 4.7,
-            "place": "24 km S of Yacuiba, Bolivia",
-            "time": "2026-11-14T18:04:01.078Z",
-            "depth_km": 506.3,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty9z"
+            "id": "us6000ue32",
+            "magnitude": 4.6,
+            "place": "132 km E of Neiafu, Tonga",
+            "time": "2026-11-28T09:16:40.051Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue32"
           },
           {
             "id": "us6000ue1k",
@@ -1297,20 +1312,28 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tybx"
           },
           {
-            "id": "us7000ty9v",
-            "magnitude": 4.6,
-            "place": "96 km SSE of Pondaguitan, Philippines",
-            "time": "2026-11-14T16:56:39.533Z",
-            "depth_km": 65.4,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty9v"
+            "id": "ci41581512",
+            "magnitude": 4.5,
+            "place": "6 km WSW of Manhattan Beach, CA",
+            "time": "2026-11-28T19:41:21.230Z",
+            "depth_km": 12.2,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512"
           },
           {
-            "id": "us7000ty9n",
-            "magnitude": 4.6,
-            "place": "62 km WNW of San Antonio de los Cobres, Argentina",
-            "time": "2026-11-14T16:36:19.635Z",
-            "depth_km": 197.6,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty9n"
+            "id": "us6000ue69",
+            "magnitude": 4.5,
+            "place": "Bonin Islands, Japan region",
+            "time": "2026-11-28T19:25:35.317Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue69"
+          },
+          {
+            "id": "us6000ue2z",
+            "magnitude": 4.5,
+            "place": "154 km WSW of Banda Aceh, Indonesia",
+            "time": "2026-11-28T08:30:38.530Z",
+            "depth_km": 33.9,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue2z"
           },
           {
             "id": "us6000ue0a",
@@ -1511,19 +1534,11 @@
             "time": "2026-11-14T21:24:20.159Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyan"
-          },
-          {
-            "id": "us7000ty8u",
-            "magnitude": 4.5,
-            "place": "137 km SE of Petropavlovsk-Kamchatsky, Russia",
-            "time": "2026-11-14T12:28:00.653Z",
-            "depth_km": 17.4,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty8u"
           }
         ],
-        "count_total": 183,
-        "count_m55_plus": 19,
-        "count_m60_plus": 6,
+        "count_total": 185,
+        "count_m55_plus": 20,
+        "count_m60_plus": 7,
         "count_m70_plus": 0,
         "count_m80_plus": 0,
         "largest": {
@@ -1537,7 +1552,7 @@
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
-        "retrieved": "2026-11-28T07:36:07.737Z"
+        "retrieved": "2026-11-28T19:56:18.454Z"
       },
       "wildfire": {
         "events": [
@@ -1659,15 +1674,54 @@
     "atlas": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-11-28T08:05:29.875Z",
+        "generatedAt": "2026-11-28T20:17:50.149Z",
         "sourcesResolved": 3,
         "sourcesTotal": 6
       },
       "layers": {
         "seismic": {
-          "count": 12,
+          "count": 15,
           "maxMagnitude": 6.8,
           "events": [
+            {
+              "id": "ci41581512",
+              "magnitude": 4.5,
+              "place": "6 km WSW of Manhattan Beach, CA",
+              "time": "2026-11-28T19:41:21.230Z",
+              "coordinates": [
+                -118.46716,
+                33.861,
+                12.17
+              ],
+              "tsunami": true,
+              "significance": 792
+            },
+            {
+              "id": "ci41581136",
+              "magnitude": 5.01,
+              "place": "5 km SW of Manhattan Beach, CA",
+              "time": "2026-11-28T17:30:29.730Z",
+              "coordinates": [
+                -118.45983,
+                33.85717,
+                12.82
+              ],
+              "tsunami": true,
+              "significance": 946
+            },
+            {
+              "id": "us6000ue3p",
+              "magnitude": 6.7,
+              "place": "62 km NNW of Yelizovo, Russia",
+              "time": "2026-11-28T13:15:07.475Z",
+              "coordinates": [
+                157.9928,
+                53.7048,
+                191
+              ],
+              "tsunami": true,
+              "significance": 691
+            },
             {
               "id": "aka2026xnvqjt",
               "magnitude": 4,
@@ -1692,7 +1746,7 @@
                 44.6
               ],
               "tsunami": false,
-              "significance": 636
+              "significance": 637
             },
             {
               "id": "us6000ud6h",
@@ -1827,11 +1881,10 @@
           ]
         },
         "hazards": {
-          "totalActive": 39,
+          "totalActive": 35,
           "byCategory": {
-            "Wildfires": 27,
-            "Sea and Lake Ice": 11,
-            "Severe Storms": 1
+            "Wildfires": 24,
+            "Sea and Lake Ice": 11
           },
           "events": [
             {
@@ -1886,11 +1939,11 @@
               "geometry": {
                 "magnitudeValue": 112,
                 "magnitudeUnit": "NM^2",
-                "date": "2026-11-20T00:00:00Z",
+                "date": "2026-11-26T00:00:00Z",
                 "type": "Point",
                 "coordinates": [
-                  -23.48,
-                  -57.66
+                  -23.21,
+                  -58.69
                 ]
               }
             },
@@ -1906,11 +1959,11 @@
               "geometry": {
                 "magnitudeValue": 54,
                 "magnitudeUnit": "NM^2",
-                "date": "2026-11-20T00:00:00Z",
+                "date": "2026-11-26T00:00:00Z",
                 "type": "Point",
                 "coordinates": [
-                  -41.04,
-                  -57.08
+                  -40.36,
+                  -57.8
                 ]
               }
             },
@@ -2051,26 +2104,6 @@
                 "coordinates": [
                   -111.578139,
                   35.050444
-                ]
-              }
-            },
-            {
-              "id": "EONET_26463",
-              "title": "Tropical Cyclone Xavier",
-              "categories": [
-                "Severe Storms"
-              ],
-              "sources": [
-                "JTWC"
-              ],
-              "geometry": {
-                "magnitudeValue": 30,
-                "magnitudeUnit": "kts",
-                "date": "2026-11-23T00:00:00Z",
-                "type": "Point",
-                "coordinates": [
-                  -168.8,
-                  -11.8
                 ]
               }
             },
@@ -2434,6 +2467,26 @@
                   -65.32
                 ]
               }
+            },
+            {
+              "id": "EONET_6320",
+              "title": "Iceberg A81",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 700,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-26T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -35.52,
+                  -53.85
+                ]
+              }
             }
           ]
         },
@@ -2443,55 +2496,37 @@
               "name": "Arctic",
               "lat": 80,
               "lon": 0,
-              "temperature_2m": -1.1,
-              "surface_pressure": 1007.4,
-              "wind_speed_10m": 7.94,
-              "relative_humidity_2m": 97
+              "error": "fetch_failed"
             },
             {
               "name": "North Atlantic",
               "lat": 50,
               "lon": -30,
-              "temperature_2m": 8.7,
-              "surface_pressure": 1003.7,
-              "wind_speed_10m": 12.79,
-              "relative_humidity_2m": 73
+              "error": "fetch_failed"
             },
             {
               "name": "Tropics West",
               "lat": 5,
               "lon": -60,
-              "temperature_2m": 20,
-              "surface_pressure": 912.6,
-              "wind_speed_10m": 2.63,
-              "relative_humidity_2m": 96
+              "error": "fetch_failed"
             },
             {
               "name": "Tropics East",
               "lat": 5,
               "lon": 100,
-              "temperature_2m": 27.4,
-              "surface_pressure": 1011.3,
-              "wind_speed_10m": 2.97,
-              "relative_humidity_2m": 83
+              "error": "fetch_failed"
             },
             {
               "name": "Southern Ocean",
               "lat": -55,
               "lon": 0,
-              "temperature_2m": 0.8,
-              "surface_pressure": 974.7,
-              "wind_speed_10m": 16.4,
-              "relative_humidity_2m": 94
+              "error": "fetch_failed"
             },
             {
               "name": "Antarctic",
               "lat": -80,
               "lon": 0,
-              "temperature_2m": -22.4,
-              "surface_pressure": 736,
-              "wind_speed_10m": 6.03,
-              "relative_humidity_2m": 75
+              "error": "fetch_failed"
             }
           ]
         },
@@ -2499,7 +2534,7 @@
           "error": "[NOAA Climate (keyless)] Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
         },
         "oceanHeat": {
-          "error": "[NOAA CRW Ocean Heat] fetch failed"
+          "error": "[NOAA CRW Ocean Heat] HTTP 404 Not Found"
         },
         "cryosphere": {
           "error": "[NSIDC Sea Ice] HTTP 404 Not Found"
@@ -2509,7 +2544,7 @@
     "root": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-11-28T08:25:07.553Z"
+        "generatedAt": "2026-11-28T20:33:52.975Z"
       },
       "health": {
         "score": 87,
