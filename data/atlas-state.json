@@ -1,15 +1,54 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-11-28T08:05:29.875Z",
+    "generatedAt": "2026-11-28T20:17:50.149Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
   "layers": {
     "seismic": {
-      "count": 12,
+      "count": 15,
       "maxMagnitude": 6.8,
       "events": [
+        {
+          "id": "ci41581512",
+          "magnitude": 4.5,
+          "place": "6 km WSW of Manhattan Beach, CA",
+          "time": "2026-11-28T19:41:21.230Z",
+          "coordinates": [
+            -118.46716,
+            33.861,
+            12.17
+          ],
+          "tsunami": true,
+          "significance": 792
+        },
+        {
+          "id": "ci41581136",
+          "magnitude": 5.01,
+          "place": "5 km SW of Manhattan Beach, CA",
+          "time": "2026-11-28T17:30:29.730Z",
+          "coordinates": [
+            -118.45983,
+            33.85717,
+            12.82
+          ],
+          "tsunami": true,
+          "significance": 946
+        },
+        {
+          "id": "us6000ue3p",
+          "magnitude": 6.7,
+          "place": "62 km NNW of Yelizovo, Russia",
+          "time": "2026-11-28T13:15:07.475Z",
+          "coordinates": [
+            157.9928,
+            53.7048,
+            191
+          ],
+          "tsunami": true,
+          "significance": 691
+        },
         {
           "id": "aka2026xnvqjt",
           "magnitude": 4,
@@ -34,7 +73,7 @@
             44.6
           ],
           "tsunami": false,
-          "significance": 636
+          "significance": 637
         },
         {
           "id": "us6000ud6h",
@@ -169,11 +208,10 @@
       ]
     },
     "hazards": {
-      "totalActive": 39,
+      "totalActive": 35,
       "byCategory": {
-        "Wildfires": 27,
-        "Sea and Lake Ice": 11,
-        "Severe Storms": 1
+        "Wildfires": 24,
+        "Sea and Lake Ice": 11
       },
       "events": [
         {
@@ -228,11 +266,11 @@
           "geometry": {
             "magnitudeValue": 112,
             "magnitudeUnit": "NM^2",
-            "date": "2026-11-20T00:00:00Z",
+            "date": "2026-11-26T00:00:00Z",
             "type": "Point",
             "coordinates": [
-              -23.48,
-              -57.66
+              -23.21,
+              -58.69
             ]
           }
         },
@@ -248,11 +286,11 @@
           "geometry": {
             "magnitudeValue": 54,
             "magnitudeUnit": "NM^2",
-            "date": "2026-11-20T00:00:00Z",
+            "date": "2026-11-26T00:00:00Z",
             "type": "Point",
             "coordinates": [
-              -41.04,
-              -57.08
+              -40.36,
+              -57.8
             ]
           }
         },
@@ -393,26 +431,6 @@
             "coordinates": [
               -111.578139,
               35.050444
-            ]
-          }
-        },
-        {
-          "id": "EONET_26463",
-          "title": "Tropical Cyclone Xavier",
-          "categories": [
-            "Severe Storms"
-          ],
-          "sources": [
-            "JTWC"
-          ],
-          "geometry": {
-            "magnitudeValue": 30,
-            "magnitudeUnit": "kts",
-            "date": "2026-11-23T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              -168.8,
-              -11.8
             ]
           }
         },
@@ -776,6 +794,26 @@
               -65.32
             ]
           }
+        },
+        {
+          "id": "EONET_6320",
+          "title": "Iceberg A81",
+          "categories": [
+            "Sea and Lake Ice"
+          ],
+          "sources": [
+            "NATICE"
+          ],
+          "geometry": {
+            "magnitudeValue": 700,
+            "magnitudeUnit": "NM^2",
+            "date": "2026-11-26T00:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              -35.52,
+              -53.85
+            ]
+          }
         }
       ]
     },
@@ -785,55 +823,37 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": -1.1,
-          "surface_pressure": 1007.4,
-          "wind_speed_10m": 7.94,
-          "relative_humidity_2m": 97
+          "error": "fetch_failed"
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "temperature_2m": 8.7,
-          "surface_pressure": 1003.7,
-          "wind_speed_10m": 12.79,
-          "relative_humidity_2m": 73
+          "error": "fetch_failed"
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 20,
-          "surface_pressure": 912.6,
-          "wind_speed_10m": 2.63,
-          "relative_humidity_2m": 96
+          "error": "fetch_failed"
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 27.4,
-          "surface_pressure": 1011.3,
-          "wind_speed_10m": 2.97,
-          "relative_humidity_2m": 83
+          "error": "fetch_failed"
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": 0.8,
-          "surface_pressure": 974.7,
-          "wind_speed_10m": 16.4,
-          "relative_humidity_2m": 94
+          "error": "fetch_failed"
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -22.4,
-          "surface_pressure": 736,
-          "wind_speed_10m": 6.03,
-          "relative_humidity_2m": 75
+          "error": "fetch_failed"
         }
       ]
     },
@@ -841,7 +861,7 @@
       "error": "[NOAA Climate (keyless)] Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "oceanHeat": {
-      "error": "[NOAA CRW Ocean Heat] fetch failed"
+      "error": "[NOAA CRW Ocean Heat] HTTP 404 Not Found"
     },
     "cryosphere": {
       "error": "[NSIDC Sea Ice] HTTP 404 Not Found"
