@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-11-29T08:02:50.903Z",
+    "generatedAt": "2026-11-29T20:58:39.423Z",
     "layersLoaded": 3,
     "layersTotal": 4,
     "layerStatus": {
@@ -13,18 +13,18 @@
   },
   "synthesis": {
     "hazardSummary": {
-      "totalEvents": 51,
+      "totalEvents": 49,
       "categories": {
-        "Wildfires": 24,
-        "Sea and Lake Ice": 11
+        "Wildfires": 23,
+        "Sea and Lake Ice": 10
       },
       "seismicCount": 16,
       "maxMagnitude": 6.8
     },
     "atmosphericSummary": {
       "referencePointCount": 6,
-      "avgTemperature_2m": 6.53,
-      "minTemperature_2m": -18.5,
+      "avgTemperature_2m": 7.17,
+      "minTemperature_2m": -16.6,
       "maxTemperature_2m": 27.1
     },
     "planetaryHealth": {
@@ -39,19 +39,19 @@
     },
     "shield": {
       "meta": {
-        "generated": "2026-11-29T07:09:57.613Z",
+        "generated": "2026-11-29T20:26:28.663Z",
         "generated_date": "2026-11-29",
         "script_version": "1.1",
         "window_days": 14,
         "window_start": "2026-11-15",
         "window_end": "2026-11-29",
-        "runtime_ms": 574,
+        "runtime_ms": 1811,
         "seismic_live": true,
         "eonet_live": true
       },
       "threat": {
         "level": "CRITICAL",
-        "score": 16.65
+        "score": 16.4
       },
       "seismic": {
         "events": [
@@ -200,14 +200,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucxi"
           },
           {
-            "id": "us7000tyek",
-            "magnitude": 5.5,
-            "place": "9 km E of Union, Philippines",
-            "time": "2026-11-15T13:41:35.701Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyek"
-          },
-          {
             "id": "us6000ue8i",
             "magnitude": 5.4,
             "place": "170 km NW of Tobelo, Indonesia",
@@ -262,6 +254,14 @@
             "time": "2026-11-16T04:24:11.718Z",
             "depth_km": 273.6,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyhr"
+          },
+          {
+            "id": "us6000uea9",
+            "magnitude": 5.3,
+            "place": "central Mid-Atlantic Ridge",
+            "time": "2026-11-29T07:34:59.746Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9"
           },
           {
             "id": "us6000udef",
@@ -488,14 +488,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udry"
           },
           {
-            "id": "us6000ucrp",
-            "magnitude": 5.1,
-            "place": "45 km SE of Ürümqi, China",
-            "time": "2026-11-22T09:08:28.009Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucrp"
-          },
-          {
             "id": "us6000ucd6",
             "magnitude": 5.1,
             "place": "32 km NE of Port-Olry, Vanuatu",
@@ -526,14 +518,6 @@
             "time": "2026-11-18T04:21:35.761Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyxc"
-          },
-          {
-            "id": "us7000tyf4",
-            "magnitude": 5.1,
-            "place": "169 km NW of Gorontalo, Indonesia",
-            "time": "2026-11-15T15:41:14.978Z",
-            "depth_km": 487.4,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyf4"
           },
           {
             "id": "us6000ue97",
@@ -616,20 +600,20 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucwd"
           },
           {
+            "id": "us6000ucrp",
+            "magnitude": 5,
+            "place": "52 km SE of Ürümqi, China",
+            "time": "2026-11-22T09:08:27.855Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucrp"
+          },
+          {
             "id": "us6000ucqu",
             "magnitude": 5,
             "place": "15 km NNE of Carhuamayo, Peru",
             "time": "2026-11-22T05:51:58.624Z",
             "depth_km": 108.1,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqu"
-          },
-          {
-            "id": "us6000uchd",
-            "magnitude": 5,
-            "place": "0 km NE of Carhuamayo, Peru",
-            "time": "2026-11-21T05:12:04.898Z",
-            "depth_km": 110.9,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uchd"
           },
           {
             "id": "us6000uc8g",
@@ -688,14 +672,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyg6"
           },
           {
-            "id": "us7000tyfh",
-            "magnitude": 5,
-            "place": "74 km N of Pārūn, Afghanistan",
-            "time": "2026-11-15T17:48:36.959Z",
-            "depth_km": 100.7,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyfh"
-          },
-          {
             "id": "us6000ue9f",
             "magnitude": 4.9,
             "place": "182 km NW of Tobelo, Indonesia",
@@ -731,8 +707,8 @@
             "id": "us6000ucs1",
             "magnitude": 4.9,
             "place": "south of the Fiji Islands",
-            "time": "2026-11-22T10:46:07.004Z",
-            "depth_km": 82.9,
+            "time": "2026-11-22T10:46:04.546Z",
+            "depth_km": 62.1,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucs1"
           },
           {
@@ -754,10 +730,18 @@
           {
             "id": "us6000uci2",
             "magnitude": 4.9,
-            "place": "65 km NNW of Port-Vila, Vanuatu",
-            "time": "2026-11-21T07:20:44.218Z",
-            "depth_km": 43.2,
+            "place": "63 km NNW of Port-Vila, Vanuatu",
+            "time": "2026-11-21T07:20:43.446Z",
+            "depth_km": 38,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uci2"
+          },
+          {
+            "id": "us6000uchd",
+            "magnitude": 4.9,
+            "place": "2 km ENE of Carhuamayo, Peru",
+            "time": "2026-11-21T05:12:04.522Z",
+            "depth_km": 107.2,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uchd"
           },
           {
             "id": "us6000ucgj",
@@ -1192,12 +1176,20 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tym8"
           },
           {
-            "id": "us7000tyd3",
-            "magnitude": 4.7,
-            "place": "92 km NW of Houma, Tonga",
-            "time": "2026-11-15T07:36:37.211Z",
-            "depth_km": 177.5,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyd3"
+            "id": "us6000ueci",
+            "magnitude": 4.6,
+            "place": "5 km SSW of Bayano, Panama",
+            "time": "2026-11-29T19:32:42.642Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci"
+          },
+          {
+            "id": "us6000ueaf",
+            "magnitude": 4.6,
+            "place": "59 km NE of Lae, Papua New Guinea",
+            "time": "2026-11-29T08:38:17.301Z",
+            "depth_km": 74.9,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf"
           },
           {
             "id": "us6000ue32",
@@ -1368,12 +1360,20 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyjz"
           },
           {
-            "id": "us7000tyes",
-            "magnitude": 4.6,
-            "place": "27 km ESE of Union, Philippines",
-            "time": "2026-11-15T14:17:52.535Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyes"
+            "id": "us6000uec7",
+            "magnitude": 4.5,
+            "place": "61 km NNW of Yelizovo, Russia",
+            "time": "2026-11-29T17:04:37.471Z",
+            "depth_km": 188.5,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uec7"
+          },
+          {
+            "id": "us6000uebr",
+            "magnitude": 4.5,
+            "place": "70 km WSW of Modisi, Indonesia",
+            "time": "2026-11-29T15:19:02.767Z",
+            "depth_km": 168.1,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uebr"
           },
           {
             "id": "us6000ue8e",
@@ -1601,7 +1601,7 @@
           }
         ],
         "count_total": 193,
-        "count_m55_plus": 19,
+        "count_m55_plus": 18,
         "count_m60_plus": 7,
         "count_m70_plus": 0,
         "count_m80_plus": 0,
@@ -1616,7 +1616,7 @@
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
-        "retrieved": "2026-11-29T07:09:57.217Z"
+        "retrieved": "2026-11-29T20:26:26.979Z"
       },
       "wildfire": {
         "events": [
@@ -1738,7 +1738,7 @@
     "atlas": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-11-29T07:42:47.321Z",
+        "generatedAt": "2026-11-29T20:40:40.854Z",
         "sourcesResolved": 3,
         "sourcesTotal": 6
       },
@@ -1958,10 +1958,10 @@
           ]
         },
         "hazards": {
-          "totalActive": 35,
+          "totalActive": 33,
           "byCategory": {
-            "Wildfires": 24,
-            "Sea and Lake Ice": 11
+            "Wildfires": 23,
+            "Sea and Lake Ice": 10
           },
           "events": [
             {
@@ -2021,6 +2021,26 @@
                 "coordinates": [
                   -23.21,
                   -58.69
+                ]
+              }
+            },
+            {
+              "id": "EONET_6051",
+              "title": "Iceberg C39",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 24,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-20T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  54,
+                  -65.32
                 ]
               }
             },
@@ -2245,6 +2265,47 @@
               }
             },
             {
+              "id": "EONET_6424",
+              "title": "Iceberg D33B",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 252,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-20T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -36.91,
+                  -55.17
+                ]
+              }
+            },
+            {
+              "id": "EONET_6523",
+              "title": "Iceberg A83",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "EO",
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 84,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-26T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -49.92,
+                  -59.09
+                ]
+              }
+            },
+            {
               "id": "EONET_26467",
               "title": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
               "categories": [
@@ -2426,6 +2487,26 @@
               }
             },
             {
+              "id": "EONET_6320",
+              "title": "Iceberg A81",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 700,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-26T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -35.52,
+                  -53.85
+                ]
+              }
+            },
+            {
               "id": "EONET_6474",
               "title": "Iceberg D35",
               "categories": [
@@ -2446,88 +2527,8 @@
               }
             },
             {
-              "id": "EONET_26258",
-              "title": "Wildfire FOOT CREEK, Johnson, Wyoming",
-              "categories": [
-                "Wildfires"
-              ],
-              "sources": [
-                "IRWIN"
-              ],
-              "geometry": {
-                "magnitudeValue": 683,
-                "magnitudeUnit": "acres",
-                "date": "2026-11-05T16:11:00Z",
-                "type": "Point",
-                "coordinates": [
-                  -106.93255,
-                  44.318717
-                ]
-              }
-            },
-            {
-              "id": "EONET_26260",
-              "title": "Prescribed Fire Cold Springs RX, Wasatch, Utah",
-              "categories": [
-                "Wildfires"
-              ],
-              "sources": [
-                "IRWIN"
-              ],
-              "geometry": {
-                "magnitudeValue": 904,
-                "magnitudeUnit": "acres",
-                "date": "2026-11-03T10:48:00Z",
-                "type": "Point",
-                "coordinates": [
-                  -110.943493,
-                  40.511329
-                ]
-              }
-            },
-            {
-              "id": "EONET_26057",
-              "title": "Wildfire Wild River, Coos, New Hampshire",
-              "categories": [
-                "Wildfires"
-              ],
-              "sources": [
-                "IRWIN"
-              ],
-              "geometry": {
-                "magnitudeValue": 982,
-                "magnitudeUnit": "acres",
-                "date": "2026-11-02T07:58:00Z",
-                "type": "Point",
-                "coordinates": [
-                  -71.031283,
-                  44.330583
-                ]
-              }
-            },
-            {
-              "id": "EONET_25984",
-              "title": "Prescribed Fire Dry Lake Hills Piles RX, Coconino, Arizona",
-              "categories": [
-                "Wildfires"
-              ],
-              "sources": [
-                "IRWIN"
-              ],
-              "geometry": {
-                "magnitudeValue": 902,
-                "magnitudeUnit": "acres",
-                "date": "2026-10-30T10:13:00Z",
-                "type": "Point",
-                "coordinates": [
-                  -111.616667,
-                  35.266667
-                ]
-              }
-            },
-            {
-              "id": "EONET_6051",
-              "title": "Iceberg C39",
+              "id": "EONET_12618",
+              "title": "Iceberg A84",
               "categories": [
                 "Sea and Lake Ice"
               ],
@@ -2535,19 +2536,19 @@
                 "NATICE"
               ],
               "geometry": {
-                "magnitudeValue": 24,
+                "magnitudeValue": 72,
                 "magnitudeUnit": "NM^2",
                 "date": "2026-11-20T00:00:00Z",
                 "type": "Point",
                 "coordinates": [
-                  54,
-                  -65.32
+                  -88.4,
+                  -68.67
                 ]
               }
             },
             {
-              "id": "EONET_6320",
-              "title": "Iceberg A81",
+              "id": "EONET_12716",
+              "title": "Iceberg A85",
               "categories": [
                 "Sea and Lake Ice"
               ],
@@ -2555,13 +2556,13 @@
                 "NATICE"
               ],
               "geometry": {
-                "magnitudeValue": 700,
+                "magnitudeValue": 30,
                 "magnitudeUnit": "NM^2",
-                "date": "2026-11-26T00:00:00Z",
+                "date": "2026-11-20T00:00:00Z",
                 "type": "Point",
                 "coordinates": [
-                  -35.52,
-                  -53.85
+                  -43.99,
+                  -54.97
                 ]
               }
             }
@@ -2573,55 +2574,55 @@
               "name": "Arctic",
               "lat": 80,
               "lon": 0,
-              "temperature_2m": -1.9,
-              "surface_pressure": 1004.5,
-              "wind_speed_10m": 6.7,
-              "relative_humidity_2m": 94
+              "temperature_2m": -2.1,
+              "surface_pressure": 1009.8,
+              "wind_speed_10m": 4.07,
+              "relative_humidity_2m": 93
             },
             {
               "name": "North Atlantic",
               "lat": 50,
               "lon": -30,
-              "temperature_2m": 13,
-              "surface_pressure": 994.4,
-              "wind_speed_10m": 13.76,
+              "temperature_2m": 12.1,
+              "surface_pressure": 993.2,
+              "wind_speed_10m": 4.12,
               "relative_humidity_2m": 94
             },
             {
               "name": "Tropics West",
               "lat": 5,
               "lon": -60,
-              "temperature_2m": 20,
-              "surface_pressure": 913.5,
-              "wind_speed_10m": 2.56,
-              "relative_humidity_2m": 96
+              "temperature_2m": 22.9,
+              "surface_pressure": 912.8,
+              "wind_speed_10m": 2.64,
+              "relative_humidity_2m": 87
             },
             {
               "name": "Tropics East",
               "lat": 5,
               "lon": 100,
               "temperature_2m": 27.1,
-              "surface_pressure": 1011.2,
-              "wind_speed_10m": 2.9,
-              "relative_humidity_2m": 83
+              "surface_pressure": 1011.4,
+              "wind_speed_10m": 2.09,
+              "relative_humidity_2m": 82
             },
             {
               "name": "Southern Ocean",
               "lat": -55,
               "lon": 0,
-              "temperature_2m": -0.5,
-              "surface_pressure": 971.2,
-              "wind_speed_10m": 15.29,
-              "relative_humidity_2m": 86
+              "temperature_2m": -0.4,
+              "surface_pressure": 974.4,
+              "wind_speed_10m": 12.23,
+              "relative_humidity_2m": 89
             },
             {
               "name": "Antarctic",
               "lat": -80,
               "lon": 0,
-              "temperature_2m": -18.5,
-              "surface_pressure": 736.6,
-              "wind_speed_10m": 7.65,
-              "relative_humidity_2m": 74
+              "temperature_2m": -16.6,
+              "surface_pressure": 735.1,
+              "wind_speed_10m": 6.39,
+              "relative_humidity_2m": 79
             }
           ]
         },
@@ -2639,7 +2640,7 @@
     "root": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-11-29T07:56:28.123Z"
+        "generatedAt": "2026-11-29T20:53:44.452Z"
       },
       "health": {
         "score": 87,
