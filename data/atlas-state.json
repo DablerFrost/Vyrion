@@ -1,27 +1,40 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-11-28T20:17:50.149Z",
+    "generatedAt": "2026-11-29T07:42:47.321Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
   "layers": {
     "seismic": {
-      "count": 15,
+      "count": 16,
       "maxMagnitude": 6.8,
       "events": [
         {
-          "id": "ci41581512",
-          "magnitude": 4.5,
-          "place": "6 km WSW of Manhattan Beach, CA",
-          "time": "2026-11-28T19:41:21.230Z",
+          "id": "ci41582168",
+          "magnitude": 3.95,
+          "place": "5 km WSW of Hermosa Beach, CA",
+          "time": "2026-11-29T04:08:59.870Z",
           "coordinates": [
-            -118.46716,
-            33.861,
-            12.17
+            -118.45517,
+            33.85017,
+            12.35
           ],
           "tsunami": true,
-          "significance": 792
+          "significance": 650
+        },
+        {
+          "id": "ci41581512",
+          "magnitude": 4.5,
+          "place": "7 km WSW of Manhattan Beach, CA",
+          "time": "2026-11-28T19:41:21.010Z",
+          "coordinates": [
+            -118.47033,
+            33.852,
+            12.75
+          ],
+          "tsunami": true,
+          "significance": 872
         },
         {
           "id": "ci41581136",
@@ -823,37 +836,55 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "error": "fetch_failed"
+          "temperature_2m": -1.9,
+          "surface_pressure": 1004.5,
+          "wind_speed_10m": 6.7,
+          "relative_humidity_2m": 94
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "error": "fetch_failed"
+          "temperature_2m": 13,
+          "surface_pressure": 994.4,
+          "wind_speed_10m": 13.76,
+          "relative_humidity_2m": 94
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "error": "fetch_failed"
+          "temperature_2m": 20,
+          "surface_pressure": 913.5,
+          "wind_speed_10m": 2.56,
+          "relative_humidity_2m": 96
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "error": "fetch_failed"
+          "temperature_2m": 27.1,
+          "surface_pressure": 1011.2,
+          "wind_speed_10m": 2.9,
+          "relative_humidity_2m": 83
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "error": "fetch_failed"
+          "temperature_2m": -0.5,
+          "surface_pressure": 971.2,
+          "wind_speed_10m": 15.29,
+          "relative_humidity_2m": 86
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "error": "fetch_failed"
+          "temperature_2m": -18.5,
+          "surface_pressure": 736.6,
+          "wind_speed_10m": 7.65,
+          "relative_humidity_2m": 74
         }
       ]
     },
