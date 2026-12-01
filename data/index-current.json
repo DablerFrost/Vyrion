@@ -4,18 +4,18 @@
     "name": "generate-index.mjs",
     "version": "1.1.0",
     "mode": "publish",
-    "ran_at": "2026-11-01T19:58:50.431Z"
+    "ran_at": "2026-12-01T19:41:07.202Z"
   },
   "status": "computed",
-  "as_of": "2026-11-01",
+  "as_of": "2026-12-01",
   "based_on": {
     "baseline_version": "1.1.0",
     "baseline_as_of": "2026-03",
     "baseline_file": "data/index-baseline.json"
   },
   "composite": {
-    "score": 49.2,
-    "score_raw": 49.19,
+    "score": 48.9,
+    "score_raw": 48.86,
     "uncertainty": 2.02,
     "uncertainty_method": "RSS over system sigma; sigma widened ×1.25 per data-gapped indicator in the system (missing-data protocol, v1.1 implementation choice)",
     "weight_coverage": 1,
@@ -28,28 +28,28 @@
       "id": "atmosphere",
       "name": "Atmosphere",
       "weight": 0.22,
-      "score": 40.65,
+      "score": 39.14,
       "sigma": 2.5,
       "indicators": [
         {
           "id": "A1",
           "name": "Atmospheric CO₂ concentration",
-          "value": 426.07,
+          "value": 426.69,
           "unit": "ppm",
-          "value_asof": "2026-09",
+          "value_asof": "2026-10",
           "tag": "VERIFIED",
           "source_name": "NOAA Global Monitoring Laboratory (Mauna Loa)",
           "source_url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt",
           "baseline": 280,
           "threshold": 170,
-          "score": 14.08,
+          "score": 13.71,
           "tier": "A",
           "notes": "March 2026 monthly mean. Threshold specified in methodology v1.0 (450 ppm upper bound). Supersedes the stale Day 1 reading of 424.9 ppm — see CHANGELOG correction, Oct 23, 2026.",
           "status": "fetched",
           "flags": [],
           "provenance": {
             "method": "live_fetch",
-            "fetched_at": "2026-11-01T19:58:50.430Z",
+            "fetched_at": "2026-12-01T19:41:07.201Z",
             "detail": {
               "product": "co2_mm_mlo.txt (monthly mean, Mauna Loa)",
               "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt"
@@ -59,25 +59,25 @@
         {
           "id": "A2",
           "name": "Global mean surface temperature anomaly",
-          "value": 1.6,
+          "value": 1.77,
           "unit": "°C anomaly vs 1850–1900",
-          "value_asof": "2026-09",
+          "value_asof": "2026-10",
           "tag": "VERIFIED",
           "source_name": "NASA GISS Surface Temperature Analysis (GISTEMP v4)",
           "source_url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
           "baseline": 0,
           "threshold": 2,
-          "score": 20,
+          "score": 11.5,
           "tier": "A",
           "notes": "March 2026: +1.30 °C vs 1951–1980 in the source file; converted to the 1850–1900 baseline using the same file's 1880–1900 mean (−0.22) → +1.52 °C. Threshold PROPOSAL adopted in v1.1: 2.0 °C, the Paris upper guardrail, consistent with A1's 450 ppm anchor.",
           "status": "fetched",
           "flags": [],
           "provenance": {
             "method": "live_fetch",
-            "fetched_at": "2026-11-01T19:58:50.430Z",
+            "fetched_at": "2026-12-01T19:41:07.202Z",
             "detail": {
               "product": "GLB.Ts+dSST.csv (Land-Ocean, global means)",
-              "giss_anomaly_vs_1951_1980": 1.38,
+              "giss_anomaly_vs_1951_1980": 1.55,
               "offset_1880_1900": -0.2176,
               "conversion": "value = GISS anomaly − mean(1880–1900) of the same file",
               "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv"
@@ -87,22 +87,22 @@
         {
           "id": "A3",
           "name": "Atmospheric methane concentration",
-          "value": 1934.57,
+          "value": 1936.37,
           "unit": "ppb",
-          "value_asof": "2026-06",
+          "value_asof": "2026-08",
           "tag": "VERIFIED",
           "source_name": "NOAA Global Monitoring Laboratory",
           "source_url": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_mm_gl.txt",
           "baseline": 722,
           "threshold": 2400,
-          "score": 49.48,
+          "score": 49.4,
           "tier": "A",
           "notes": "March 2026 global monthly mean. Threshold PROPOSAL adopted in v1.1: deviation 2,400 ppb (≈3,120 ppb total, ~4.3× pre-industrial).",
           "status": "fetched",
           "flags": [],
           "provenance": {
             "method": "live_fetch",
-            "fetched_at": "2026-11-01T19:58:50.430Z",
+            "fetched_at": "2026-12-01T19:41:07.202Z",
             "detail": {
               "product": "ch4_mm_gl.txt (global monthly mean)",
               "url": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_mm_gl.txt"
@@ -112,22 +112,22 @@
         {
           "id": "A4",
           "name": "Atmospheric nitrous oxide concentration",
-          "value": 339.86,
+          "value": 340.02,
           "unit": "ppb",
-          "value_asof": "2026-06",
+          "value_asof": "2026-08",
           "tag": "VERIFIED",
           "source_name": "NOAA Global Monitoring Laboratory",
           "source_url": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_mm_gl.txt",
           "baseline": 270,
           "threshold": 130,
-          "score": 46.26,
+          "score": 46.14,
           "tier": "A",
           "notes": "March 2026 global monthly mean. Threshold PROPOSAL adopted in v1.1: deviation 130 ppb (400 ppb total, +48% over pre-industrial).",
           "status": "fetched",
           "flags": [],
           "provenance": {
             "method": "live_fetch",
-            "fetched_at": "2026-11-01T19:58:50.430Z",
+            "fetched_at": "2026-12-01T19:41:07.202Z",
             "detail": {
               "product": "n2o_mm_gl.txt (global monthly mean)",
               "url": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_mm_gl.txt"
@@ -541,7 +541,7 @@
           "name": "Active wildfire event count",
           "value": 500,
           "unit": "events (daily count)",
-          "value_asof": "2026-11-01",
+          "value_asof": "2026-12-01",
           "tag": "NOT_RETRIEVABLE",
           "source_name": "NASA EONET / FIRMS",
           "source_url": "https://eonet.gsfc.nasa.gov/",
@@ -554,13 +554,13 @@
           "flags": [],
           "provenance": {
             "method": "live_fetch",
-            "fetched_at": "2026-11-01T19:58:50.430Z",
+            "fetched_at": "2026-12-01T19:41:07.202Z",
             "detail": {
               "window": "all currently open wildfire events (no day limit)",
               "sample_titles": [
-                "Wildfire South Tank Trail, Perry, Mississippi",
-                "Prescribed Fire Walker Hill 3 Piles RX, Coconino, Arizona",
-                "Prescribed Fire Brie Slash Piles RX, Coconino, Arizona"
+                "Wildfire Dugger, Cleburne, Alabama",
+                "Wildfire Bagley, Lafayette, Mississippi",
+                "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin"
               ],
               "url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=open&categories=wildfires&limit=500"
             }
@@ -748,7 +748,7 @@
             "method": "stub",
             "note": "v1.1 substitutes the IUCN Red List Index for B5 (pending approval). Raw GBIF count is provenance only — never scored.",
             "raw_input": {
-              "gbif_occurrence_count": 3887469368,
+              "gbif_occurrence_count": 3912585505,
               "url": "https://api.gbif.org/v1/occurrence/count"
             }
           }
@@ -1073,7 +1073,7 @@
           "value_asof": "2026-10-11",
           "tag": "VERIFIED",
           "source_name": "CDP public disclosure grades (via CONSCIENCE dataset, data/conscience-data.json)",
-          "source_url": "https://www.cdp.net/en/data/scores",
+          "source_url": "https://www.cdp.net/en/responses",
           "baseline": 100,
           "threshold": 100,
           "score": 54.63,
@@ -1229,38 +1229,38 @@
   "fetcher_report": {
     "A1": {
       "ok": true,
-      "ms": 679
+      "ms": 1052
     },
     "A2": {
       "ok": true,
-      "ms": 805
+      "ms": 1047
     },
     "A3": {
       "ok": true,
-      "ms": 724
+      "ms": 903
     },
     "A4": {
       "ok": true,
-      "ms": 533
+      "ms": 958
     },
     "C1": {
       "ok": false,
       "error": "[NSIDC N_03_extent_v3.0.csv] fetch failed",
-      "ms": 37105
+      "ms": 36991
     },
     "C2": {
       "ok": false,
       "error": "[NSIDC S_02_extent_v3.0.csv] fetch failed",
-      "ms": 37103
+      "ms": 36990
     },
     "F3": {
       "ok": true,
-      "ms": 851
+      "ms": 1563
     },
     "B5": {
       "ok": true,
       "stub": true,
-      "raw_count": 3887469368
+      "raw_count": 3912585505
     },
     "CA": {
       "ok": true,
