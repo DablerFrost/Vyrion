@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<link rel="canonical" href="https://vyrion.earth/dab-3d-concept" />
+<meta name="description" content="D.A.B. 3D custom design concept request — send your idea, photo, sketch, link or 3D file. Design concept first, print price after the design is finished." />
+<title>D.A.B. 3D Concept — Custom Order Request | VYRION</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#f2f1ee; --surface:#ffffff; --surface-2:#e8e7e3; --ink:#17191c; --muted:#5b6066; --line:#c9c8c2;
+    --accent:#22d3ee; --accent-deep:#0e7490; --accent-soft:#ecfeff; --ok:#17724a; --ok-soft:#e4f4eb; --warn:#a03b16; --warn-soft:#fde9df;
+    --shadow:0 12px 32px rgba(24,25,27,.08); --radius:10px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#111315; --surface:#1a1d20; --surface-2:#23272b; --ink:#f5f3ef; --muted:#b7b9bb; --line:#3b4045; --accent:#67e8f9; --accent-deep:#a5f3fc; --accent-soft:#0f3542; --ok:#74d9a8; --ok-soft:#173428; --warn:#ff9a72; --warn-soft:#3e251d; --shadow:0 12px 32px rgba(0,0,0,.3); }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",sans-serif;font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent-deep)}
+  button,input,textarea{font:inherit}
+  button,input:not([type="checkbox"],[type="radio"],[type="file"]){min-height:46px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:5px}
+  h1,h2,.brand-text strong,.sec-num{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
+
+  .topbar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+  .topbar-inner{max-width:820px;margin:0 auto;padding:10px 20px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand-mark{width:36px;height:36px;border-radius:5px;background:var(--accent);color:#083344;display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:16px}
+  .brand-text{line-height:1.05}.brand-text strong{font-weight:800;letter-spacing:.04em;font-size:21px;display:block;text-transform:uppercase}
+  .brand-text span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .mockup-pill{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);padding:7px 11px;border-radius:999px;color:var(--accent-deep);white-space:nowrap}
+  @media(max-width:560px){.brand-text span{display:none}.topbar-inner{padding:10px 14px}}
+  .subnav{background:var(--ink);color:var(--bg)}
+  .subnav-inner{max-width:820px;margin:0 auto;padding:9px 20px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.85rem}
+  .subnav a{color:var(--bg);text-decoration:none;font-weight:700;opacity:.85}
+  .subnav a:hover{opacity:1;text-decoration:underline}
+  .subnav .crumb-sep{opacity:.45}
+  .subnav .crumb-here{font-weight:800;color:var(--accent)}
+  .subnav .subnav-links{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+  @media(max-width:560px){.subnav-inner{padding:9px 14px}.subnav .subnav-links{margin-left:0}}
+
+  .hero{max-width:820px;margin:0 auto;padding:32px 20px 0}
+  .hero-top{padding:4px 0 18px 18px;border-left:7px solid var(--accent);position:relative}
+  .hero-top::before{content:"";position:absolute;width:64px;height:7px;left:-7px;top:0;background:var(--ink)}
+  .eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);margin:0 0 6px}
+  h1{font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,5.5vw,3.4rem);line-height:.95;margin:0 0 8px;letter-spacing:-.01em}
+  .hero-sub{margin:0;color:var(--muted);font-size:1rem;line-height:1.5;max-width:620px}
+  .hero-sub strong{color:var(--ink)}
+  .hero-note{margin:10px 0 0;color:var(--muted);font-size:.88rem;line-height:1.5;max-width:620px}
+  .how-strip{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius) 2px var(--radius) var(--radius);box-shadow:var(--shadow);padding:12px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.92rem;color:var(--muted)}
+  .how-strip b{color:var(--ink)}
+  .how-strip span.dot{color:var(--accent);font-weight:800}
+  .stages{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:620px){.stages{grid-template-columns:1fr}}
+  .stage{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius) 2px var(--radius) var(--radius);box-shadow:var(--shadow);padding:14px 16px}
+  .stage-tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;background:var(--accent-soft);color:var(--accent-deep);border:1px solid color-mix(in srgb, var(--accent) 30%, transparent);padding:3px 8px;border-radius:999px;margin-bottom:7px}
+  .stage h2{margin:0 0 4px;font-weight:800;font-size:1.3rem;text-transform:uppercase;line-height:1;letter-spacing:.02em}
+  .stage p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.5}
+  .stage p strong{color:var(--ink)}
+  .stage .stage-when{margin-top:7px;font-size:.85rem;font-weight:700;color:var(--accent-deep)}
+  .design-note{display:none;border-radius:8px;padding:12px 14px;font-size:.9rem;line-height:1.5}
+  .design-note.show{display:block}
+  .design-note.design{background:var(--accent-soft);border:1px solid color-mix(in srgb, var(--accent) 35%, transparent);color:var(--ink)}
+  .design-note.direct{background:var(--ok-soft);border:1px solid color-mix(in srgb, var(--ok) 35%, transparent);color:var(--ink)}
+  .design-note strong{display:block;margin-bottom:2px}
+  .quote-steps{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+  .quote-steps li{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:5px;padding:10px 12px;font-size:.93rem;line-height:1.45}
+  .quote-steps .qs-num{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#083344;font-weight:800;font-size:.85rem;display:grid;place-items:center;margin-top:1px}
+  .quote-steps b{color:var(--bg)}
+
+  .wrap{max-width:820px;margin:0 auto;padding:16px 20px 36px}
+  @media(max-width:560px){.wrap{padding-left:14px;padding-right:14px}.hero{padding-left:14px;padding-right:14px}}
+  .progress-row{display:flex;align-items:center;gap:12px;margin:2px 2px 12px}
+  .progress-row p{margin:0;font-size:.9rem;color:var(--muted);white-space:nowrap}
+  .progress-row p strong{color:var(--ink)}
+  .bar{height:6px;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:1}
+  .bar i{display:block;height:100%;width:0%;background:var(--accent);transition:width .3s}
+
+  form{display:flex;flex-direction:column;gap:12px}
+  .section{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius) 2px var(--radius) var(--radius);box-shadow:var(--shadow);padding:0;scroll-margin-top:72px}
+  .step.is-open{border-color:color-mix(in srgb, var(--accent) 55%, var(--line))}
+  .step-head{width:100%;display:flex;gap:12px;align-items:center;margin:0;padding:15px 18px;background:transparent;border:0;color:var(--ink);cursor:pointer;text-align:left}
+  .step-head:hover{background:var(--accent-soft)}
+  .step-head .head-text{flex:1;min-width:0;display:block}
+  .step-title{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:1.5rem;letter-spacing:.02em;line-height:1.05;text-transform:uppercase}
+  .step-sub{display:block;margin-top:2px;color:var(--muted);font-size:.88rem;font-weight:400;line-height:1.35}
+  .sec-num{font-weight:800;font-size:1.15rem;background:var(--accent);color:#083344;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto}
+  .step:not(.is-open) .sec-num{background:var(--surface-2);color:var(--muted)}
+  .step-state{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--ok-soft);color:var(--ok);border:1px solid color-mix(in srgb, var(--ok) 35%, transparent);display:grid;place-items:center;font-size:.85rem;font-weight:800}
+  .step-state[hidden]{display:none}
+  .step-chev{flex:0 0 auto;color:var(--accent-deep);font-size:1rem;line-height:1;transition:transform .25s}
+  .step.is-open .step-chev{transform:rotate(180deg)}
+  .step-body{padding:2px 22px 22px}
+  .step-body[hidden]{display:none}
+  @media(max-width:520px){.step-body{padding:2px 16px 18px}.step-head{padding:14px 16px}}
+  .step-next{display:flex;justify-content:flex-end;margin-top:16px}
+  .step-next .btn{flex:0 1 auto;min-width:0}
+  .field{display:flex;flex-direction:column;gap:6px;min-width:0}
+  .stack{display:flex;flex-direction:column;gap:14px;clear:both}
+  label.lbl,span.lbl{font-size:.92rem;font-weight:700;color:var(--ink);display:block}
+  .optional{font-weight:500;color:var(--muted)}
+  .hint{font-size:.86rem;color:var(--muted);line-height:1.45;margin:0}
+  input[type="text"],input[type="email"],input[type="tel"],input[type="date"],input[type="number"],input[type="file"],textarea{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:10px 12px;font-size:1rem;line-height:1.4;outline:none}
+  input[type="file"]{padding:9px 12px;font-size:.92rem}
+  textarea{resize:vertical;min-height:96px}
+  input::placeholder,textarea::placeholder{color:color-mix(in srgb, var(--muted) 75%, transparent)}
+  input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent)}
+  input.invalid,textarea.invalid{border-color:var(--warn);box-shadow:0 0 0 3px color-mix(in srgb, var(--warn) 18%, transparent)}
+  .field-error{display:none;color:var(--warn);font-size:.88rem;font-weight:700}
+  .field-error.show{display:block}
+  .qty-wrap{max-width:180px}
+
+  .pill-group{display:flex;flex-wrap:wrap;gap:7px}
+  .pill{display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 12px;font-size:.93rem;font-weight:700;min-height:42px;user-select:none}
+  .pill input{width:16px;height:16px;accent-color:var(--accent);margin:0}
+  .pill:has(input:checked){background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+  .choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  @media(max-width:560px){.choice-grid{grid-template-columns:1fr}}
+  .choice{display:flex;gap:10px;align-items:flex-start;cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:12px 13px;min-height:52px}
+  .choice input{width:18px;height:18px;accent-color:var(--accent);margin:2px 0 0;flex:0 0 auto}
+  .choice b{display:block;font-size:.98rem;line-height:1.25}
+  .choice small{display:block;color:var(--muted);font-size:.84rem;line-height:1.35;margin-top:2px}
+  .choice:has(input:checked){background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .choice:has(input:checked) small{color:var(--bg);opacity:.75}
+  .choice-list{display:flex;flex-direction:column;gap:8px}
+  .choice-list .choice{border-radius:8px}
+
+  details.add-block{background:var(--bg);border:1px dashed var(--line);border-radius:8px;padding:0}
+  details.add-block[open]{border-style:solid}
+  details.add-block summary{cursor:pointer;list-style:none;padding:13px 15px;font-weight:800;font-size:.98rem;display:flex;align-items:center;gap:8px;min-height:48px;flex-wrap:wrap}
+  details.add-block summary::-webkit-details-marker{display:none}
+  details.add-block summary .plus{color:var(--accent-deep);font-size:1.15rem;line-height:1;transition:transform .2s}
+  details.add-block[open] summary .plus{transform:rotate(45deg)}
+  details.add-block summary .optional{font-size:.86rem}
+  details.add-block summary .chev{margin-left:auto;color:var(--muted);font-size:.85rem;line-height:1;transition:transform .2s;flex:0 0 auto}
+  details.add-block[open] summary .chev{transform:rotate(180deg)}
+  details.add-block summary:has(.added-badge:not([hidden])) .chev{margin-left:0}
+  .added-badge{font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--ok-soft);color:var(--ok);border:1px solid color-mix(in srgb, var(--ok) 35%, transparent);padding:3px 8px;border-radius:999px;margin-left:auto}
+  details.add-block .add-body{padding:0 15px 15px;display:flex;flex-direction:column;gap:14px}
+  .opt-intro{font-size:.88rem;color:var(--muted);line-height:1.45;margin:0}
+  .file-name{font-size:.86rem;color:var(--muted)}
+  .file-name b{color:var(--ink)}
+
+  .submit-card{background:var(--ink);color:var(--bg);border-radius:2px var(--radius) var(--radius) var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .submit-card h2{margin:0 0 6px;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.75rem;text-transform:uppercase;line-height:1}
+  .submit-card p{margin:0;opacity:.78;font-size:.93rem;line-height:1.5}
+  .agree{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:5px;padding:12px 13px;margin:14px 0;cursor:pointer}
+  .agree input{width:20px;height:20px;margin-top:1px;accent-color:var(--accent);flex:0 0 auto}
+  .agree span{font-size:.94rem;line-height:1.45}
+  .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .btn{appearance:none;cursor:pointer;border:1px solid var(--line);border-radius:5px;background:var(--surface);color:var(--ink);font-weight:800;font-size:.98rem;padding:11px 14px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+  .btn-primary{background:var(--accent);color:#083344;border-color:var(--accent);flex:1;min-width:220px}
+  .btn[disabled]{opacity:.65;cursor:wait}
+  .error-msg{display:none;background:var(--warn-soft);color:var(--warn);border:1px solid color-mix(in srgb, var(--warn) 40%, transparent);border-radius:5px;padding:11px 13px;font-size:.92rem;margin-top:12px}
+  .error-msg.show{display:block}
+  .error-msg ul{margin:6px 0 0;padding-left:18px}
+  .error-msg a{color:var(--warn);font-weight:700}
+  .form-note{font-size:.8rem;opacity:.6;margin-top:10px!important}
+
+  .summary{margin-top:0;background:var(--surface);border:1px solid var(--line);border-radius:2px var(--radius) var(--radius) var(--radius);overflow:hidden;box-shadow:var(--shadow);display:none}
+  .summary.show{display:block}
+  .summary-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px 18px;background:var(--ok-soft);border-bottom:1px solid var(--line)}
+  .summary-head h2{margin:0;font-family:"Barlow Condensed",sans-serif;font-size:1.4rem;font-weight:800;text-transform:uppercase;color:var(--ok)}
+  .summary-head p{margin:2px 0 0;font-size:.85rem;color:var(--muted)}
+  .summary pre{margin:0;padding:16px 18px;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;line-height:1.6;max-height:480px;overflow:auto}
+  .summary-actions{padding:13px 18px;border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(16px);background:var(--ink);color:var(--bg);padding:11px 16px;border-radius:999px;font-size:.92rem;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:calc(100vw - 32px);text-align:center}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  footer{max-width:820px;margin:0 auto;padding:0 20px 32px}
+  .foot{border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:.85rem}
+  .foot strong{color:var(--ink);font-family:"Barlow Condensed",sans-serif;letter-spacing:.04em;text-transform:uppercase}
+  .mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+  @media print{.actions,.summary-actions,.toast,.progress-row,.step-next,.step-chev{display:none!important}body{background:#fff}.section{box-shadow:none}.step-body{display:block!important}}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+  <div class="brand"><div class="brand-mark">DAB</div><div class="brand-text"><strong>D.A.B. 3D</strong><span>Dream Above &amp; Beyond</span></div></div>
+  <span class="mockup-pill">vyrion.earth/dab-3d-concept</span>
+</div></header>
+<nav class="subnav" aria-label="Breadcrumb"><div class="subnav-inner">
+  <a href="https://vyrion.earth">vyrion.earth</a><span class="crumb-sep" aria-hidden="true">/</span><span class="crumb-here" aria-current="page">dab-3d-concept</span>
+  <span class="subnav-links"><a href="https://vyrion.earth">← VYRION home</a><a href="https://vyrion.earth/dab-3d-quote/">D.A.B. 3D Quote →</a></span>
+</div></nav>
+
+<div class="hero">
+  <div class="hero-top">
+    <p class="eyebrow">D.A.B. 3D Concept · Custom design &amp; 3D print request</p>
+    <h1>Tell us your idea.</h1>
+    <p class="hero-sub">Idea, photo, sketch, link or 3D file all work. <strong>Design work is charged first.</strong> Print price comes only after the design is finished.</p>
+    <p class="hero-note">No trademarked characters or logos you don’t own. No weapons.</p>
+  </div>
+  <div class="how-strip"><b>How it works:</b><span>Send idea</span><span class="dot">→</span><span><b>Part 1 · Design</b> if needed</span><span class="dot">→</span><span><b>Part 2 · Print price</b></span><span class="dot">→</span><span>Approve</span><span class="dot">→</span><span>Print</span></div>
+  <div class="stages" aria-label="How quoting is organised">
+    <div class="stage">
+      <span class="stage-tag">Part 1 · First</span>
+      <h2>Design Concept</h2>
+      <p>No print-ready file? We design it. <strong>Design is charged, quoted separately.</strong></p>
+      <p class="stage-when">Quoted first. Starts only after approval.</p>
+    </div>
+    <div class="stage">
+      <span class="stage-tag">Part 2 · After design</span>
+      <h2>Print price</h2>
+      <p>Once the design is finished, we work out print cost: grams, time, finishing. Exact price and date come here.</p>
+      <p class="stage-when">Print-ready file? Skip to here.</p>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="progress-row"><p><strong id="progressLabel">0 of 4</strong> essentials</p><div class="bar"><i id="progressBar"></i></div><p>one step at a time</p></div>
+
+  <form id="orderForm" novalidate>
+    <!-- 1 · The idea -->
+    <div class="section step is-open" data-step>
+      <button type="button" class="step-head" id="stepHead1" aria-expanded="true" aria-controls="stepBody1" aria-label="Step 1: What would you like made?"><span class="sec-num">1</span><span class="head-text"><span class="step-title">What would you like made?</span></span><span class="step-state" data-step-state hidden aria-hidden="true">✓</span><span class="step-chev" aria-hidden="true">▾</span></button>
+      <div class="step-body" id="stepBody1" role="region" aria-labelledby="stepHead1">
+      <div class="stack">
+        <div class="field">
+          <label class="lbl" for="fDesc">What would you like made?</label>
+          <p class="hint" id="descHint">Add size, colour, and use if known. E.g. “Desk sign, café logo, 15 cm wide, white on black, for a counter.”</p>
+          <textarea id="fDesc" aria-describedby="descHint errDesc" placeholder="Piece, size, colour, use…"></textarea>
+          <p class="field-error" id="errDesc">Describe what you want made.</p>
+        </div>
+        <div class="field">
+          <span class="lbl" id="haveLbl">What do you have to show us?</span>
+          <div class="choice-grid" role="radiogroup" aria-labelledby="haveLbl">
+            <label class="choice"><input type="radio" name="have" value="A 3D file" /><span><b>A 3D file</b><small>STL, STEP, 3MF, OBJ. Print-ready = straight to print price</small></span></label>
+            <label class="choice"><input type="radio" name="have" value="A link to a model" /><span><b>A link to a model</b><small>MakerWorld, Printables, Thingiverse. Changes = design work</small></span></label>
+            <label class="choice"><input type="radio" name="have" value="A photo, sketch or logo" /><span><b>A photo, sketch or logo</b><small>Phone photo OK. Design work needed</small></span></label>
+            <label class="choice"><input type="radio" name="have" value="Just an idea" /><span><b>Just an idea</b><small>Describe above. Design work needed</small></span></label>
+          </div>
+          <div class="design-note" id="designNote" role="status" aria-live="polite"></div>
+          <p class="field-error" id="errHave">Pick one.</p>
+        </div>
+        <details class="add-block" id="addBlock">
+          <summary><span class="plus">+</span> Add a file, photo or link<span class="added-badge" id="badge-addBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
+          <div class="add-body">
+            <div class="field">
+              <label class="lbl" for="fUpload">Upload a file or photo</label>
+              <p class="hint">3D file, photo, sketch, logo or PDF. Add a ruler or coin in photos for scale.</p>
+              <input id="fUpload" type="file" accept="image/*,.stl,.step,.stp,.3mf,.obj,.pdf" />
+              <p class="file-name" id="fileName"></p>
+            </div>
+            <div class="field">
+              <label class="lbl" for="fLink">Or paste a link</label>
+              <input id="fLink" type="text" inputmode="url" placeholder="https://…" />
+            </div>
+          </div>
+        </details>
+      </div>
+      <div class="step-next"><button type="button" class="btn btn-primary" data-next>Continue →</button></div>
+      </div>
+    </div>
+
+    <!-- 2 · A few details -->
+    <div class="section step" data-step>
+      <button type="button" class="step-head" id="stepHead2" aria-expanded="false" aria-controls="stepBody2" aria-label="Step 2: A few details. Quantity only, rest optional."><span class="sec-num">2</span><span class="head-text"><span class="step-title">A few details</span><span class="step-sub">Quantity only. Rest optional, below.</span></span><span class="step-state" data-step-state hidden aria-hidden="true">✓</span><span class="step-chev" aria-hidden="true">▾</span></button>
+      <div class="step-body" id="stepBody2" role="region" aria-labelledby="stepHead2" hidden>
+      <div class="stack">
+        <div class="field qty-wrap">
+          <label class="lbl" for="fQty">How many?</label>
+          <input id="fQty" type="number" min="1" step="1" value="1" inputmode="numeric" />
+        </div>
+        <details class="add-block" id="detailsBlock">
+          <summary><span class="plus">+</span> Size, use, colour &amp; more <span class="optional">(all optional)</span><span class="added-badge" id="badge-detailsBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
+          <div class="add-body">
+            <p class="opt-intro">Add only what you know.</p>
+            <div class="field">
+              <label class="lbl" for="fSize">How big should it be?</label>
+              <p class="hint">Rough OK. State units: mm, cm, or inches.</p>
+              <input id="fSize" type="text" placeholder="e.g. About 250 mm wide, must be exact" />
+            </div>
+            <div class="field">
+              <span class="lbl">What will it be used for?</span>
+              <p class="hint">We choose material from this.</p>
+              <div class="choice-list">
+                <label class="choice"><input type="radio" name="use" value="Display only" /><span><b>Display only</b></span></label>
+                <label class="choice"><input type="radio" name="use" value="Everyday / functional use" /><span><b>Everyday / functional use</b><small>Must be sturdy</small></span></label>
+                <label class="choice"><input type="radio" name="use" value="Outdoor, heat or water" /><span><b>Outdoor, heat or water</b></span></label>
+                <label class="choice"><input type="radio" name="use" value="It will touch food or drink" /><span><b>It will touch food or drink</b><small>Food-safe options discussed</small></span></label>
+                <label class="choice"><input type="radio" name="use" value="Not sure" /><span><b>Not sure</b></span></label>
+              </div>
+            </div>
+            <div class="field">
+              <label class="lbl" for="fColorMat">Colour or material, if you have one in mind</label>
+              <p class="hint">Or “no preference”. Stock confirmed in reply.</p>
+              <input id="fColorMat" type="text" placeholder="e.g. Sage green and cream, matte" />
+            </div>
+            <div class="field">
+              <label class="lbl" for="fWording">Exact wording or name to appear</label>
+              <p class="hint">Printed exactly as written. Check spelling.</p>
+              <input id="fWording" type="text" placeholder="e.g. Dirty Slippahs" />
+            </div>
+            <div class="field">
+              <label class="lbl" for="fFinish">How it should look or feel</label>
+              <p class="hint">Blank = standard finish.</p>
+              <input id="fFinish" type="text" placeholder="e.g. Matte, vintage feel" />
+            </div>
+          </div>
+        </details>
+      </div>
+      <div class="step-next"><button type="button" class="btn btn-primary" data-next>Continue →</button></div>
+      </div>
+    </div>
+
+    <!-- 3 · Timing & budget -->
+    <div class="section step" data-step>
+      <button type="button" class="step-head" id="stepHead3" aria-expanded="false" aria-controls="stepBody3" aria-label="Step 3: Timing and budget. Optional."><span class="sec-num">3</span><span class="head-text"><span class="step-title">Timing &amp; budget</span><span class="step-sub">Deadline &amp; budget (optional).</span></span><span class="step-state" data-step-state hidden aria-hidden="true">✓</span><span class="step-chev" aria-hidden="true">▾</span></button>
+      <div class="step-body" id="stepBody3" role="region" aria-labelledby="stepHead3" hidden>
+      <div class="stack">
+        <details class="add-block" id="timingBlock">
+          <summary><span class="plus">+</span> Add a deadline or budget <span class="optional">(all optional)</span><span class="added-badge" id="badge-timingBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
+          <div class="add-body">
+            <div class="field">
+              <label class="lbl" for="fDate">Date you need it in hand</label>
+              <p class="hint">Blank = flexible.</p>
+              <input id="fDate" type="date" />
+            </div>
+            <div class="field">
+              <span class="lbl">Rough budget</span>
+              <p class="hint">Total for design + print.</p>
+              <div class="pill-group" role="radiogroup" aria-label="Rough budget">
+                <label class="pill"><input type="radio" name="budget" value="Under $25" /> Under $25</label>
+                <label class="pill"><input type="radio" name="budget" value="$25 – $50" /> $25 – $50</label>
+                <label class="pill"><input type="radio" name="budget" value="$50 – $100" /> $50 – $100</label>
+                <label class="pill"><input type="radio" name="budget" value="Over $100" /> Over $100</label>
+                <label class="pill"><input type="radio" name="budget" value="No set budget" /> No set budget</label>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+      <div class="step-next"><button type="button" class="btn btn-primary" data-next>Continue →</button></div>
+      </div>
+    </div>
+
+    <!-- 4 · Reply details -->
+    <div class="section step" data-step>
+      <button type="button" class="step-head" id="stepHead4" aria-expanded="false" aria-controls="stepBody4" aria-label="Step 4: How do we reply to you? Name and email only, rest optional."><span class="sec-num">4</span><span class="head-text"><span class="step-title">How do we reply to you?</span><span class="step-sub">Name and email only. Rest optional, below.</span></span><span class="step-state" data-step-state hidden aria-hidden="true">✓</span><span class="step-chev" aria-hidden="true">▾</span></button>
+      <div class="step-body" id="stepBody4" role="region" aria-labelledby="stepHead4" hidden>
+      <div class="stack">
+        <div class="field">
+          <label class="lbl" for="fName">Your name</label>
+          <input id="fName" type="text" autocomplete="name" placeholder="e.g. Alex Rivera" />
+          <p class="field-error" id="errName">Enter your name.</p>
+        </div>
+        <div class="field">
+          <label class="lbl" for="fEmail">Email address</label>
+          <p class="hint">Quote sent here.</p>
+          <input id="fEmail" type="email" autocomplete="email" placeholder="you@example.com" />
+          <p class="field-error" id="errEmail">Enter your email.</p>
+        </div>
+        <details class="add-block" id="contactBlock">
+          <summary><span class="plus">+</span> Phone &amp; delivery <span class="optional">(all optional)</span><span class="added-badge" id="badge-contactBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
+          <div class="add-body">
+            <div class="field">
+              <label class="lbl" for="fPhone">Phone</label>
+              <p class="hint">If you prefer text or call.</p>
+              <input id="fPhone" type="tel" autocomplete="tel" placeholder="(808) 555-0142" />
+            </div>
+            <div class="field">
+              <span class="lbl">Pickup or posting?</span>
+              <div class="pill-group" role="radiogroup" aria-label="Pickup or posting">
+                <label class="pill"><input type="radio" name="fulfil" value="I’ll pick up" /> I’ll pick up</label>
+                <label class="pill"><input type="radio" name="fulfil" value="Please post it" /> Please post it</label>
+                <label class="pill"><input type="radio" name="fulfil" value="Not sure yet" /> Not sure yet</label>
+              </div>
+            </div>
+            <div class="field" id="shipField" style="display:none">
+              <label class="lbl" for="fShip">Town / ZIP for postage</label>
+              <input id="fShip" type="text" placeholder="Town + ZIP is enough for now" />
+            </div>
+          </div>
+        </details>
+      </div>
+      <div class="step-next"><button type="button" class="btn btn-primary" data-next>Continue →</button></div>
+      </div>
+    </div>
+
+    <div class="submit-card">
+      <h2>Ready?</h2>
+      <p>Free to send. No obligation. Work quoted in order:</p>
+      <ol class="quote-steps">
+        <li><span class="qs-num">1</span><span><b>Part 1 — Design first, charged if needed.</b> Quoted separately. Starts after approval. Print-ready file? Skip this.</span></li>
+        <li><span class="qs-num">2</span><span><b>Part 2 — Print price.</b> Grams, time, finishing set price and date. No final print price before the design is finished.</span></li>
+      </ol>
+      <label class="agree"><input type="checkbox" id="fAgree" /><span><strong>Request only</strong> — no payment due. Design (if needed) is charged and quoted first. Print price comes only after the design is finished.</span></label>
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="btnSummary">Submit request</button>
+      </div>
+      <div class="error-msg" id="formError" role="alert"></div>
+      <p class="form-note">No email app needed. You’ll see confirmation here once sent.</p>
+      <p style="margin:10px 0 0;font-size:.88rem;opacity:.85">Questions about 3D printing? <a href="mailto:wedab3d@gmail.com" style="color:inherit;text-decoration:underline;font-weight:700">wedab3d@gmail.com</a></p>
+    </div>
+
+    <section class="summary" id="summarySection" aria-labelledby="sumTitle">
+      <div class="summary-head"><div><h2 id="sumTitle">Request received</h2><p id="sumSub">We’ll reply to your email. Keep your reference.</p></div><span class="mono" style="font-size:12px;font-weight:700;background:var(--surface);border:1px solid var(--line);padding:6px 10px;border-radius:999px" id="sumRef">REF —</span></div>
+      <pre id="summaryText" tabindex="0"></pre>
+      <div class="summary-actions">
+        <button type="button" class="btn btn-primary" id="btnCopy" style="flex:0 1 auto">Copy summary</button>
+        <button type="button" class="btn" id="btnDownload">Download .txt</button>
+      </div>
+      <p style="margin:0;padding:0 18px 14px;font-size:.85rem;color:var(--muted)">Support for 3D printing: <a href="mailto:wedab3d@gmail.com">wedab3d@gmail.com</a></p>
+    </section>
+  </form>
+</main>
+
+<footer><div class="foot"><span><strong>D.A.B. 3D</strong> · Dream Above &amp; Beyond · Hilo, Hawaiʻi</span><span><a href="https://vyrion.earth/dab-3d-concept">vyrion.earth/dab-3d-concept</a> · Support: <a href="mailto:wedab3d@gmail.com">wedab3d@gmail.com</a></span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var form=$('orderForm'), toastEl=$('toast'), toastTimer=null;
+  function toast(m){toastEl.textContent=m;toastEl.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(function(){toastEl.classList.remove('show')},2600)}
+  function val(id){var e=$(id);return e?(e.value||'').trim():''}
+  function radioValue(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:''}
+  function needsDesign(){var h=radioValue('have');return h==='A photo, sketch or logo'||h==='Just an idea'}
+  function designStageText(){var h=radioValue('have');if(h==='A photo, sketch or logo'||h==='Just an idea')return 'Part 1 — Design needed: charged, quoted & done first';if(h==='A 3D file')return 'Part 1 — Skipped if file is print-ready (design charged only if fixes/changes needed)';if(h==='A link to a model')return 'Part 1 — Skipped if linked model is used as-is (design charged only if changes needed)';return '—'}
+  function updateDesignNote(){var n=$('designNote');if(!n)return;var h=radioValue('have');n.className='design-note';n.innerHTML='';if(h==='A photo, sketch or logo'||h==='Just an idea'){n.classList.add('show','design');n.innerHTML='<strong>Part 1: Design charged.</strong> No print-ready file yet. Design quoted first. After approval, exact print price is worked out (Part 2).';}else if(h==='A 3D file'||h==='A link to a model'){n.classList.add('show','direct');n.innerHTML='<strong>Part 2: Print price.</strong> Print-ready, used as-is = no design charge. Fixes or changes = design charged, quoted first.';}}
+  document.querySelectorAll('input[name="have"]').forEach(function(r){r.addEventListener('change',updateDesignNote)});
+  var stepEls=Array.prototype.slice.call(document.querySelectorAll('[data-step]'));
+  var stepHeads=stepEls.map(function(s){return s.querySelector('.step-head')});
+  var stepBodies=stepEls.map(function(s){return s.querySelector('.step-body')});
+  var currentOpen=0, suppressUntil=0;
+  var reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function setStep(i,open){stepEls[i].classList.toggle('is-open',open);stepHeads[i].setAttribute('aria-expanded',open?'true':'false');stepBodies[i].hidden=!open}
+  function scrollToStep(i){var y=stepEls[i].getBoundingClientRect().top+window.scrollY-68;window.scrollTo({top:y,behavior:reduceMotion?'auto':'smooth'})}
+  function openStep(i,opts){opts=opts||{};stepEls.forEach(function(s,j){setStep(j,j===i)});currentOpen=i;suppressUntil=Date.now()+900;if(opts.scroll)scrollToStep(i)}
+  stepHeads.forEach(function(h,i){h.addEventListener('click',function(){if(currentOpen===i){setStep(i,false);currentOpen=-1;suppressUntil=Date.now()+900}else{openStep(i)}})});
+  document.querySelectorAll('[data-next]').forEach(function(b){b.addEventListener('click',function(){var wrap=b.closest?b.closest('[data-step]'):null;var i=wrap?stepEls.indexOf(wrap):-1;if(i>-1&&i<stepEls.length-1){openStep(i+1,{scroll:true});if(stepHeads[i+1].focus)stepHeads[i+1].focus({preventScroll:true})}else{var sc=document.querySelector('.submit-card');if(sc)sc.scrollIntoView({behavior:reduceMotion?'auto':'smooth',block:'start'})}})});
+  function syncShip(){$('shipField').style.display=radioValue('fulfil')==='Please post it'?'':'none'}
+  document.querySelectorAll('input[name="fulfil"]').forEach(function(r){r.addEventListener('change',syncShip)}); syncShip();
+  $('fUpload').addEventListener('change',function(){
+    var f=this.files&&this.files[0];
+    $('fileName').innerHTML=f?('Selected: <b></b>'):'';
+    if(f)$('fileName').querySelector('b').textContent=f.name;
+    updateProgress();
+  });
+  function essentials(){var n=0;if(val('fDesc'))n++;if(radioValue('have'))n++;if(val('fName'))n++;if(val('fEmail'))n++;return n}
+  function updateProgress(){var n=essentials();$('progressLabel').textContent=n+' of 4';$('progressBar').style.width=(n/4*100)+'%'}
+  function setBadge(id,has){var b=$(id);if(b)b.hidden=!has}
+  function updateBadges(){
+    var up=$('fUpload').files&&$('fUpload').files[0];
+    setBadge('badge-addBlock',!!(up||val('fLink')));
+    setBadge('badge-detailsBlock',!!(val('fSize')||radioValue('use')||val('fColorMat')||val('fWording')||val('fFinish')));
+    setBadge('badge-timingBlock',!!(val('fDate')||radioValue('budget')));
+    setBadge('badge-contactBlock',!!(val('fPhone')||radioValue('fulfil')||val('fShip')));
+  }
+  var qtyTouched=false;
+  $('fQty').addEventListener('input',function(){qtyTouched=true});
+  function updateStepStates(){var st=document.querySelectorAll('[data-step-state]');if(!st.length)return;var detailsFilled=!!(val('fSize')||radioValue('use')||val('fColorMat')||val('fWording')||val('fFinish'));var done=[!!(val('fDesc')&&radioValue('have')),!!(qtyTouched||detailsFilled),!!(val('fDate')||radioValue('budget')),!!(val('fName')&&val('fEmail'))];st.forEach(function(el,i){el.hidden=!done[i]})}
+  function updateAll(){updateProgress();updateBadges();updateDesignNote();updateStepStates()}
+  form.addEventListener('input',updateAll);form.addEventListener('change',updateAll);updateAll();
+  function buildSummary(){
+    var dateVal=val('fDate'),dateNice=dateVal;
+    if(dateVal){try{dateNice=new Date(dateVal+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',year:'numeric',month:'short',day:'numeric'})}catch(e){}}
+    var ref='DAB-'+new Date().toISOString().slice(0,10).replace(/-/g,'')+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
+    var up=$('fUpload').files&&$('fUpload').files[0]?$('fUpload').files[0].name:'';
+    var L=[];L.push('D.A.B. 3D — CUSTOM ORDER REQUEST');L.push('Dream Above & Beyond  ·  Ref: '+ref);L.push('—'.repeat(44));L.push('');
+    L.push('WHAT TO MAKE');L.push('Description: '+(val('fDesc')||'—'));L.push('Client has: '+(radioValue('have')||'—'));L.push('Quoting path: '+designStageText());if(up)L.push('Upload: '+up);if(val('fLink'))L.push('Link: '+val('fLink'));L.push('');
+    L.push('DETAILS');L.push('Quantity: '+(val('fQty')||'1'));if(val('fSize'))L.push('Size: '+val('fSize'));if(radioValue('use'))L.push('Used for: '+radioValue('use'));if(val('fColorMat'))L.push('Colour / material: '+val('fColorMat'));if(val('fWording'))L.push('Exact wording: '+val('fWording'));if(val('fFinish'))L.push('Look / feel: '+val('fFinish'));L.push('');
+    L.push('TIMING & BUDGET');L.push('Date needed in hand: '+(dateNice||'Flexible'));if(radioValue('budget'))L.push('Rough budget (total — design + print): '+radioValue('budget'));L.push('');
+    L.push('CLIENT');L.push('Name: '+(val('fName')||'—'));L.push('Email: '+(val('fEmail')||'—'));if(val('fPhone'))L.push('Phone: '+val('fPhone'));if(radioValue('fulfil'))L.push('Pickup / posting: '+radioValue('fulfil'));if(val('fShip'))L.push('Post to: '+val('fShip'));L.push('');L.push('—'.repeat(44));L.push('QUOTING ORDER');L.push('Part 1 — DESIGN (charged, if needed): quoted & approved first.');L.push('Part 2 — PRINT: slice sets exact price & ready date.');L.push('Client confirmed: request only until written quote approved.');L.push('50% deposit starts the print.');
+    return {text:L.join('\n'),ref:ref};
+  }
+  function setErr(inputId,errId,bad){var inp=$(inputId),err=$(errId);if(inp)inp.classList.toggle('invalid',bad);if(err)err.classList.toggle('show',bad);return bad}
+  function showSummary(){
+    var badDesc=setErr('fDesc','errDesc',!val('fDesc'));
+    var badHave=!radioValue('have');$('errHave').classList.toggle('show',badHave);
+    var badName=setErr('fName','errName',!val('fName'));
+    var badEmail=setErr('fEmail','errEmail',!val('fEmail'));
+    var badAgree=!$('fAgree').checked;
+    var items=[];
+    if(badDesc)items.push('<a href="#fDesc">what you’d like made</a>');
+    if(badHave)items.push('<a href="#haveLbl">what you have to show us</a>');
+    if(badName)items.push('<a href="#fName">your name</a>');
+    if(badEmail)items.push('<a href="#fEmail">your email address</a>');
+    if(badAgree)items.push('the tick box above');
+    var err=$('formError');
+    if(items.length){var firstStep=(badDesc||badHave)?0:((badName||badEmail)?3:-1);if(firstStep>-1)openStep(firstStep);err.innerHTML='Missing: <ul><li>'+items.join('</li><li>')+'</li></ul>';err.classList.add('show');err.scrollIntoView({behavior:'smooth',block:'center'});return}
+    err.classList.remove('show');var s=buildSummary();$('summaryText').textContent=s.text;$('sumRef').textContent='REF '+s.ref;
+    var btn=$('btnSummary');var originalText=btn.textContent;btn.disabled=true;btn.textContent='Sending…';
+    var sec=$('summarySection');var titleEl=$('sumTitle');var subEl=$('sumSub');
+    if(titleEl)titleEl.textContent='Sending…';
+    if(subEl)subEl.textContent='Sending your request to D.A.B. 3D…';
+    sec.classList.add('show');sec.scrollIntoView({behavior:'smooth',block:'start'});
+    function onSent(){btn.disabled=false;btn.textContent=originalText;if(titleEl)titleEl.textContent='Request received';if(subEl)subEl.textContent='We’ll reply to '+(val('fEmail')||'your email')+'. Keep your reference. Support: wedab3d@gmail.com';toast('Request sent.');}
+    function onFailed(){btn.disabled=false;btn.textContent=originalText;if(titleEl)titleEl.textContent='Couldn’t send automatically';if(subEl)subEl.textContent='Copy or download your summary below and email it to wedab3d@gmail.com, or try Submit again.';toast('Couldn’t send — use copy or download below.');}
+    if(!window.fetch){onFailed();return;}
+    var subj='D.A.B. 3D Custom Request — '+(val('fWording')||'Custom print request')+' ('+s.ref+')';
+    var endpoint='https://formsubmit.co/ajax/wedab3d@gmail.com';
+    var upFile=$('fUpload').files&&$('fUpload').files[0];
+    var fetchOpts;
+    if(upFile){
+      var fd=new FormData();
+      fd.append('name',val('fName'));fd.append('email',val('fEmail'));fd.append('_replyto',val('fEmail'));fd.append('_subject',subj);fd.append('message',s.text);fd.append('_captcha','false');fd.append('_template','table');fd.append('attachment',upFile);
+      fetchOpts={method:'POST',headers:{'Accept':'application/json'},body:fd};
+    }else{
+      var payload={name:val('fName'),email:val('fEmail'),_replyto:val('fEmail'),_subject:subj,message:s.text,_captcha:'false',_template:'table'};
+      fetchOpts={method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)};
+    }
+    fetch(endpoint,fetchOpts).then(function(r){
+      return r.json().catch(function(){return {};}).then(function(data){
+        if(r.ok&&!(data&&(data.success==='false'||data.success===false))){onSent();}else{onFailed();}
+      });
+    }).catch(function(){onFailed();});
+  }
+  $('btnSummary').addEventListener('click',showSummary);
+  $('formError').addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var id=(a.getAttribute('href')||'').slice(1);var t=id?$(id):null;if(!t||!t.closest)return;var wrap=t.closest('[data-step]');if(wrap){var i=stepEls.indexOf(wrap);if(i>-1&&currentOpen!==i)openStep(i)}});
+  $('btnCopy').addEventListener('click',function(){var t=$('summaryText').textContent;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){toast('Copied.')},function(){fallbackCopy(t)})}else fallbackCopy(t)});
+  function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast('Copied — paste it anywhere to send.')}catch(e){toast('Copy the summary text manually.')}document.body.removeChild(ta)}
+  $('btnDownload').addEventListener('click',function(){var t=$('summaryText').textContent,b=new Blob([t],{type:'text/plain;charset=utf-8'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='DAB-3D-request-'+(val('fWording')||'summary').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'')+'.txt';document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(function(){URL.revokeObjectURL(u)},800);toast('Downloaded.')});
+})();
+</script>
+</body>
+</html>
