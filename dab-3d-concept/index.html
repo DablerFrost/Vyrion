@@ -503,20 +503,15 @@
     function onFailed(){btn.disabled=false;btn.textContent=originalText;if(titleEl)titleEl.textContent='Couldn’t send automatically';if(subEl)subEl.textContent='Copy or download your summary below and email it to wedab3d@gmail.com, or try Submit again.';toast('Couldn’t send — use copy or download below.');}
     if(!window.fetch){onFailed();return;}
     var subj='D.A.B. 3D Custom Request — '+(val('fWording')||'Custom print request')+' ('+s.ref+')';
-    var endpoint='https://formsubmit.co/ajax/wedab3d@gmail.com';
+    var endpoint='https://usebasin.com/f/24b5649c81dd';
     var upFile=$('fUpload').files&&$('fUpload').files[0];
-    var fetchOpts;
-    if(upFile){
-      var fd=new FormData();
-      fd.append('name',val('fName'));fd.append('email',val('fEmail'));fd.append('_replyto',val('fEmail'));fd.append('_subject',subj);fd.append('message',s.text);fd.append('_captcha','false');fd.append('_template','table');fd.append('attachment',upFile);
-      fetchOpts={method:'POST',headers:{'Accept':'application/json'},body:fd};
-    }else{
-      var payload={name:val('fName'),email:val('fEmail'),_replyto:val('fEmail'),_subject:subj,message:s.text,_captcha:'false',_template:'table'};
-      fetchOpts={method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)};
-    }
+    var fd=new FormData();
+    fd.append('name',val('fName'));fd.append('email',val('fEmail'));fd.append('_replyto',val('fEmail'));fd.append('_subject',subj);fd.append('message',s.text);fd.append('_captcha','false');fd.append('_template','table');
+    if(upFile){fd.append('attachment',upFile);}
+    var fetchOpts={method:'POST',headers:{'Accept':'application/json'},body:fd};
     fetch(endpoint,fetchOpts).then(function(r){
       return r.json().catch(function(){return {};}).then(function(data){
-        if(r.ok&&!(data&&(data.success==='false'||data.success===false))){onSent();}else{onFailed();}
+        if(r.ok&&data&&(data.success===true||data.success==='true')){onSent();}else{onFailed();}
       });
     }).catch(function(){onFailed();});
   }
