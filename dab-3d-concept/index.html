@@ -71,6 +71,13 @@
   .design-note.design{background:var(--accent-soft);border:1px solid color-mix(in srgb, var(--accent) 35%, transparent);color:var(--ink)}
   .design-note.direct{background:var(--ok-soft);border:1px solid color-mix(in srgb, var(--ok) 35%, transparent);color:var(--ink)}
   .design-note strong{display:block;margin-bottom:2px}
+  .flow-step{display:inline-flex;align-items:center;gap:7px;font-weight:700;color:var(--ink)}
+  .flow-num{width:24px;height:24px;border-radius:50%;background:var(--accent);color:#083344;font-weight:800;font-size:.85rem;display:grid;place-items:center;flex:0 0 auto}
+  .how-strip{justify-content:center;gap:10px;padding:14px 16px}
+  .stage{display:flex;gap:14px;align-items:flex-start}
+  .stage-big{font-size:2rem;line-height:1;color:var(--accent-deep);flex:0 0 auto;width:44px;height:44px;border-radius:8px;background:var(--accent-soft);display:grid;place-items:center}
+  .submit-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px;font-size:.93rem}
+  .submit-flow b{background:var(--accent);color:#083344;border-radius:50%;width:22px;height:22px;display:inline-grid;place-items:center;font-size:.8rem;margin-right:2px}
   .quote-steps{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
   .quote-steps li{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:5px;padding:10px 12px;font-size:.93rem;line-height:1.45}
   .quote-steps .qs-num{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#083344;font-weight:800;font-size:.85rem;display:grid;place-items:center;margin-top:1px}
@@ -190,35 +197,37 @@
 </div></header>
 <nav class="subnav" aria-label="Breadcrumb"><div class="subnav-inner">
   <a href="https://vyrion.earth">vyrion.earth</a><span class="crumb-sep" aria-hidden="true">/</span><span class="crumb-here" aria-current="page">dab-3d-concept</span>
-  <span class="subnav-links"><a href="https://vyrion.earth">← VYRION home</a><a href="https://vyrion.earth/dab-3d-quote/">D.A.B. 3D Quote →</a></span>
+  <span class="subnav-links"><a href="https://vyrion.earth">← VYRION home</a></span>
 </div></nav>
 
 <div class="hero">
   <div class="hero-top">
-    <p class="eyebrow">D.A.B. 3D Concept · Custom design &amp; 3D print request</p>
+    <p class="eyebrow">Custom 3D Prints</p>
     <h1>Tell us your idea.</h1>
-    <p class="hero-sub">Idea, photo, sketch, link or 3D file all work. <strong>Design work is charged first.</strong> Print price comes only after the design is finished.</p>
-    <p class="hero-note">No trademarked characters or logos you don’t own. No weapons.</p>
+    <p class="hero-sub">Send what you have — idea, photo, sketch or file.<br><strong>Design first (charged). Print price after.</strong></p>
+    <p class="hero-note">✕ Logos / characters you don’t own &nbsp;·&nbsp; ✕ Weapons</p>
   </div>
-  <div class="how-strip"><b>How it works:</b><span>Send idea</span><span class="dot">→</span><span><b>Part 1 · Design</b> if needed</span><span class="dot">→</span><span><b>Part 2 · Print price</b></span><span class="dot">→</span><span>Approve</span><span class="dot">→</span><span>Print</span></div>
+  <div class="how-strip" aria-label="How it works"><span class="flow-step"><span class="flow-num">1</span> Send idea</span><span class="dot">→</span><span class="flow-step"><span class="flow-num">2</span> Design</span><span class="dot">→</span><span class="flow-step"><span class="flow-num">3</span> Price</span><span class="dot">→</span><span class="flow-step"><span class="flow-num">4</span> Print</span></div>
   <div class="stages" aria-label="How quoting is organised">
     <div class="stage">
-      <span class="stage-tag">Part 1 · First</span>
+      <span class="stage-big" aria-hidden="true">✎</span>
+      <div><span class="stage-tag">Part 1 · First</span>
       <h2>Design Concept</h2>
-      <p>No print-ready file? We design it. <strong>Design is charged, quoted separately.</strong></p>
-      <p class="stage-when">Quoted first. Starts only after approval.</p>
+      <p><strong>Charged. Quoted first.</strong></p>
+      <p class="stage-when">No file? Start here.</p></div>
     </div>
     <div class="stage">
-      <span class="stage-tag">Part 2 · After design</span>
-      <h2>Print price</h2>
-      <p>Once the design is finished, we work out print cost: grams, time, finishing. Exact price and date come here.</p>
-      <p class="stage-when">Print-ready file? Skip to here.</p>
+      <span class="stage-big" aria-hidden="true">▣</span>
+      <div><span class="stage-tag">Part 2 · After design</span>
+      <h2>Print</h2>
+      <p><strong>Exact price + date.</strong></p>
+      <p class="stage-when">Have a file? Start here.</p></div>
     </div>
   </div>
 </div>
 
 <main class="wrap">
-  <div class="progress-row"><p><strong id="progressLabel">0 of 4</strong> essentials</p><div class="bar"><i id="progressBar"></i></div><p>one step at a time</p></div>
+  <div class="progress-row"><p><strong id="progressLabel">0 of 4</strong> done</p><div class="bar"><i id="progressBar"></i></div></div>
 
   <form id="orderForm" novalidate>
     <!-- 1 · The idea -->
@@ -227,33 +236,33 @@
       <div class="step-body" id="stepBody1" role="region" aria-labelledby="stepHead1">
       <div class="stack">
         <div class="field">
-          <label class="lbl" for="fDesc">What would you like made?</label>
-          <p class="hint" id="descHint">Add size, colour, and use if known. E.g. “Desk sign, café logo, 15 cm wide, white on black, for a counter.”</p>
-          <textarea id="fDesc" aria-describedby="descHint errDesc" placeholder="Piece, size, colour, use…"></textarea>
+          <label class="lbl" for="fDesc">Describe it</label>
+          <p class="hint" id="descHint">Size · colour · use — if you know them.</p>
+          <textarea id="fDesc" aria-describedby="descHint errDesc" placeholder="e.g. Desk sign, 15 cm, white on black…"></textarea>
           <p class="field-error" id="errDesc">Describe what you want made.</p>
         </div>
         <div class="field">
-          <span class="lbl" id="haveLbl">What do you have to show us?</span>
+          <span class="lbl" id="haveLbl">What do you have?</span>
           <div class="choice-grid" role="radiogroup" aria-labelledby="haveLbl">
-            <label class="choice"><input type="radio" name="have" value="A 3D file" /><span><b>A 3D file</b><small>STL, STEP, 3MF, OBJ. Print-ready = straight to print price</small></span></label>
-            <label class="choice"><input type="radio" name="have" value="A link to a model" /><span><b>A link to a model</b><small>MakerWorld, Printables, Thingiverse. Changes = design work</small></span></label>
-            <label class="choice"><input type="radio" name="have" value="A photo, sketch or logo" /><span><b>A photo, sketch or logo</b><small>Phone photo OK. Design work needed</small></span></label>
-            <label class="choice"><input type="radio" name="have" value="Just an idea" /><span><b>Just an idea</b><small>Describe above. Design work needed</small></span></label>
+            <label class="choice"><input type="radio" name="have" value="A 3D file" /><span><b>⬢ &nbsp;A 3D file</b><small>STL · STEP · 3MF · OBJ</small></span></label>
+            <label class="choice"><input type="radio" name="have" value="A link to a model" /><span><b>↗ &nbsp;A link</b><small>MakerWorld · Printables · Thingiverse</small></span></label>
+            <label class="choice"><input type="radio" name="have" value="A photo, sketch or logo" /><span><b>▣ &nbsp;Photo / sketch / logo</b><small>→ Design needed</small></span></label>
+            <label class="choice"><input type="radio" name="have" value="Just an idea" /><span><b>○ &nbsp;Just an idea</b><small>→ Design needed</small></span></label>
           </div>
           <div class="design-note" id="designNote" role="status" aria-live="polite"></div>
           <p class="field-error" id="errHave">Pick one.</p>
         </div>
         <details class="add-block" id="addBlock">
-          <summary><span class="plus">+</span> Add a file, photo or link<span class="added-badge" id="badge-addBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
+          <summary><span class="plus">+</span> Add file / photo / link <span class="optional">(optional)</span><span class="added-badge" id="badge-addBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
           <div class="add-body">
             <div class="field">
-              <label class="lbl" for="fUpload">Upload a file or photo</label>
-              <p class="hint">3D file, photo, sketch, logo or PDF. Add a ruler or coin in photos for scale.</p>
+              <label class="lbl" for="fUpload">Upload</label>
+              <p class="hint">Photo? Add a coin for scale.</p>
               <input id="fUpload" type="file" accept="image/*,.stl,.step,.stp,.3mf,.obj,.pdf" />
               <p class="file-name" id="fileName"></p>
             </div>
             <div class="field">
-              <label class="lbl" for="fLink">Or paste a link</label>
+              <label class="lbl" for="fLink">Link</label>
               <input id="fLink" type="text" inputmode="url" placeholder="https://…" />
             </div>
           </div>
@@ -265,47 +274,43 @@
 
     <!-- 2 · A few details -->
     <div class="section step" data-step>
-      <button type="button" class="step-head" id="stepHead2" aria-expanded="false" aria-controls="stepBody2" aria-label="Step 2: A few details. Quantity only, rest optional."><span class="sec-num">2</span><span class="head-text"><span class="step-title">A few details</span><span class="step-sub">Quantity only. Rest optional, below.</span></span><span class="step-state" data-step-state hidden aria-hidden="true">✓</span><span class="step-chev" aria-hidden="true">▾</span></button>
+      <button type="button" class="step-head" id="stepHead2" aria-expanded="false" aria-controls="stepBody2" aria-label="Step 2: Details"><span class="sec-num">2</span><span class="head-text"><span class="step-title">Details</span><span class="step-sub">Just quantity needed</span></span><span class="step-state" data-step-state hidden aria-hidden="true">✓</span><span class="step-chev" aria-hidden="true">▾</span></button>
       <div class="step-body" id="stepBody2" role="region" aria-labelledby="stepHead2" hidden>
       <div class="stack">
         <div class="field qty-wrap">
-          <label class="lbl" for="fQty">How many?</label>
+          <label class="lbl" for="fQty">Quantity</label>
           <input id="fQty" type="number" min="1" step="1" value="1" inputmode="numeric" />
         </div>
         <details class="add-block" id="detailsBlock">
-          <summary><span class="plus">+</span> Size, use, colour &amp; more <span class="optional">(all optional)</span><span class="added-badge" id="badge-detailsBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
+          <summary><span class="plus">+</span> Size · colour · more <span class="optional">(optional)</span><span class="added-badge" id="badge-detailsBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
           <div class="add-body">
-            <p class="opt-intro">Add only what you know.</p>
             <div class="field">
-              <label class="lbl" for="fSize">How big should it be?</label>
-              <p class="hint">Rough OK. State units: mm, cm, or inches.</p>
-              <input id="fSize" type="text" placeholder="e.g. About 250 mm wide, must be exact" />
+              <label class="lbl" for="fSize">Size</label>
+              <p class="hint">Rough is fine. mm · cm · in</p>
+              <input id="fSize" type="text" placeholder="e.g. 250 mm wide" />
             </div>
             <div class="field">
-              <span class="lbl">What will it be used for?</span>
-              <p class="hint">We choose material from this.</p>
+              <span class="lbl">Used for</span>
               <div class="choice-list">
                 <label class="choice"><input type="radio" name="use" value="Display only" /><span><b>Display only</b></span></label>
-                <label class="choice"><input type="radio" name="use" value="Everyday / functional use" /><span><b>Everyday / functional use</b><small>Must be sturdy</small></span></label>
+                <label class="choice"><input type="radio" name="use" value="Everyday / functional use" /><span><b>Everyday / functional</b></span></label>
                 <label class="choice"><input type="radio" name="use" value="Outdoor, heat or water" /><span><b>Outdoor, heat or water</b></span></label>
-                <label class="choice"><input type="radio" name="use" value="It will touch food or drink" /><span><b>It will touch food or drink</b><small>Food-safe options discussed</small></span></label>
+                <label class="choice"><input type="radio" name="use" value="It will touch food or drink" /><span><b>Touches food / drink</b></span></label>
                 <label class="choice"><input type="radio" name="use" value="Not sure" /><span><b>Not sure</b></span></label>
               </div>
             </div>
             <div class="field">
-              <label class="lbl" for="fColorMat">Colour or material, if you have one in mind</label>
-              <p class="hint">Or “no preference”. Stock confirmed in reply.</p>
-              <input id="fColorMat" type="text" placeholder="e.g. Sage green and cream, matte" />
+              <label class="lbl" for="fColorMat">Colour / material</label>
+              <input id="fColorMat" type="text" placeholder="e.g. Sage green, matte" />
             </div>
             <div class="field">
-              <label class="lbl" for="fWording">Exact wording or name to appear</label>
-              <p class="hint">Printed exactly as written. Check spelling.</p>
+              <label class="lbl" for="fWording">Exact wording</label>
+              <p class="hint">Printed as written — check spelling.</p>
               <input id="fWording" type="text" placeholder="e.g. Dirty Slippahs" />
             </div>
             <div class="field">
-              <label class="lbl" for="fFinish">How it should look or feel</label>
-              <p class="hint">Blank = standard finish.</p>
-              <input id="fFinish" type="text" placeholder="e.g. Matte, vintage feel" />
+              <label class="lbl" for="fFinish">Finish</label>
+              <input id="fFinish" type="text" placeholder="e.g. Matte" />
             </div>
           </div>
         </details>
@@ -316,20 +321,18 @@
 
     <!-- 3 · Timing & budget -->
     <div class="section step" data-step>
-      <button type="button" class="step-head" id="stepHead3" aria-expanded="false" aria-controls="stepBody3" aria-label="Step 3: Timing and budget. Optional."><span class="sec-num">3</span><span class="head-text"><span class="step-title">Timing &amp; budget</span><span class="step-sub">Deadline &amp; budget (optional).</span></span><span class="step-state" data-step-state hidden aria-hidden="true">✓</span><span class="step-chev" aria-hidden="true">▾</span></button>
+      <button type="button" class="step-head" id="stepHead3" aria-expanded="false" aria-controls="stepBody3" aria-label="Step 3: Timing and budget. Optional."><span class="sec-num">3</span><span class="head-text"><span class="step-title">Timing &amp; budget</span><span class="step-sub">Optional</span></span><span class="step-state" data-step-state hidden aria-hidden="true">✓</span><span class="step-chev" aria-hidden="true">▾</span></button>
       <div class="step-body" id="stepBody3" role="region" aria-labelledby="stepHead3" hidden>
       <div class="stack">
         <details class="add-block" id="timingBlock">
-          <summary><span class="plus">+</span> Add a deadline or budget <span class="optional">(all optional)</span><span class="added-badge" id="badge-timingBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
+          <summary><span class="plus">+</span> Deadline / budget <span class="optional">(optional)</span><span class="added-badge" id="badge-timingBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
           <div class="add-body">
             <div class="field">
-              <label class="lbl" for="fDate">Date you need it in hand</label>
-              <p class="hint">Blank = flexible.</p>
+              <label class="lbl" for="fDate">Need it by</label>
               <input id="fDate" type="date" />
             </div>
             <div class="field">
-              <span class="lbl">Rough budget</span>
-              <p class="hint">Total for design + print.</p>
+              <span class="lbl">Budget — total</span>
               <div class="pill-group" role="radiogroup" aria-label="Rough budget">
                 <label class="pill"><input type="radio" name="budget" value="Under $25" /> Under $25</label>
                 <label class="pill"><input type="radio" name="budget" value="$25 – $50" /> $25 – $50</label>
@@ -347,39 +350,37 @@
 
     <!-- 4 · Reply details -->
     <div class="section step" data-step>
-      <button type="button" class="step-head" id="stepHead4" aria-expanded="false" aria-controls="stepBody4" aria-label="Step 4: How do we reply to you? Name and email only, rest optional."><span class="sec-num">4</span><span class="head-text"><span class="step-title">How do we reply to you?</span><span class="step-sub">Name and email only. Rest optional, below.</span></span><span class="step-state" data-step-state hidden aria-hidden="true">✓</span><span class="step-chev" aria-hidden="true">▾</span></button>
+      <button type="button" class="step-head" id="stepHead4" aria-expanded="false" aria-controls="stepBody4" aria-label="Step 4: Your details"><span class="sec-num">4</span><span class="head-text"><span class="step-title">Your details</span><span class="step-sub">Name + email</span></span><span class="step-state" data-step-state hidden aria-hidden="true">✓</span><span class="step-chev" aria-hidden="true">▾</span></button>
       <div class="step-body" id="stepBody4" role="region" aria-labelledby="stepHead4" hidden>
       <div class="stack">
         <div class="field">
-          <label class="lbl" for="fName">Your name</label>
+          <label class="lbl" for="fName">Name</label>
           <input id="fName" type="text" autocomplete="name" placeholder="e.g. Alex Rivera" />
           <p class="field-error" id="errName">Enter your name.</p>
         </div>
         <div class="field">
-          <label class="lbl" for="fEmail">Email address</label>
-          <p class="hint">Quote sent here.</p>
+          <label class="lbl" for="fEmail">Email</label>
           <input id="fEmail" type="email" autocomplete="email" placeholder="you@example.com" />
           <p class="field-error" id="errEmail">Enter your email.</p>
         </div>
         <details class="add-block" id="contactBlock">
-          <summary><span class="plus">+</span> Phone &amp; delivery <span class="optional">(all optional)</span><span class="added-badge" id="badge-contactBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
+          <summary><span class="plus">+</span> Phone / delivery <span class="optional">(optional)</span><span class="added-badge" id="badge-contactBlock" hidden>Added</span><span class="chev" aria-hidden="true">▾</span></summary>
           <div class="add-body">
             <div class="field">
               <label class="lbl" for="fPhone">Phone</label>
-              <p class="hint">If you prefer text or call.</p>
               <input id="fPhone" type="tel" autocomplete="tel" placeholder="(808) 555-0142" />
             </div>
             <div class="field">
-              <span class="lbl">Pickup or posting?</span>
+              <span class="lbl">Pickup or post?</span>
               <div class="pill-group" role="radiogroup" aria-label="Pickup or posting">
-                <label class="pill"><input type="radio" name="fulfil" value="I’ll pick up" /> I’ll pick up</label>
-                <label class="pill"><input type="radio" name="fulfil" value="Please post it" /> Please post it</label>
-                <label class="pill"><input type="radio" name="fulfil" value="Not sure yet" /> Not sure yet</label>
+                <label class="pill"><input type="radio" name="fulfil" value="I’ll pick up" /> Pickup</label>
+                <label class="pill"><input type="radio" name="fulfil" value="Please post it" /> Post it</label>
+                <label class="pill"><input type="radio" name="fulfil" value="Not sure yet" /> Not sure</label>
               </div>
             </div>
             <div class="field" id="shipField" style="display:none">
-              <label class="lbl" for="fShip">Town / ZIP for postage</label>
-              <input id="fShip" type="text" placeholder="Town + ZIP is enough for now" />
+              <label class="lbl" for="fShip">Town / ZIP</label>
+              <input id="fShip" type="text" placeholder="Town + ZIP" />
             </div>
           </div>
         </details>
@@ -390,28 +391,25 @@
 
     <div class="submit-card">
       <h2>Ready?</h2>
-      <p>Free to send. No obligation. Work quoted in order:</p>
-      <ol class="quote-steps">
-        <li><span class="qs-num">1</span><span><b>Part 1 — Design first, charged if needed.</b> Quoted separately. Starts after approval. Print-ready file? Skip this.</span></li>
-        <li><span class="qs-num">2</span><span><b>Part 2 — Print price.</b> Grams, time, finishing set price and date. No final print price before the design is finished.</span></li>
-      </ol>
-      <label class="agree"><input type="checkbox" id="fAgree" /><span><strong>Request only</strong> — no payment due. Design (if needed) is charged and quoted first. Print price comes only after the design is finished.</span></label>
+      <p>Free · No payment now</p>
+      <div class="submit-flow" aria-hidden="true"><span><b>1</b> Design — quoted first</span><span class="dot">→</span><span><b>2</b> Print — priced after</span></div>
+      <label class="agree"><input type="checkbox" id="fAgree" /><span><strong>Request only.</strong> Design quoted first. Print priced after design.</span></label>
       <div class="actions">
         <button type="button" class="btn btn-primary" id="btnSummary">Submit request</button>
       </div>
       <div class="error-msg" id="formError" role="alert"></div>
-      <p class="form-note">No email app needed. You’ll see confirmation here once sent.</p>
-      <p style="margin:10px 0 0;font-size:.88rem;opacity:.85">Questions about 3D printing? <a href="mailto:wedab3d@gmail.com" style="color:inherit;text-decoration:underline;font-weight:700">wedab3d@gmail.com</a></p>
+      <p class="form-note">Confirmation shows here.</p>
+      <p style="margin:10px 0 0;font-size:.88rem;opacity:.85">Questions? <a href="mailto:wedab3d@gmail.com" style="color:inherit;text-decoration:underline;font-weight:700">wedab3d@gmail.com</a></p>
     </div>
 
     <section class="summary" id="summarySection" aria-labelledby="sumTitle">
-      <div class="summary-head"><div><h2 id="sumTitle">Request received</h2><p id="sumSub">We’ll reply to your email. Keep your reference.</p></div><span class="mono" style="font-size:12px;font-weight:700;background:var(--surface);border:1px solid var(--line);padding:6px 10px;border-radius:999px" id="sumRef">REF —</span></div>
+      <div class="summary-head"><div><h2 id="sumTitle">Request received</h2><p id="sumSub">Keep your reference.</p></div><span class="mono" style="font-size:12px;font-weight:700;background:var(--surface);border:1px solid var(--line);padding:6px 10px;border-radius:999px" id="sumRef">REF —</span></div>
       <pre id="summaryText" tabindex="0"></pre>
       <div class="summary-actions">
         <button type="button" class="btn btn-primary" id="btnCopy" style="flex:0 1 auto">Copy summary</button>
         <button type="button" class="btn" id="btnDownload">Download .txt</button>
       </div>
-      <p style="margin:0;padding:0 18px 14px;font-size:.85rem;color:var(--muted)">Support for 3D printing: <a href="mailto:wedab3d@gmail.com">wedab3d@gmail.com</a></p>
+      <p style="margin:0;padding:0 18px 14px;font-size:.85rem;color:var(--muted)">Support: <a href="mailto:wedab3d@gmail.com">wedab3d@gmail.com</a></p>
     </section>
   </form>
 </main>
@@ -428,7 +426,7 @@
   function radioValue(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:''}
   function needsDesign(){var h=radioValue('have');return h==='A photo, sketch or logo'||h==='Just an idea'}
   function designStageText(){var h=radioValue('have');if(h==='A photo, sketch or logo'||h==='Just an idea')return 'Part 1 — Design needed: charged, quoted & done first';if(h==='A 3D file')return 'Part 1 — Skipped if file is print-ready (design charged only if fixes/changes needed)';if(h==='A link to a model')return 'Part 1 — Skipped if linked model is used as-is (design charged only if changes needed)';return '—'}
-  function updateDesignNote(){var n=$('designNote');if(!n)return;var h=radioValue('have');n.className='design-note';n.innerHTML='';if(h==='A photo, sketch or logo'||h==='Just an idea'){n.classList.add('show','design');n.innerHTML='<strong>Part 1: Design charged.</strong> No print-ready file yet. Design quoted first. After approval, exact print price is worked out (Part 2).';}else if(h==='A 3D file'||h==='A link to a model'){n.classList.add('show','direct');n.innerHTML='<strong>Part 2: Print price.</strong> Print-ready, used as-is = no design charge. Fixes or changes = design charged, quoted first.';}}
+  function updateDesignNote(){var n=$('designNote');if(!n)return;var h=radioValue('have');n.className='design-note';n.innerHTML='';if(h==='A photo, sketch or logo'||h==='Just an idea'){n.classList.add('show','design');n.innerHTML='<strong>→ Part 1: Design</strong> — charged, quoted first. Print price after.';}else if(h==='A 3D file'||h==='A link to a model'){n.classList.add('show','direct');n.innerHTML='<strong>→ Part 2: Print price</strong> — no design charge as-is. Changes = design first.';}}
   document.querySelectorAll('input[name="have"]').forEach(function(r){r.addEventListener('change',updateDesignNote)});
   var stepEls=Array.prototype.slice.call(document.querySelectorAll('[data-step]'));
   var stepHeads=stepEls.map(function(s){return s.querySelector('.step-head')});
