@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-04T01:13:51.563Z",
+    "generatedAt": "2026-12-04T20:58:28.064Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
@@ -273,12 +273,113 @@
       ]
     },
     "hazards": {
-      "totalActive": 34,
+      "totalActive": 39,
       "byCategory": {
-        "Wildfires": 24,
+        "Severe Storms": 2,
+        "Wildfires": 27,
         "Sea and Lake Ice": 10
       },
       "events": [
+        {
+          "id": "EONET_26868",
+          "title": "Tropical Cyclone Xavier",
+          "categories": [
+            "Severe Storms"
+          ],
+          "sources": [
+            "JTWC"
+          ],
+          "geometry": {
+            "magnitudeValue": 40,
+            "magnitudeUnit": "kts",
+            "date": "2026-12-04T12:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              171.5,
+              -11.2
+            ]
+          }
+        },
+        {
+          "id": "EONET_26869",
+          "title": "Tropical Cyclone Bertrand",
+          "categories": [
+            "Severe Storms"
+          ],
+          "sources": [
+            "JTWC"
+          ],
+          "geometry": {
+            "magnitudeValue": 85,
+            "magnitudeUnit": "kts",
+            "date": "2026-12-04T06:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              87.8,
+              -5.4
+            ]
+          }
+        },
+        {
+          "id": "EONET_26866",
+          "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+          "categories": [
+            "Wildfires"
+          ],
+          "sources": [
+            "IRWIN"
+          ],
+          "geometry": {
+            "magnitudeValue": 620,
+            "magnitudeUnit": "acres",
+            "date": "2026-12-02T08:15:00Z",
+            "type": "Point",
+            "coordinates": [
+              -86.753737,
+              31.0263
+            ]
+          }
+        },
+        {
+          "id": "EONET_26865",
+          "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+          "categories": [
+            "Wildfires"
+          ],
+          "sources": [
+            "IRWIN"
+          ],
+          "geometry": {
+            "magnitudeValue": 747,
+            "magnitudeUnit": "acres",
+            "date": "2026-12-01T10:16:00Z",
+            "type": "Point",
+            "coordinates": [
+              -118.710841,
+              42.936235
+            ]
+          }
+        },
+        {
+          "id": "EONET_26867",
+          "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+          "categories": [
+            "Wildfires"
+          ],
+          "sources": [
+            "IRWIN"
+          ],
+          "geometry": {
+            "magnitudeValue": 1297,
+            "magnitudeUnit": "acres",
+            "date": "2026-12-01T08:58:00Z",
+            "type": "Point",
+            "coordinates": [
+              -95.249783,
+              29.156017
+            ]
+          }
+        },
         {
           "id": "EONET_26791",
           "title": "Wildfire Dugger, Cleburne, Alabama",
@@ -779,107 +880,6 @@
               32.446972
             ]
           }
-        },
-        {
-          "id": "EONET_26577",
-          "title": "Prescribed Fire Strawberry RX, Wasatch, Utah",
-          "categories": [
-            "Wildfires"
-          ],
-          "sources": [
-            "IRWIN"
-          ],
-          "geometry": {
-            "magnitudeValue": 635,
-            "magnitudeUnit": "acres",
-            "date": "2026-11-10T17:06:00Z",
-            "type": "Point",
-            "coordinates": [
-              -111.2668,
-              40.31
-            ]
-          }
-        },
-        {
-          "id": "EONET_26333",
-          "title": "Prescribed Fire Compartment 170 RX, Greene, Georgia",
-          "categories": [
-            "Wildfires"
-          ],
-          "sources": [
-            "IRWIN"
-          ],
-          "geometry": {
-            "magnitudeValue": 643,
-            "magnitudeUnit": "acres",
-            "date": "2026-11-09T16:30:00Z",
-            "type": "Point",
-            "coordinates": [
-              -83.259363,
-              33.747313
-            ]
-          }
-        },
-        {
-          "id": "EONET_26663",
-          "title": "Prescribed Fire 3R RX - ROCKY MP, Stevens, Washington",
-          "categories": [
-            "Wildfires"
-          ],
-          "sources": [
-            "IRWIN"
-          ],
-          "geometry": {
-            "magnitudeValue": 550,
-            "magnitudeUnit": "acres",
-            "date": "2026-11-09T11:50:00Z",
-            "type": "Point",
-            "coordinates": [
-              -117.618779,
-              48.387611
-            ]
-          }
-        },
-        {
-          "id": "EONET_2736",
-          "title": "Iceberg B22A",
-          "categories": [
-            "Sea and Lake Ice"
-          ],
-          "sources": [
-            "BYU_ICE",
-            "NATICE"
-          ],
-          "geometry": {
-            "magnitudeValue": 725,
-            "magnitudeUnit": "NM^2",
-            "date": "2026-11-06T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              163.59,
-              -69.59
-            ]
-          }
-        },
-        {
-          "id": "EONET_6320",
-          "title": "Iceberg A81",
-          "categories": [
-            "Sea and Lake Ice"
-          ],
-          "sources": [
-            "NATICE"
-          ],
-          "geometry": {
-            "magnitudeValue": 700,
-            "magnitudeUnit": "NM^2",
-            "date": "2026-11-26T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              -35.52,
-              -53.85
-            ]
-          }
         }
       ]
     },
@@ -889,55 +889,55 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": -1.6,
-          "surface_pressure": 989.7,
-          "wind_speed_10m": 2.68,
+          "temperature_2m": -3.7,
+          "surface_pressure": 990.6,
+          "wind_speed_10m": 5,
           "relative_humidity_2m": 95
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "temperature_2m": 8.5,
-          "surface_pressure": 1017.4,
-          "wind_speed_10m": 9.09,
-          "relative_humidity_2m": 74
+          "temperature_2m": 8.4,
+          "surface_pressure": 1029.8,
+          "wind_speed_10m": 3.65,
+          "relative_humidity_2m": 59
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 20.4,
-          "surface_pressure": 915.5,
-          "wind_speed_10m": 2.95,
-          "relative_humidity_2m": 96
+          "temperature_2m": 25,
+          "surface_pressure": 913.4,
+          "wind_speed_10m": 3.07,
+          "relative_humidity_2m": 64
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 28.7,
-          "surface_pressure": 1011.7,
-          "wind_speed_10m": 1.71,
-          "relative_humidity_2m": 79
+          "temperature_2m": 27.7,
+          "surface_pressure": 1009.5,
+          "wind_speed_10m": 2.98,
+          "relative_humidity_2m": 83
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": -0.4,
-          "surface_pressure": 1007.5,
-          "wind_speed_10m": 6.55,
-          "relative_humidity_2m": 94
+          "temperature_2m": 0.7,
+          "surface_pressure": 993.8,
+          "wind_speed_10m": 8.41,
+          "relative_humidity_2m": 96
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -24.3,
-          "surface_pressure": 739.3,
-          "wind_speed_10m": 3.74,
-          "relative_humidity_2m": 74
+          "temperature_2m": -21.7,
+          "surface_pressure": 740.4,
+          "wind_speed_10m": 6.31,
+          "relative_humidity_2m": 64
         }
       ]
     },
