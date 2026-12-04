@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-03T15:20:12.356Z",
+    "generatedAt": "2026-12-04T01:33:17.541Z",
     "layersLoaded": 3,
     "layersTotal": 4,
     "layerStatus": {
@@ -13,16 +13,19 @@
   },
   "synthesis": {
     "hazardSummary": {
-      "totalEvents": 22,
-      "categories": {},
-      "seismicCount": 22,
+      "totalEvents": 57,
+      "categories": {
+        "Wildfires": 24,
+        "Sea and Lake Ice": 10
+      },
+      "seismicCount": 23,
       "maxMagnitude": 7.4
     },
     "atmosphericSummary": {
       "referencePointCount": 6,
-      "avgTemperature_2m": null,
-      "minTemperature_2m": null,
-      "maxTemperature_2m": null
+      "avgTemperature_2m": 5.22,
+      "minTemperature_2m": -24.3,
+      "maxTemperature_2m": 28.7
     },
     "planetaryHealth": {
       "conscienceAvailable": false,
@@ -36,19 +39,19 @@
     },
     "shield": {
       "meta": {
-        "generated": "2026-12-03T15:00:16.865Z",
-        "generated_date": "2026-12-03",
+        "generated": "2026-12-04T00:58:21.108Z",
+        "generated_date": "2026-12-04",
         "script_version": "1.1",
         "window_days": 14,
-        "window_start": "2026-11-19",
-        "window_end": "2026-12-03",
-        "runtime_ms": 7843,
+        "window_start": "2026-11-20",
+        "window_end": "2026-12-04",
+        "runtime_ms": 1583,
         "seismic_live": true,
         "eonet_live": true
       },
       "threat": {
         "level": "CRITICAL",
-        "score": 18.25
+        "score": 18
       },
       "seismic": {
         "events": [
@@ -163,14 +166,6 @@
             "time": "2026-11-30T03:35:07.213Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee"
-          },
-          {
-            "id": "us6000uc4v",
-            "magnitude": 5.6,
-            "place": "southeast of the Loyalty Islands",
-            "time": "2026-11-20T00:49:14.102Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc4v"
           },
           {
             "id": "us6000ue4w",
@@ -331,14 +326,6 @@
             "time": "2026-11-24T01:32:42.417Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud3i"
-          },
-          {
-            "id": "us6000uc2q",
-            "magnitude": 5.3,
-            "place": "South Georgia Island region",
-            "time": "2026-11-19T20:07:49.383Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc2q"
           },
           {
             "id": "us6000uf3p",
@@ -543,8 +530,8 @@
           {
             "id": "us6000ue1b",
             "magnitude": 5.1,
-            "place": "73 km NNW of Phôngsali, Laos",
-            "time": "2026-11-28T01:17:42.722Z",
+            "place": "75 km NNW of Phôngsali, Laos",
+            "time": "2026-11-28T01:17:42.815Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b"
           },
@@ -589,12 +576,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc96"
           },
           {
-            "id": "us6000uc1x",
-            "magnitude": 5.1,
-            "place": "99 km WSW of Illapel, Chile",
-            "time": "2026-11-19T18:09:46.530Z",
+            "id": "us6000ufdw",
+            "magnitude": 5,
+            "place": "7 km WNW of Tonosí, Panama",
+            "time": "2026-12-03T17:42:52.208Z",
             "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc1x"
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw"
           },
           {
             "id": "us6000uf4v",
@@ -765,12 +752,20 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75468702"
           },
           {
-            "id": "us6000uc2t",
-            "magnitude": 5,
-            "place": "central East Pacific Rise",
-            "time": "2026-11-19T20:07:09.754Z",
+            "id": "us6000ufg9",
+            "magnitude": 4.9,
+            "place": "275 km ESE of Attu Station, Alaska",
+            "time": "2026-12-03T21:37:55.568Z",
             "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc2t"
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufg9"
+          },
+          {
+            "id": "us6000ufbh",
+            "magnitude": 4.9,
+            "place": "Tonga region",
+            "time": "2026-12-03T16:03:11.090Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh"
           },
           {
             "id": "us6000ufa2",
@@ -933,14 +928,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc6c"
           },
           {
-            "id": "us6000uc26",
-            "magnitude": 4.9,
-            "place": "13 km WNW of Xichang, China",
-            "time": "2026-11-19T18:41:19.631Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc26"
-          },
-          {
             "id": "us6000ufa4",
             "magnitude": 4.8,
             "place": "147 km WSW of Puerto Madero, Mexico",
@@ -1067,6 +1054,22 @@
             "time": "2026-11-20T02:57:18.070Z",
             "depth_km": 113.9,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc5s"
+          },
+          {
+            "id": "us6000ufem",
+            "magnitude": 4.7,
+            "place": "72 km WSW of Buala, Solomon Islands",
+            "time": "2026-12-03T19:25:14.899Z",
+            "depth_km": 95.7,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufem"
+          },
+          {
+            "id": "us6000ufb4",
+            "magnitude": 4.7,
+            "place": "northern Mid-Atlantic Ridge",
+            "time": "2026-12-03T14:15:06.366Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufb4"
           },
           {
             "id": "us6000uey8",
@@ -1779,18 +1782,10 @@
             "time": "2026-11-20T08:51:47.996Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udqt"
-          },
-          {
-            "id": "us6000uc3v",
-            "magnitude": 4.5,
-            "place": "236 km W of Tual, Indonesia",
-            "time": "2026-11-19T21:49:33.219Z",
-            "depth_km": 124.8,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc3v"
           }
         ],
-        "count_total": 217,
-        "count_m55_plus": 18,
+        "count_total": 216,
+        "count_m55_plus": 17,
         "count_m60_plus": 8,
         "count_m70_plus": 1,
         "count_m80_plus": 0,
@@ -1805,7 +1800,7 @@
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
-        "retrieved": "2026-12-03T15:00:09.181Z"
+        "retrieved": "2026-12-04T00:58:19.638Z"
       },
       "wildfire": {
         "events": [
@@ -1883,15 +1878,28 @@
     "atlas": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-03T15:07:15.497Z",
-        "sourcesResolved": 2,
+        "generatedAt": "2026-12-04T01:13:51.563Z",
+        "sourcesResolved": 3,
         "sourcesTotal": 6
       },
       "layers": {
         "seismic": {
-          "count": 22,
+          "count": 23,
           "maxMagnitude": 7.4,
           "events": [
+            {
+              "id": "ci41584824",
+              "magnitude": 4.01,
+              "place": "7 km WSW of Manhattan Beach, CA",
+              "time": "2026-12-03T20:05:50.510Z",
+              "coordinates": [
+                -118.47667,
+                33.84967,
+                12.7
+              ],
+              "tsunami": false,
+              "significance": 657
+            },
             {
               "id": "aka2026xvdqji",
               "magnitude": 4.8,
@@ -1916,7 +1924,7 @@
                 69.7
               ],
               "tsunami": true,
-              "significance": 869
+              "significance": 870
             },
             {
               "id": "nn00927657",
@@ -1981,7 +1989,7 @@
                 11.89
               ],
               "tsunami": true,
-              "significance": 636
+              "significance": 638
             },
             {
               "id": "ci41581512",
@@ -2138,24 +2146,619 @@
               ],
               "tsunami": true,
               "significance": 1002
-            },
-            {
-              "id": "us7000tyw8",
-              "magnitude": 5.3,
-              "place": "16 km ESE of Comandău, Romania",
-              "time": "2026-11-18T00:48:55.603Z",
-              "coordinates": [
-                26.4453,
-                45.6902,
-                126.154
-              ],
-              "tsunami": false,
-              "significance": 619
             }
           ]
         },
         "hazards": {
-          "error": "[NASA EONET] fetch failed"
+          "totalActive": 34,
+          "byCategory": {
+            "Wildfires": 24,
+            "Sea and Lake Ice": 10
+          },
+          "events": [
+            {
+              "id": "EONET_26791",
+              "title": "Wildfire Dugger, Cleburne, Alabama",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 567,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-25T10:43:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -85.567703,
+                  33.877067
+                ]
+              }
+            },
+            {
+              "id": "EONET_26792",
+              "title": "Wildfire Bagley, Lafayette, Mississippi",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 563,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-24T10:44:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -89.405333,
+                  34.478889
+                ]
+              }
+            },
+            {
+              "id": "EONET_26793",
+              "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 1126.3,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-24T08:15:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -88.5082286,
+                  42.8927838
+                ]
+              }
+            },
+            {
+              "id": "EONET_26661",
+              "title": "Wildfire Little Ridge, Highland, Virginia",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 900,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-21T23:15:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -79.791367,
+                  38.313617
+                ]
+              }
+            },
+            {
+              "id": "EONET_26662",
+              "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 2237,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-20T13:16:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -79.862117,
+                  37.8422
+                ]
+              }
+            },
+            {
+              "id": "EONET_5359",
+              "title": "Iceberg A76C",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 112,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-26T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -23.21,
+                  -58.69
+                ]
+              }
+            },
+            {
+              "id": "EONET_6051",
+              "title": "Iceberg C39",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 24,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-20T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  54,
+                  -65.32
+                ]
+              }
+            },
+            {
+              "id": "EONET_6288",
+              "title": "Iceberg D32",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 54,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-26T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -40.36,
+                  -57.8
+                ]
+              }
+            },
+            {
+              "id": "EONET_26568",
+              "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 500,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-18T14:11:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -82.7985,
+                  36.36301667
+                ]
+              }
+            },
+            {
+              "id": "EONET_26569",
+              "title": "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 1016,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-18T09:44:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -95.80795,
+                  28.762433
+                ]
+              }
+            },
+            {
+              "id": "EONET_26571",
+              "title": "Prescribed Fire OAK Compartment 29 RX, Bibb, Alabama",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 713,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-18T09:18:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -87.347136,
+                  32.945935
+                ]
+              }
+            },
+            {
+              "id": "EONET_26572",
+              "title": "Prescribed Fire rx-Lapham Good Oak 2026, Waukesha, Wisconsin",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 638,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-18T08:47:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -88.3992015,
+                  43.0403647
+                ]
+              }
+            },
+            {
+              "id": "EONET_26573",
+              "title": "Prescribed Fire STEELY MILL RX, El Dorado, California",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 1406,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-16T11:32:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -120.50025,
+                  38.619383
+                ]
+              }
+            },
+            {
+              "id": "EONET_26665",
+              "title": "Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 542,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-16T09:41:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -114.752017,
+                  47.122717
+                ]
+              }
+            },
+            {
+              "id": "EONET_26575",
+              "title": "Prescribed Fire Elk/Clark Piles RX, Coconino, Arizona",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 979,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-16T09:06:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -111.578139,
+                  35.050444
+                ]
+              }
+            },
+            {
+              "id": "EONET_26465",
+              "title": "Wildfire Range 47, Forrest, Mississippi",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 2378.77,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-13T15:18:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -89.159329,
+                  31.099822
+                ]
+              }
+            },
+            {
+              "id": "EONET_26464",
+              "title": "Wildfire 201W, Perry, Mississippi",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 2700,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-13T13:31:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -89.079783,
+                  31.119783
+                ]
+              }
+            },
+            {
+              "id": "EONET_26469",
+              "title": "Prescribed Fire rx-Northern Scuppernong, Waukesha, Wisconsin",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 1401.8,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-13T10:30:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -88.4829256,
+                  42.9241779
+                ]
+              }
+            },
+            {
+              "id": "EONET_6424",
+              "title": "Iceberg D33B",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 252,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-20T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -36.91,
+                  -55.17
+                ]
+              }
+            },
+            {
+              "id": "EONET_6523",
+              "title": "Iceberg A83",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "EO",
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 84,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-26T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -49.92,
+                  -59.09
+                ]
+              }
+            },
+            {
+              "id": "EONET_26467",
+              "title": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 500,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-12T11:59:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -117.533129,
+                  48.402056
+                ]
+              }
+            },
+            {
+              "id": "EONET_26468",
+              "title": "Prescribed Fire Holly Springs 119-1 &amp; 84-2 RX, Lafayette, Mississippi",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 729,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-12T09:20:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -89.421184,
+                  34.49329
+                ]
+              }
+            },
+            {
+              "id": "EONET_26331",
+              "title": "Wildfire Red Hill, Perry, Mississippi",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 519,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-12T00:22:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -89.063853,
+                  31.130069
+                ]
+              }
+            },
+            {
+              "id": "EONET_26332",
+              "title": "Prescribed Fire Bienville CPT 29 Sub 2 RX, Scott, Mississippi",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 660,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-11T09:57:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -89.5974,
+                  32.425
+                ]
+              }
+            },
+            {
+              "id": "EONET_26576",
+              "title": "Prescribed Fire TSK Compartment 6 RX, Macon, Alabama",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 503,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-11T08:18:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -85.653222,
+                  32.446972
+                ]
+              }
+            },
+            {
+              "id": "EONET_26577",
+              "title": "Prescribed Fire Strawberry RX, Wasatch, Utah",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 635,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-10T17:06:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -111.2668,
+                  40.31
+                ]
+              }
+            },
+            {
+              "id": "EONET_26333",
+              "title": "Prescribed Fire Compartment 170 RX, Greene, Georgia",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 643,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-09T16:30:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -83.259363,
+                  33.747313
+                ]
+              }
+            },
+            {
+              "id": "EONET_26663",
+              "title": "Prescribed Fire 3R RX - ROCKY MP, Stevens, Washington",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 550,
+                "magnitudeUnit": "acres",
+                "date": "2026-11-09T11:50:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -117.618779,
+                  48.387611
+                ]
+              }
+            },
+            {
+              "id": "EONET_2736",
+              "title": "Iceberg B22A",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "BYU_ICE",
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 725,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-06T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  163.59,
+                  -69.59
+                ]
+              }
+            },
+            {
+              "id": "EONET_6320",
+              "title": "Iceberg A81",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 700,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-11-26T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -35.52,
+                  -53.85
+                ]
+              }
+            }
+          ]
         },
         "atmospheric": {
           "referencePoints": [
@@ -2163,37 +2766,55 @@
               "name": "Arctic",
               "lat": 80,
               "lon": 0,
-              "error": "fetch_failed"
+              "temperature_2m": -1.6,
+              "surface_pressure": 989.7,
+              "wind_speed_10m": 2.68,
+              "relative_humidity_2m": 95
             },
             {
               "name": "North Atlantic",
               "lat": 50,
               "lon": -30,
-              "error": "fetch_failed"
+              "temperature_2m": 8.5,
+              "surface_pressure": 1017.4,
+              "wind_speed_10m": 9.09,
+              "relative_humidity_2m": 74
             },
             {
               "name": "Tropics West",
               "lat": 5,
               "lon": -60,
-              "error": "fetch_failed"
+              "temperature_2m": 20.4,
+              "surface_pressure": 915.5,
+              "wind_speed_10m": 2.95,
+              "relative_humidity_2m": 96
             },
             {
               "name": "Tropics East",
               "lat": 5,
               "lon": 100,
-              "error": "fetch_failed"
+              "temperature_2m": 28.7,
+              "surface_pressure": 1011.7,
+              "wind_speed_10m": 1.71,
+              "relative_humidity_2m": 79
             },
             {
               "name": "Southern Ocean",
               "lat": -55,
               "lon": 0,
-              "error": "fetch_failed"
+              "temperature_2m": -0.4,
+              "surface_pressure": 1007.5,
+              "wind_speed_10m": 6.55,
+              "relative_humidity_2m": 94
             },
             {
               "name": "Antarctic",
               "lat": -80,
               "lon": 0,
-              "error": "fetch_failed"
+              "temperature_2m": -24.3,
+              "surface_pressure": 739.3,
+              "wind_speed_10m": 3.74,
+              "relative_humidity_2m": 74
             }
           ]
         },
@@ -2211,7 +2832,7 @@
     "root": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-03T15:17:30.654Z"
+        "generatedAt": "2026-12-04T01:27:40.953Z"
       },
       "health": {
         "score": 87,
