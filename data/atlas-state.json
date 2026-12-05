@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-05T08:04:23.443Z",
+    "generatedAt": "2026-12-05T20:40:50.195Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
@@ -273,13 +273,53 @@
       ]
     },
     "hazards": {
-      "totalActive": 39,
+      "totalActive": 41,
       "byCategory": {
+        "Sea and Lake Ice": 12,
         "Severe Storms": 2,
-        "Wildfires": 27,
-        "Sea and Lake Ice": 10
+        "Wildfires": 27
       },
       "events": [
+        {
+          "id": "EONET_6423",
+          "title": "Iceberg D33A",
+          "categories": [
+            "Sea and Lake Ice"
+          ],
+          "sources": [
+            "NATICE"
+          ],
+          "geometry": {
+            "magnitudeValue": 136,
+            "magnitudeUnit": "NM^2",
+            "date": "2026-12-04T00:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              -54.97,
+              -64.63
+            ]
+          }
+        },
+        {
+          "id": "EONET_10212",
+          "title": "Iceberg B22F",
+          "categories": [
+            "Sea and Lake Ice"
+          ],
+          "sources": [
+            "NATICE"
+          ],
+          "geometry": {
+            "magnitudeValue": 98,
+            "magnitudeUnit": "NM^2",
+            "date": "2026-12-04T00:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              -175.11,
+              -67.19
+            ]
+          }
+        },
         {
           "id": "EONET_26868",
           "title": "Tropical Cyclone Xavier",
@@ -310,13 +350,13 @@
             "JTWC"
           ],
           "geometry": {
-            "magnitudeValue": 80,
+            "magnitudeValue": 75,
             "magnitudeUnit": "kts",
-            "date": "2026-12-04T18:00:00Z",
+            "date": "2026-12-05T06:00:00Z",
             "type": "Point",
             "coordinates": [
-              87.1,
-              -5.2
+              86.3,
+              -5
             ]
           }
         },
@@ -492,11 +532,11 @@
           "geometry": {
             "magnitudeValue": 112,
             "magnitudeUnit": "NM^2",
-            "date": "2026-11-26T00:00:00Z",
+            "date": "2026-12-04T00:00:00Z",
             "type": "Point",
             "coordinates": [
-              -23.21,
-              -58.69
+              -22.11,
+              -58.07
             ]
           }
         },
@@ -752,11 +792,11 @@
           "geometry": {
             "magnitudeValue": 252,
             "magnitudeUnit": "NM^2",
-            "date": "2026-11-20T00:00:00Z",
+            "date": "2026-12-04T00:00:00Z",
             "type": "Point",
             "coordinates": [
-              -36.91,
-              -55.17
+              -35.79,
+              -55.37
             ]
           }
         },
@@ -773,11 +813,11 @@
           "geometry": {
             "magnitudeValue": 84,
             "magnitudeUnit": "NM^2",
-            "date": "2026-11-26T00:00:00Z",
+            "date": "2026-12-04T00:00:00Z",
             "type": "Point",
             "coordinates": [
-              -49.92,
-              -59.09
+              -48.47,
+              -59.05
             ]
           }
         },
@@ -840,46 +880,6 @@
               31.130069
             ]
           }
-        },
-        {
-          "id": "EONET_26332",
-          "title": "Prescribed Fire Bienville CPT 29 Sub 2 RX, Scott, Mississippi",
-          "categories": [
-            "Wildfires"
-          ],
-          "sources": [
-            "IRWIN"
-          ],
-          "geometry": {
-            "magnitudeValue": 660,
-            "magnitudeUnit": "acres",
-            "date": "2026-11-11T09:57:00Z",
-            "type": "Point",
-            "coordinates": [
-              -89.5974,
-              32.425
-            ]
-          }
-        },
-        {
-          "id": "EONET_26576",
-          "title": "Prescribed Fire TSK Compartment 6 RX, Macon, Alabama",
-          "categories": [
-            "Wildfires"
-          ],
-          "sources": [
-            "IRWIN"
-          ],
-          "geometry": {
-            "magnitudeValue": 503,
-            "magnitudeUnit": "acres",
-            "date": "2026-11-11T08:18:00Z",
-            "type": "Point",
-            "coordinates": [
-              -85.653222,
-              32.446972
-            ]
-          }
         }
       ]
     },
@@ -889,54 +889,54 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": -4.3,
-          "surface_pressure": 993,
-          "wind_speed_10m": 4.85,
-          "relative_humidity_2m": 91
+          "temperature_2m": -4.1,
+          "surface_pressure": 997.6,
+          "wind_speed_10m": 1.42,
+          "relative_humidity_2m": 93
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "temperature_2m": 9.5,
-          "surface_pressure": 1028.7,
-          "wind_speed_10m": 6.82,
-          "relative_humidity_2m": 61
+          "temperature_2m": 10.8,
+          "surface_pressure": 1018.6,
+          "wind_speed_10m": 12.04,
+          "relative_humidity_2m": 86
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 19.5,
-          "surface_pressure": 912.8,
-          "wind_speed_10m": 2.6,
-          "relative_humidity_2m": 95
+          "temperature_2m": 23.8,
+          "surface_pressure": 910.8,
+          "wind_speed_10m": 2.71,
+          "relative_humidity_2m": 78
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 29.8,
-          "surface_pressure": 1006.7,
-          "wind_speed_10m": 0.98,
-          "relative_humidity_2m": 72
+          "temperature_2m": 27.7,
+          "surface_pressure": 1008.6,
+          "wind_speed_10m": 1.08,
+          "relative_humidity_2m": 79
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": 0.6,
-          "surface_pressure": 994.1,
-          "wind_speed_10m": 10.72,
-          "relative_humidity_2m": 97
+          "temperature_2m": 1.1,
+          "surface_pressure": 987,
+          "wind_speed_10m": 9.65,
+          "relative_humidity_2m": 96
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -20.3,
-          "surface_pressure": 741.4,
-          "wind_speed_10m": 9.87,
+          "temperature_2m": -20.2,
+          "surface_pressure": 739,
+          "wind_speed_10m": 8.88,
           "relative_humidity_2m": 60
         }
       ]
