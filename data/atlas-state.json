@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-05T20:40:50.195Z",
+    "generatedAt": "2026-12-06T07:50:49.133Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
@@ -86,7 +86,7 @@
             138.61
           ],
           "tsunami": true,
-          "significance": 804
+          "significance": 805
         },
         {
           "id": "us6000uee5",
@@ -273,11 +273,11 @@
       ]
     },
     "hazards": {
-      "totalActive": 41,
+      "totalActive": 39,
       "byCategory": {
-        "Sea and Lake Ice": 12,
+        "Sea and Lake Ice": 11,
         "Severe Storms": 2,
-        "Wildfires": 27
+        "Wildfires": 26
       },
       "events": [
         {
@@ -350,13 +350,13 @@
             "JTWC"
           ],
           "geometry": {
-            "magnitudeValue": 75,
+            "magnitudeValue": 85,
             "magnitudeUnit": "kts",
-            "date": "2026-12-05T06:00:00Z",
+            "date": "2026-12-05T18:00:00Z",
             "type": "Point",
             "coordinates": [
-              86.3,
-              -5
+              85.5,
+              -5.2
             ]
           }
         },
@@ -781,6 +781,26 @@
           }
         },
         {
+          "id": "EONET_6320",
+          "title": "Iceberg A81",
+          "categories": [
+            "Sea and Lake Ice"
+          ],
+          "sources": [
+            "NATICE"
+          ],
+          "geometry": {
+            "magnitudeValue": 700,
+            "magnitudeUnit": "NM^2",
+            "date": "2026-12-04T00:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              -36.38,
+              -53.57
+            ]
+          }
+        },
+        {
           "id": "EONET_6424",
           "title": "Iceberg D33B",
           "categories": [
@@ -797,6 +817,26 @@
             "coordinates": [
               -35.79,
               -55.37
+            ]
+          }
+        },
+        {
+          "id": "EONET_6474",
+          "title": "Iceberg D35",
+          "categories": [
+            "Sea and Lake Ice"
+          ],
+          "sources": [
+            "NATICE"
+          ],
+          "geometry": {
+            "magnitudeValue": 90,
+            "magnitudeUnit": "NM^2",
+            "date": "2026-11-13T00:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              -43.29,
+              -59.8
             ]
           }
         },
@@ -822,62 +862,22 @@
           }
         },
         {
-          "id": "EONET_26467",
-          "title": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
+          "id": "EONET_12618",
+          "title": "Iceberg A84",
           "categories": [
-            "Wildfires"
+            "Sea and Lake Ice"
           ],
           "sources": [
-            "IRWIN"
+            "NATICE"
           ],
           "geometry": {
-            "magnitudeValue": 500,
-            "magnitudeUnit": "acres",
-            "date": "2026-11-12T11:59:00Z",
+            "magnitudeValue": 72,
+            "magnitudeUnit": "NM^2",
+            "date": "2026-12-04T00:00:00Z",
             "type": "Point",
             "coordinates": [
-              -117.533129,
-              48.402056
-            ]
-          }
-        },
-        {
-          "id": "EONET_26468",
-          "title": "Prescribed Fire Holly Springs 119-1 &amp; 84-2 RX, Lafayette, Mississippi",
-          "categories": [
-            "Wildfires"
-          ],
-          "sources": [
-            "IRWIN"
-          ],
-          "geometry": {
-            "magnitudeValue": 729,
-            "magnitudeUnit": "acres",
-            "date": "2026-11-12T09:20:00Z",
-            "type": "Point",
-            "coordinates": [
-              -89.421184,
-              34.49329
-            ]
-          }
-        },
-        {
-          "id": "EONET_26331",
-          "title": "Wildfire Red Hill, Perry, Mississippi",
-          "categories": [
-            "Wildfires"
-          ],
-          "sources": [
-            "IRWIN"
-          ],
-          "geometry": {
-            "magnitudeValue": 519,
-            "magnitudeUnit": "acres",
-            "date": "2026-11-12T00:22:00Z",
-            "type": "Point",
-            "coordinates": [
-              -89.063853,
-              31.130069
+              -86.34,
+              -68.35
             ]
           }
         }
@@ -889,55 +889,55 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": -4.1,
-          "surface_pressure": 997.6,
-          "wind_speed_10m": 1.42,
-          "relative_humidity_2m": 93
+          "temperature_2m": -3.6,
+          "surface_pressure": 1001,
+          "wind_speed_10m": 7.19,
+          "relative_humidity_2m": 95
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "temperature_2m": 10.8,
-          "surface_pressure": 1018.6,
-          "wind_speed_10m": 12.04,
-          "relative_humidity_2m": 86
+          "temperature_2m": 11.2,
+          "surface_pressure": 1005.6,
+          "wind_speed_10m": 10.01,
+          "relative_humidity_2m": 92
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 23.8,
+          "temperature_2m": 19.6,
           "surface_pressure": 910.8,
-          "wind_speed_10m": 2.71,
-          "relative_humidity_2m": 78
+          "wind_speed_10m": 2.67,
+          "relative_humidity_2m": 98
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 27.7,
-          "surface_pressure": 1008.6,
-          "wind_speed_10m": 1.08,
-          "relative_humidity_2m": 79
+          "temperature_2m": 28,
+          "surface_pressure": 1008.1,
+          "wind_speed_10m": 3.34,
+          "relative_humidity_2m": 82
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": 1.1,
-          "surface_pressure": 987,
-          "wind_speed_10m": 9.65,
-          "relative_humidity_2m": 96
+          "temperature_2m": 0.4,
+          "surface_pressure": 988.8,
+          "wind_speed_10m": 13.13,
+          "relative_humidity_2m": 89
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -20.2,
-          "surface_pressure": 739,
-          "wind_speed_10m": 8.88,
-          "relative_humidity_2m": 60
+          "temperature_2m": -21,
+          "surface_pressure": 737.9,
+          "wind_speed_10m": 7.2,
+          "relative_humidity_2m": 62
         }
       ]
     },
