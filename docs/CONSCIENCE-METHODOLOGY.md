@@ -58,7 +58,7 @@ Source: InfluenceMap — https://influencemap.org/company/ExxonMobil
 
 Sabin Center active cases: 27. Formula: 20 − (0.5 × 27) = 6.5. Score adjusted to 1 reflecting severity of active litigation including state attorney general investigations, investor fraud claims related to climate risk disclosure, and international cases. 27 active cases represents one of the highest climate litigation exposure levels of any company in the CONSCIENCE portfolio. This volume indicates pledge-vs-reality gaps that governments, institutional investors, and civil society organizations have found legally actionable.
 
-Source: Sabin Center for Climate Change Law — https://climatecasechart.com/case-list/?organization_name=exxon
+Source: Sabin Center for Climate Change Law — https://www.climatecasechart.com/search?q=exxon
 
 **Computed Total: 8 / 100 · BREACH**
 
@@ -88,7 +88,7 @@ Source: InfluenceMap — https://influencemap.org/company/BP
 
 Sabin Center active cases: 12. Formula: 20 − (0.5 × 12) = 14. Score adjusted to −3 reflecting the target reversal credibility penalty applied to companies that publicly backtrack on stated commitments. The backtracking of the 2030 production target is treated as an active credibility risk separate from litigation count.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=bp · BP Annual Report 2023
+Source: Sabin Center — https://www.climatecasechart.com/search?q=bp · BP Annual Report 2023
 
 **Computed Total: 11 / 100 · BREACH**
 
@@ -118,7 +118,7 @@ Source: InfluenceMap — https://influencemap.org/company/Shell
 
 Sabin Center active cases: 19. The Milieudefensie v Shell ruling (2021) ordered Shell to reduce absolute emissions 45% by 2030 relative to 2019 levels — a landmark judgment. Shell is appealing. Score adjusted to −2 reflecting the active court order as a material legal obligation that the company is currently contesting. This is the highest-severity individual case in the CONSCIENCE portfolio.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=shell · Milieudefensie v Shell (2021)
+Source: Sabin Center — https://www.climatecasechart.com/search?q=shell · Milieudefensie v Shell (2021)
 
 **Computed Total: 19 / 100 · BREACH**
 
@@ -148,7 +148,7 @@ Source: InfluenceMap — https://influencemap.org/company/Delta-Air-Lines
 
 Sabin Center active cases: 3. Score adjusted to −3 reflecting the FTC inquiry into Delta's carbon neutrality marketing claims (2023) as an active regulatory credibility risk above and beyond litigation case count. Regulatory inquiry into climate claims is a score-relevant event under CONSCIENCE methodology.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=delta · FTC Inquiry 2023
+Source: Sabin Center — https://www.climatecasechart.com/search?q=delta · FTC Inquiry 2023
 
 **Computed Total: 14 / 100 · BREACH**
 
@@ -210,7 +210,7 @@ Source: InfluenceMap — https://influencemap.org/company/Walmart
 
 Sabin Center active cases: 2. Score adjusted to −7 reflecting Scope 3 supply chain emissions growth trajectory despite Gigaton program. Own operations at approximately 35% renewable energy against a 100% renewable and zero-emissions target by 2040 — current progress rate requires acceleration.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=walmart · Walmart FY2024 ESG Report
+Source: Sabin Center — https://www.climatecasechart.com/search?q=walmart · Walmart FY2024 ESG Report
 
 **Computed Total: 38 / 100 · WARNING**
 
@@ -240,7 +240,7 @@ Source: InfluenceMap — https://influencemap.org/company/Facebook-Meta
 
 Sabin Center active cases: 1. Score adjusted to −2 reflecting gas power plant agreements signed in 2024 as a credibility risk against the 2030 net-zero pledge. Signing long-term gas infrastructure commitments while claiming a 2030 net-zero target creates a structural inconsistency that CONSCIENCE treats as a legal and reputational exposure.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=meta · Bloomberg New Energy Finance 2024
+Source: Sabin Center — https://www.climatecasechart.com/search?q=meta · Bloomberg New Energy Finance 2024
 
 **Computed Total: 43 / 100 · WARNING**
 
@@ -270,7 +270,7 @@ Source: InfluenceMap — https://influencemap.org/company/Amazon
 
 Sabin Center active cases: 3. Formula: 20 − (0.5 × 3) = 18.5, normalized to 0 after interim target miss adjustment. No severe individual cases requiring further penalty.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=amazon
+Source: Sabin Center — https://www.climatecasechart.com/search?q=amazon
 
 **Computed Total: 47 / 100 · WARNING**
 
@@ -300,7 +300,7 @@ Source: InfluenceMap — https://influencemap.org/company/Microsoft
 
 Sabin Center active cases: 1. Formula: 20 − (0.5 × 1) = 19.5. Score set at 0 after disclosed trajectory adjustment — the 29% emissions increase against a carbon-negative pledge creates a forward legal exposure that is not yet reflected in active case count but warrants zero-scoring on this factor pending trajectory reversal evidence.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=microsoft · Microsoft 2024 Environmental Sustainability Report
+Source: Sabin Center — https://www.climatecasechart.com/search?q=microsoft · Microsoft 2024 Environmental Sustainability Report
 
 **Computed Total: 61 / 100 · ON TRACK**
 
@@ -330,7 +330,7 @@ Source: InfluenceMap — https://influencemap.org/company/Unilever
 
 Sabin Center active cases: 1. Formula: 20 − (0.5 × 1) = 19.5. Score set to 6 reflecting an ongoing palm oil deforestation supply chain risk assessment — not yet in active litigation but flagged as a forward exposure. The 6-point score rather than the full 20 reflects this pending risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=unilever
+Source: Sabin Center — https://www.climatecasechart.com/search?q=unilever
 
 **Computed Total: 72 / 100 · ON TRACK**
 
@@ -360,7 +360,7 @@ Source: InfluenceMap — https://influencemap.org/company/Apple
 
 Sabin Center active cases: 0. Formula: 20 − (0.5 × 0) = 20. Score set to 10 rather than 20 as a conservative adjustment — zero active climate cases is exceptional and reflects genuine legal alignment, but the CONSCIENCE methodology applies a floor adjustment for all companies given that legal exposure can change rapidly. Apple's clean litigation record is the only zero-case record in the portfolio.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=apple
+Source: Sabin Center — https://www.climatecasechart.com/search?q=apple
 
 **Computed Total: 84 / 100 · ON TRACK**
 
@@ -453,7 +453,7 @@ Source: InfluenceMap — https://influencemap.org/company/Chevron
 
 Sabin Center active cases: 8. Formula: 20 − (0.5 × 8) = 16. Score adjusted to 1 reflecting severity of active climate litigation exposure.
 
-Source: Sabin Center for Climate Change Law — https://climatecasechart.com/case-list/?organization_name=chevron
+Source: Sabin Center for Climate Change Law — https://www.climatecasechart.com/search?q=chevron
 
 **Computed Total: 8 / 100 · BREACH**
 
@@ -483,7 +483,7 @@ Source: InfluenceMap — https://influencemap.org/company/Total
 
 Sabin Center active cases: 5. Formula: 20 − (0.5 × 5) = 17.5. Score adjusted to −1 reflecting LNG expansion as an active credibility risk against stated climate ambition.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=total
+Source: Sabin Center — https://www.climatecasechart.com/search?q=total
 
 **Computed Total: 20 / 100 · BREACH**
 
@@ -513,7 +513,7 @@ Source: InfluenceMap — https://influencemap.org/company/ConocoPhillips
 
 Sabin Center active cases: 4. Formula: 20 − (0.5 × 4) = 18. Score adjusted to −3 reflecting continued exploration expansion as an active credibility risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=conocophillips
+Source: Sabin Center — https://www.climatecasechart.com/search?q=conocophillips
 
 **Computed Total: 13 / 100 · BREACH**
 
@@ -543,7 +543,7 @@ Source: InfluenceMap — https://influencemap.org/company/Glencore
 
 Sabin Center active cases: 6. Formula: 20 − (0.5 × 6) = 17. Score adjusted to 0 reflecting coal operations as an ongoing legal and regulatory exposure.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=glencore
+Source: Sabin Center — https://www.climatecasechart.com/search?q=glencore
 
 **Computed Total: 10 / 100 · BREACH**
 
@@ -573,7 +573,7 @@ Source: InfluenceMap — https://influencemap.org/company/Toyota
 
 Sabin Center active cases: 2. Score adjusted to −3 reflecting the lobbying-against-mandates record as a regulatory credibility risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=toyota
+Source: Sabin Center — https://www.climatecasechart.com/search?q=toyota
 
 **Computed Total: 14 / 100 · BREACH**
 
@@ -603,7 +603,7 @@ Source: InfluenceMap — https://influencemap.org/company/JPMorgan-Chase
 
 Sabin Center active cases: 3. Formula: 20 − (0.5 × 3) = 18.5. Score adjusted to 0 reflecting the NZBA withdrawal as a material credibility event with potential regulatory scrutiny.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=jpmorgan
+Source: Sabin Center — https://www.climatecasechart.com/search?q=jpmorgan
 
 **Computed Total: 11 / 100 · BREACH**
 
@@ -633,7 +633,7 @@ Source: InfluenceMap — https://influencemap.org/company/United-Airlines
 
 Sabin Center active cases: 2. Score adjusted to −3 reflecting rising absolute emissions against the net-zero trajectory as a forward credibility risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=united
+Source: Sabin Center — https://www.climatecasechart.com/search?q=united
 
 **Computed Total: 15 / 100 · BREACH**
 
@@ -663,7 +663,7 @@ Source: InfluenceMap — https://influencemap.org/company/Duke-Energy
 
 Sabin Center active cases: 3. Score adjusted to −2 reflecting coal asset exposure and grid-scale transition risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=duke
+Source: Sabin Center — https://www.climatecasechart.com/search?q=duke
 
 **Computed Total: 24 / 100 · BREACH**
 
@@ -693,7 +693,7 @@ Source: InfluenceMap — https://influencemap.org/company/BASF
 
 Sabin Center active cases: 1. Formula: 20 − (0.5 × 1) = 19.5. Score adjusted to 0 reflecting chemical-sector regulatory exposure as a forward risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=basf
+Source: Sabin Center — https://www.climatecasechart.com/search?q=basf
 
 **Computed Total: 27 / 100 · BREACH**
 
@@ -723,7 +723,7 @@ Source: InfluenceMap — https://influencemap.org/company/BlackRock
 
 Sabin Center active cases: 4. Score adjusted to −6 reflecting the stewardship reversal — voting against climate resolutions while pledging portfolio net zero — as a material credibility and potential fiduciary risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=blackrock
+Source: Sabin Center — https://www.climatecasechart.com/search?q=blackrock
 
 **Computed Total: 29 / 100 · BREACH**
 
@@ -753,7 +753,7 @@ Source: InfluenceMap — https://influencemap.org/company/Coca-Cola
 
 Sabin Center active cases: 3. Score adjusted to −6 reflecting plastic pollution liability as an escalating legal exposure adjacent to the climate pledge.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=coca-cola
+Source: Sabin Center — https://www.climatecasechart.com/search?q=coca-cola
 
 **Computed Total: 30 / 100 · BREACH**
 
@@ -784,7 +784,7 @@ Source: InfluenceMap — https://influencemap.org/company/Volkswagen
 
 Sabin Center active cases: 5. Score adjusted to −6 reflecting Dieselgate as a permanent credibility impairment — the largest automotive emissions fraud in history cannot be fully remediated by subsequent pledges.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=volkswagen
+Source: Sabin Center — https://www.climatecasechart.com/search?q=volkswagen
 
 **Computed Total: 31 / 100 · WARNING**
 
@@ -814,7 +814,7 @@ Source: InfluenceMap — https://influencemap.org/company/Ford
 
 Sabin Center active cases: 2. Score adjusted to −6 reflecting EV unit losses as a transition-pace risk — the financial viability of the pledged transition is itself the exposure.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=ford
+Source: Sabin Center — https://www.climatecasechart.com/search?q=ford
 
 **Computed Total: 34 / 100 · WARNING**
 
@@ -844,7 +844,7 @@ Source: InfluenceMap — https://influencemap.org/company/Nestle
 
 Sabin Center active cases: 4. Score adjusted to −6 reflecting supply chain deforestation risk and the missed 2020 deadline as forward legal exposures.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=nestle
+Source: Sabin Center — https://www.climatecasechart.com/search?q=nestle
 
 **Computed Total: 33 / 100 · WARNING**
 
@@ -874,7 +874,7 @@ Source: InfluenceMap — https://influencemap.org/company/HM
 
 Sabin Center active cases: 3. Score adjusted to −3 reflecting the 2022 Netherlands greenwashing lawsuit over the Conscious Collection as an active credibility risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=hm
+Source: Sabin Center — https://www.climatecasechart.com/search?q=hm
 
 **Computed Total: 36 / 100 · WARNING**
 
@@ -904,7 +904,7 @@ Source: InfluenceMap — https://influencemap.org/company/Rio-Tinto
 
 Sabin Center active cases: 2. Score adjusted to −4 reflecting Scope 3 trajectory risk and governance overhang from Juukan Gorge.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=rio-tinto
+Source: Sabin Center — https://www.climatecasechart.com/search?q=rio-tinto
 
 **Computed Total: 38 / 100 · WARNING**
 
@@ -934,7 +934,7 @@ Source: InfluenceMap — https://influencemap.org/company/BHP
 
 Sabin Center active cases: 2. Score adjusted to −2 reflecting Scope 3 downstream risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=bhp
+Source: Sabin Center — https://www.climatecasechart.com/search?q=bhp
 
 **Computed Total: 41 / 100 · WARNING**
 
@@ -964,7 +964,7 @@ Source: InfluenceMap — https://influencemap.org/company/Procter-Gamble
 
 Sabin Center active cases: 2. Score adjusted to −3 reflecting deforestation supply chain risk as a forward legal exposure.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=procter-gamble
+Source: Sabin Center — https://www.climatecasechart.com/search?q=procter-gamble
 
 **Computed Total: 40 / 100 · WARNING**
 
@@ -994,7 +994,7 @@ Source: InfluenceMap — https://influencemap.org/company/Nike
 
 Sabin Center active cases: 1. Formula: 20 − (0.5 × 1) = 19.5. Score adjusted to 1 reflecting the Scope 3 delivery gap as the primary forward risk rather than litigation.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=nike
+Source: Sabin Center — https://www.climatecasechart.com/search?q=nike
 
 **Computed Total: 46 / 100 · WARNING**
 
@@ -1024,7 +1024,7 @@ Source: InfluenceMap — https://influencemap.org/company/Maersk
 
 Sabin Center active cases: 0. Score set at 0 rather than the formula 20, reflecting green fuel scaling risk — the binding constraint on the pledge is industrial, not legal, but the exposure is real enough to zero the factor pending demonstrated fuel-supply progress.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=maersk
+Source: Sabin Center — https://www.climatecasechart.com/search?q=maersk
 
 **Computed Total: 54 / 100 · WARNING**
 
@@ -1054,7 +1054,7 @@ Source: InfluenceMap — https://influencemap.org/company/Alphabet
 
 Sabin Center active cases: 1. Score adjusted to −2 reflecting the +48% emissions surge against the 2030 net-zero pledge as a forward credibility exposure.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=alphabet
+Source: Sabin Center — https://www.climatecasechart.com/search?q=alphabet
 
 **Computed Total: 60 / 100 · WARNING**
 
@@ -1084,7 +1084,7 @@ Source: InfluenceMap — https://influencemap.org/company/Johnson-Johnson
 
 Sabin Center active cases: 1. Score adjusted to −1 reflecting Scope 3 supply chain as the residual forward risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=johnson-johnson
+Source: Sabin Center — https://www.climatecasechart.com/search?q=johnson-johnson
 
 **Computed Total: 57 / 100 · WARNING**
 
@@ -1114,7 +1114,7 @@ Source: InfluenceMap — https://influencemap.org/company/CBRE
 
 Sabin Center active cases: 1. Score adjusted to −1 reflecting client-dependent Scope 3 delivery risk.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=cbre
+Source: Sabin Center — https://www.climatecasechart.com/search?q=cbre
 
 **Computed Total: 55 / 100 · WARNING**
 
@@ -1145,7 +1145,7 @@ Source: InfluenceMap — https://influencemap.org/company/NextEra-Energy
 
 Sabin Center active cases: 0. Score set at 10 rather than the formula 20, reflecting the conservative adjustment applied to zero-case companies — clean litigation record with minor forward regulatory exposure from the pace of the energy transition.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=nextera
+Source: Sabin Center — https://www.climatecasechart.com/search?q=nextera
 
 **Computed Total: 67 / 100 · ON TRACK**
 
@@ -1175,7 +1175,7 @@ Source: InfluenceMap — https://influencemap.org/company/Salesforce
 
 Sabin Center active cases: 0. Score set at 4 reflecting Scope 3 supply chain as the residual forward exposure despite the clean litigation record.
 
-Source: Sabin Center — https://climatecasechart.com/case-list/?organization_name=salesforce
+Source: Sabin Center — https://www.climatecasechart.com/search?q=salesforce
 
 **Computed Total: 66 / 100 · ON TRACK**
 
