@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-11T06:12:53.070Z",
+    "generatedAt": "2026-12-11T15:54:17.052Z",
     "layersLoaded": 3,
     "layersTotal": 4,
     "layerStatus": {
@@ -15,8 +15,9 @@
     "hazardSummary": {
       "totalEvents": 66,
       "categories": {
-        "Wildfires": 28,
+        "Wildfires": 26,
         "Severe Storms": 2,
+        "Volcanoes": 2,
         "Sea and Lake Ice": 11
       },
       "seismicCount": 25,
@@ -24,9 +25,9 @@
     },
     "atmosphericSummary": {
       "referencePointCount": 6,
-      "avgTemperature_2m": 4.48,
-      "minTemperature_2m": -21.1,
-      "maxTemperature_2m": 28.8
+      "avgTemperature_2m": 6.1,
+      "minTemperature_2m": -17.4,
+      "maxTemperature_2m": 28.9
     },
     "planetaryHealth": {
       "conscienceAvailable": false,
@@ -40,19 +41,19 @@
     },
     "shield": {
       "meta": {
-        "generated": "2026-12-11T05:48:23.757Z",
+        "generated": "2026-12-11T14:54:21.733Z",
         "generated_date": "2026-12-11",
         "script_version": "1.1",
         "window_days": 14,
         "window_start": "2026-11-27",
         "window_end": "2026-12-11",
-        "runtime_ms": 246,
+        "runtime_ms": 393,
         "seismic_live": true,
         "eonet_live": true
       },
       "threat": {
         "level": "CRITICAL",
-        "score": 17
+        "score": 18.1
       },
       "seismic": {
         "events": [
@@ -377,6 +378,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
           },
           {
+            "id": "us7000u5lg",
+            "magnitude": 5.1,
+            "place": "238 km W of Adak, Alaska",
+            "time": "2026-12-11T13:20:00.264Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg"
+          },
+          {
             "id": "us6000uhhj",
             "magnitude": 5.1,
             "place": "Pulau Pulau Tanimbar, Indonesia",
@@ -511,6 +520,14 @@
             "time": "2026-11-28T01:17:42.716Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b"
+          },
+          {
+            "id": "us7000u5ld",
+            "magnitude": 5,
+            "place": "77 km ENE of Mutsu, Japan",
+            "time": "2026-12-11T12:58:22.665Z",
+            "depth_km": 89,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld"
           },
           {
             "id": "us7000u5ic",
@@ -804,8 +821,8 @@
             "id": "us6000ufa2",
             "magnitude": 4.9,
             "place": "Mariana Islands region",
-            "time": "2026-12-03T08:54:42.853Z",
-            "depth_km": 63.3,
+            "time": "2026-12-03T08:54:41.784Z",
+            "depth_km": 52.3,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2"
           },
           {
@@ -855,6 +872,22 @@
             "time": "2026-11-29T04:54:24.382Z",
             "depth_km": 35,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f"
+          },
+          {
+            "id": "us7000u5k4",
+            "magnitude": 4.8,
+            "place": "53 km E of Onagawa Chō, Japan",
+            "time": "2026-12-11T07:40:24.492Z",
+            "depth_km": 55.5,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4"
+          },
+          {
+            "id": "us7000u5je",
+            "magnitude": 4.8,
+            "place": "16 km ESE of Shi Yomi, India",
+            "time": "2026-12-11T05:46:54.753Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je"
           },
           {
             "id": "us6000ug9g",
@@ -1023,14 +1056,6 @@
             "time": "2026-11-28T01:08:45.461Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1a"
-          },
-          {
-            "id": "us6000udw4",
-            "magnitude": 4.8,
-            "place": "183 km SSE of Vilyuchinsk, Russia",
-            "time": "2026-11-27T11:02:25.335Z",
-            "depth_km": 35.5,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udw4"
           },
           {
             "id": "us6000uhj2",
@@ -1689,6 +1714,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsb"
           },
           {
+            "id": "us6000uh9r",
+            "magnitude": 4.5,
+            "place": "65 km SW of Panguna, Papua New Guinea",
+            "time": "2026-12-03T07:10:10.303Z",
+            "depth_km": 33.2,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9r"
+          },
+          {
             "id": "us6000uf7v",
             "magnitude": 4.5,
             "place": "south of the Kermadec Islands",
@@ -1879,17 +1912,9 @@
             "time": "2026-11-27T21:47:28.211Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue0a"
-          },
-          {
-            "id": "us6000udwh",
-            "magnitude": 4.5,
-            "place": "131 km WNW of Neiafu, Tonga",
-            "time": "2026-11-27T12:48:16.841Z",
-            "depth_km": 271.6,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udwh"
           }
         ],
-        "count_total": 229,
+        "count_total": 232,
         "count_m55_plus": 13,
         "count_m60_plus": 6,
         "count_m70_plus": 1,
@@ -1905,7 +1930,7 @@
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
-        "retrieved": "2026-12-11T05:48:23.703Z"
+        "retrieved": "2026-12-11T14:54:21.513Z"
       },
       "wildfire": {
         "events": [
@@ -2021,14 +2046,26 @@
         "count": 0
       },
       "volcanic": {
-        "events": [],
-        "count": 0
+        "events": [
+          {
+            "id": "EONET_27010",
+            "title": "Karangtang Volcano, Indonesia",
+            "type": "VOLCANIC",
+            "time": "2026-12-08T00:00:00.000Z",
+            "coords": [
+              125.407,
+              2.781
+            ],
+            "closed": null
+          }
+        ],
+        "count": 1
       }
     },
     "atlas": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-11T05:57:51.660Z",
+        "generatedAt": "2026-12-11T15:24:53.977Z",
         "sourcesResolved": 3,
         "sourcesTotal": 6
       },
@@ -2302,8 +2339,9 @@
         "hazards": {
           "totalActive": 41,
           "byCategory": {
-            "Wildfires": 28,
+            "Wildfires": 26,
             "Severe Storms": 2,
+            "Volcanoes": 2,
             "Sea and Lake Ice": 11
           },
           "events": [
@@ -2337,13 +2375,33 @@
                 "JTWC"
               ],
               "geometry": {
-                "magnitudeValue": 45,
+                "magnitudeValue": 25,
                 "magnitudeUnit": "kts",
-                "date": "2026-12-10T18:00:00Z",
+                "date": "2026-12-11T06:00:00Z",
                 "type": "Point",
                 "coordinates": [
-                  73.7,
-                  1.9
+                  72.8,
+                  2.3
+                ]
+              }
+            },
+            {
+              "id": "EONET_27010",
+              "title": "Karangtang Volcano, Indonesia",
+              "categories": [
+                "Volcanoes"
+              ],
+              "sources": [
+                "SIVolcano"
+              ],
+              "geometry": {
+                "magnitudeValue": null,
+                "magnitudeUnit": null,
+                "date": "2026-12-08T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  125.407,
+                  2.781
                 ]
               }
             },
@@ -2437,13 +2495,13 @@
                 "JTWC"
               ],
               "geometry": {
-                "magnitudeValue": 105,
+                "magnitudeValue": 120,
                 "magnitudeUnit": "kts",
-                "date": "2026-12-10T18:00:00Z",
+                "date": "2026-12-11T06:00:00Z",
                 "type": "Point",
                 "coordinates": [
-                  77.4,
-                  -8.6
+                  75.9,
+                  -9.4
                 ]
               }
             },
@@ -2688,6 +2746,26 @@
               }
             },
             {
+              "id": "EONET_27011",
+              "title": "Pelorus Reef Volcano, Tonga",
+              "categories": [
+                "Volcanoes"
+              ],
+              "sources": [
+                "SIVolcano"
+              ],
+              "geometry": {
+                "magnitudeValue": null,
+                "magnitudeUnit": null,
+                "date": "2026-11-20T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -176.43,
+                  -22.846
+                ]
+              }
+            },
+            {
               "id": "EONET_26568",
               "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
               "categories": [
@@ -2866,46 +2944,6 @@
                   31.099822
                 ]
               }
-            },
-            {
-              "id": "EONET_26464",
-              "title": "Wildfire 201W, Perry, Mississippi",
-              "categories": [
-                "Wildfires"
-              ],
-              "sources": [
-                "IRWIN"
-              ],
-              "geometry": {
-                "magnitudeValue": 2700,
-                "magnitudeUnit": "acres",
-                "date": "2026-11-13T13:31:00Z",
-                "type": "Point",
-                "coordinates": [
-                  -89.079783,
-                  31.119783
-                ]
-              }
-            },
-            {
-              "id": "EONET_26469",
-              "title": "Prescribed Fire rx-Northern Scuppernong, Waukesha, Wisconsin",
-              "categories": [
-                "Wildfires"
-              ],
-              "sources": [
-                "IRWIN"
-              ],
-              "geometry": {
-                "magnitudeValue": 1401.8,
-                "magnitudeUnit": "acres",
-                "date": "2026-11-13T10:30:00Z",
-                "type": "Point",
-                "coordinates": [
-                  -88.4829256,
-                  42.9241779
-                ]
-              }
             }
           ]
         },
@@ -2915,55 +2953,55 @@
               "name": "Arctic",
               "lat": 80,
               "lon": 0,
-              "temperature_2m": -8.6,
-              "surface_pressure": 1009,
-              "wind_speed_10m": 2.66,
-              "relative_humidity_2m": 87
+              "temperature_2m": -7.4,
+              "surface_pressure": 1008.3,
+              "wind_speed_10m": 1.58,
+              "relative_humidity_2m": 82
             },
             {
               "name": "North Atlantic",
               "lat": 50,
               "lon": -30,
-              "temperature_2m": 8.9,
-              "surface_pressure": 1015.3,
-              "wind_speed_10m": 4.16,
-              "relative_humidity_2m": 81
+              "temperature_2m": 8.7,
+              "surface_pressure": 1016.3,
+              "wind_speed_10m": 1.97,
+              "relative_humidity_2m": 78
             },
             {
               "name": "Tropics West",
               "lat": 5,
               "lon": -60,
-              "temperature_2m": 19.3,
-              "surface_pressure": 913,
-              "wind_speed_10m": 2.72,
-              "relative_humidity_2m": 97
+              "temperature_2m": 23.8,
+              "surface_pressure": 916.2,
+              "wind_speed_10m": 2.93,
+              "relative_humidity_2m": 76
             },
             {
               "name": "Tropics East",
               "lat": 5,
               "lon": 100,
-              "temperature_2m": 28.8,
-              "surface_pressure": 1010.3,
-              "wind_speed_10m": 4.14,
-              "relative_humidity_2m": 80
+              "temperature_2m": 28.9,
+              "surface_pressure": 1011.9,
+              "wind_speed_10m": 1.8,
+              "relative_humidity_2m": 81
             },
             {
               "name": "Southern Ocean",
               "lat": -55,
               "lon": 0,
-              "temperature_2m": -0.4,
-              "surface_pressure": 992,
-              "wind_speed_10m": 9.1,
-              "relative_humidity_2m": 90
+              "temperature_2m": 0,
+              "surface_pressure": 983.6,
+              "wind_speed_10m": 8.1,
+              "relative_humidity_2m": 89
             },
             {
               "name": "Antarctic",
               "lat": -80,
               "lon": 0,
-              "temperature_2m": -21.1,
-              "surface_pressure": 732.3,
-              "wind_speed_10m": 4.03,
-              "relative_humidity_2m": 74
+              "temperature_2m": -17.4,
+              "surface_pressure": 735.3,
+              "wind_speed_10m": 4.15,
+              "relative_humidity_2m": 75
             }
           ]
         },
@@ -2981,7 +3019,7 @@
     "root": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-11T06:08:42.587Z"
+        "generatedAt": "2026-12-11T15:45:54.772Z"
       },
       "health": {
         "score": 87,
