@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated": "2026-12-11T05:48:23.757Z",
+    "generated": "2026-12-11T14:54:21.733Z",
     "generated_date": "2026-12-11",
     "script_version": "1.1",
     "window_days": 14,
     "window_start": "2026-11-27",
     "window_end": "2026-12-11",
-    "runtime_ms": 246,
+    "runtime_ms": 393,
     "seismic_live": true,
     "eonet_live": true
   },
   "threat": {
     "level": "CRITICAL",
-    "score": 17
+    "score": 18.1
   },
   "seismic": {
     "events": [
@@ -337,6 +337,14 @@
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
       },
       {
+        "id": "us7000u5lg",
+        "magnitude": 5.1,
+        "place": "238 km W of Adak, Alaska",
+        "time": "2026-12-11T13:20:00.264Z",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg"
+      },
+      {
         "id": "us6000uhhj",
         "magnitude": 5.1,
         "place": "Pulau Pulau Tanimbar, Indonesia",
@@ -471,6 +479,14 @@
         "time": "2026-11-28T01:17:42.716Z",
         "depth_km": 10,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b"
+      },
+      {
+        "id": "us7000u5ld",
+        "magnitude": 5,
+        "place": "77 km ENE of Mutsu, Japan",
+        "time": "2026-12-11T12:58:22.665Z",
+        "depth_km": 89,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld"
       },
       {
         "id": "us7000u5ic",
@@ -764,8 +780,8 @@
         "id": "us6000ufa2",
         "magnitude": 4.9,
         "place": "Mariana Islands region",
-        "time": "2026-12-03T08:54:42.853Z",
-        "depth_km": 63.3,
+        "time": "2026-12-03T08:54:41.784Z",
+        "depth_km": 52.3,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2"
       },
       {
@@ -815,6 +831,22 @@
         "time": "2026-11-29T04:54:24.382Z",
         "depth_km": 35,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f"
+      },
+      {
+        "id": "us7000u5k4",
+        "magnitude": 4.8,
+        "place": "53 km E of Onagawa Chō, Japan",
+        "time": "2026-12-11T07:40:24.492Z",
+        "depth_km": 55.5,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4"
+      },
+      {
+        "id": "us7000u5je",
+        "magnitude": 4.8,
+        "place": "16 km ESE of Shi Yomi, India",
+        "time": "2026-12-11T05:46:54.753Z",
+        "depth_km": 10,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je"
       },
       {
         "id": "us6000ug9g",
@@ -983,14 +1015,6 @@
         "time": "2026-11-28T01:08:45.461Z",
         "depth_km": 10,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1a"
-      },
-      {
-        "id": "us6000udw4",
-        "magnitude": 4.8,
-        "place": "183 km SSE of Vilyuchinsk, Russia",
-        "time": "2026-11-27T11:02:25.335Z",
-        "depth_km": 35.5,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udw4"
       },
       {
         "id": "us6000uhj2",
@@ -1649,6 +1673,14 @@
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsb"
       },
       {
+        "id": "us6000uh9r",
+        "magnitude": 4.5,
+        "place": "65 km SW of Panguna, Papua New Guinea",
+        "time": "2026-12-03T07:10:10.303Z",
+        "depth_km": 33.2,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9r"
+      },
+      {
         "id": "us6000uf7v",
         "magnitude": 4.5,
         "place": "south of the Kermadec Islands",
@@ -1839,17 +1871,9 @@
         "time": "2026-11-27T21:47:28.211Z",
         "depth_km": 10,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue0a"
-      },
-      {
-        "id": "us6000udwh",
-        "magnitude": 4.5,
-        "place": "131 km WNW of Neiafu, Tonga",
-        "time": "2026-11-27T12:48:16.841Z",
-        "depth_km": 271.6,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udwh"
       }
     ],
-    "count_total": 229,
+    "count_total": 232,
     "count_m55_plus": 13,
     "count_m60_plus": 6,
     "count_m70_plus": 1,
@@ -1865,7 +1889,7 @@
     "source": "USGS Earthquake Hazards Program",
     "url": "https://earthquake.usgs.gov/",
     "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
-    "retrieved": "2026-12-11T05:48:23.703Z"
+    "retrieved": "2026-12-11T14:54:21.513Z"
   },
   "wildfire": {
     "events": [
@@ -1981,7 +2005,19 @@
     "count": 0
   },
   "volcanic": {
-    "events": [],
-    "count": 0
+    "events": [
+      {
+        "id": "EONET_27010",
+        "title": "Karangtang Volcano, Indonesia",
+        "type": "VOLCANIC",
+        "time": "2026-12-08T00:00:00.000Z",
+        "coords": [
+          125.407,
+          2.781
+        ],
+        "closed": null
+      }
+    ],
+    "count": 1
   }
 }
