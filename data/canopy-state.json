@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-12T15:09:26.315Z",
+    "generatedAt": "2026-12-13T04:56:12.730Z",
     "layersLoaded": 3,
     "layersTotal": 4,
     "layerStatus": {
@@ -13,21 +13,21 @@
   },
   "synthesis": {
     "hazardSummary": {
-      "totalEvents": 67,
+      "totalEvents": 66,
       "categories": {
-        "Wildfires": 25,
+        "Sea and Lake Ice": 12,
+        "Wildfires": 23,
         "Severe Storms": 2,
-        "Volcanoes": 4,
-        "Sea and Lake Ice": 11
+        "Volcanoes": 4
       },
       "seismicCount": 25,
       "maxMagnitude": 7.4
     },
     "atmosphericSummary": {
       "referencePointCount": 6,
-      "avgTemperature_2m": 6.8,
-      "minTemperature_2m": -16.9,
-      "maxTemperature_2m": 28.3
+      "avgTemperature_2m": 5.12,
+      "minTemperature_2m": -21.6,
+      "maxTemperature_2m": 28.7
     },
     "planetaryHealth": {
       "conscienceAvailable": false,
@@ -41,19 +41,19 @@
     },
     "shield": {
       "meta": {
-        "generated": "2026-12-12T14:40:53.281Z",
-        "generated_date": "2026-12-12",
+        "generated": "2026-12-13T04:19:40.006Z",
+        "generated_date": "2026-12-13",
         "script_version": "1.1",
         "window_days": 14,
-        "window_start": "2026-11-28",
-        "window_end": "2026-12-12",
-        "runtime_ms": 240,
+        "window_start": "2026-11-29",
+        "window_end": "2026-12-13",
+        "runtime_ms": 258,
         "seismic_live": true,
         "eonet_live": true
       },
       "threat": {
         "level": "CRITICAL",
-        "score": 17.7
+        "score": 17.45
       },
       "seismic": {
         "events": [
@@ -146,14 +146,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee"
           },
           {
-            "id": "us6000ue4w",
-            "magnitude": 5.5,
-            "place": "189 km N of Hicks Bay, New Zealand",
-            "time": "2026-11-28T17:10:04.081Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w"
-          },
-          {
             "id": "us7000u5ua",
             "magnitude": 5.4,
             "place": "199 km NW of Tobelo, Indonesia",
@@ -202,12 +194,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueea"
           },
           {
-            "id": "us6000ue8i",
-            "magnitude": 5.4,
-            "place": "183 km NW of Tobelo, Indonesia",
-            "time": "2026-11-29T01:30:50.489Z",
-            "depth_km": 35,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i"
+            "id": "us7000u5ws",
+            "magnitude": 5.3,
+            "place": "south of the Fiji Islands",
+            "time": "2026-12-12T21:52:03.000Z",
+            "depth_km": 513.8,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws"
           },
           {
             "id": "us6000uh77",
@@ -362,22 +354,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw"
           },
           {
-            "id": "us6000ue72",
-            "magnitude": 5.2,
-            "place": "171 km NW of Tobelo, Indonesia",
-            "time": "2026-11-28T21:03:26.866Z",
-            "depth_km": 33.5,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72"
-          },
-          {
-            "id": "us6000ue52",
-            "magnitude": 5.2,
-            "place": "169 km N of Hicks Bay, New Zealand",
-            "time": "2026-11-28T17:38:14.430Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue52"
-          },
-          {
             "id": "us7000u5ur",
             "magnitude": 5.1,
             "place": "Reykjanes Ridge",
@@ -490,36 +466,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1"
           },
           {
-            "id": "us6000ue96",
-            "magnitude": 5.1,
-            "place": "78 km SSW of Lakatoro, Vanuatu",
-            "time": "2026-11-29T04:14:10.013Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue96"
-          },
-          {
-            "id": "us6000ue8s",
-            "magnitude": 5.1,
-            "place": "182 km N of Hicks Bay, New Zealand",
-            "time": "2026-11-29T02:27:59.301Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s"
-          },
-          {
-            "id": "us6000ue77",
-            "magnitude": 5.1,
-            "place": "191 km NW of Tobelo, Indonesia",
-            "time": "2026-11-28T21:14:25.196Z",
-            "depth_km": 31.2,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue77"
-          },
-          {
-            "id": "us6000ue6n",
-            "magnitude": 5.1,
-            "place": "53 km SSW of Watson Lake, Canada",
-            "time": "2026-11-28T20:13:33.040Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6n"
+            "id": "us7000u5xh",
+            "magnitude": 5,
+            "place": "Mariana Islands region",
+            "time": "2026-12-13T01:15:54.844Z",
+            "depth_km": 150.1,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh"
           },
           {
             "id": "us7000u5s0",
@@ -698,28 +650,28 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7"
           },
           {
-            "id": "us6000ue97",
-            "magnitude": 5,
-            "place": "36 km WNW of Naha, Japan",
-            "time": "2026-11-29T04:17:11.625Z",
-            "depth_km": 38.3,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97"
+            "id": "us7000u5xn",
+            "magnitude": 4.9,
+            "place": "28 km SSW of Mendi, Papua New Guinea",
+            "time": "2026-12-13T01:51:55.884Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn"
           },
           {
-            "id": "us6000ue76",
-            "magnitude": 5,
-            "place": "174 km NW of Tobelo, Indonesia",
-            "time": "2026-11-28T21:12:46.768Z",
-            "depth_km": 35.7,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue76"
+            "id": "us7000u5wj",
+            "magnitude": 4.9,
+            "place": "41 km WSW of Panguna, Papua New Guinea",
+            "time": "2026-12-12T20:37:54.448Z",
+            "depth_km": 124.7,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj"
           },
           {
-            "id": "ci41581136",
-            "magnitude": 5,
-            "place": "5 km SW of Manhattan Beach, CA",
-            "time": "2026-11-28T17:30:29.730Z",
-            "depth_km": 12.8,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
+            "id": "us7000u5vj",
+            "magnitude": 4.9,
+            "place": "196 km NNW of Houma, Tonga",
+            "time": "2026-12-12T15:35:22.180Z",
+            "depth_km": 272.1,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vj"
           },
           {
             "id": "us7000u5u2",
@@ -906,6 +858,30 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f"
           },
           {
+            "id": "us7000u5wn",
+            "magnitude": 4.8,
+            "place": "131 km WSW of Nikolski, Alaska",
+            "time": "2026-12-12T21:22:29.748Z",
+            "depth_km": 48.7,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn"
+          },
+          {
+            "id": "us7000u5v3",
+            "magnitude": 4.8,
+            "place": "Reykjanes Ridge",
+            "time": "2026-12-12T14:02:35.758Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v3"
+          },
+          {
+            "id": "us7000u5uz",
+            "magnitude": 4.8,
+            "place": "Reykjanes Ridge",
+            "time": "2026-12-12T13:44:20.909Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5uz"
+          },
+          {
             "id": "us7000u5th",
             "magnitude": 4.8,
             "place": "29 km SW of San Luqueño, Mexico",
@@ -1080,14 +1056,6 @@
             "time": "2026-11-30T03:47:17.933Z",
             "depth_km": 10.8,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueem"
-          },
-          {
-            "id": "us6000ue7w",
-            "magnitude": 4.8,
-            "place": "204 km E of Sola, Vanuatu",
-            "time": "2026-11-28T23:31:36.279Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7w"
           },
           {
             "id": "us7000u5ta",
@@ -1298,6 +1266,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugr9"
           },
           {
+            "id": "us7000u5vw",
+            "magnitude": 4.6,
+            "place": "54 km S of Shikotan, Russia",
+            "time": "2026-12-12T16:57:42.053Z",
+            "depth_km": 51.4,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vw"
+          },
+          {
             "id": "us7000u5tm",
             "magnitude": 4.6,
             "place": "179 km NW of Tobelo, Indonesia",
@@ -1405,7 +1381,7 @@
             "id": "us6000ug6b",
             "magnitude": 4.6,
             "place": "120 km NNE of Cabodiongan, Philippines",
-            "time": "2026-12-06T22:22:30.645Z",
+            "time": "2026-12-06T22:22:30.576Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b"
           },
@@ -1576,6 +1552,38 @@
             "time": "2026-11-29T08:38:17.226Z",
             "depth_km": 76.1,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf"
+          },
+          {
+            "id": "us7000u5x9",
+            "magnitude": 4.5,
+            "place": "36 km WNW of Ollagüe, Chile",
+            "time": "2026-12-13T00:32:25.551Z",
+            "depth_km": 138.4,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5x9"
+          },
+          {
+            "id": "us7000u5wd",
+            "magnitude": 4.5,
+            "place": "268 km NW of Abepura, Indonesia",
+            "time": "2026-12-12T19:38:47.454Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wd"
+          },
+          {
+            "id": "us7000u5wg",
+            "magnitude": 4.5,
+            "place": "west of Macquarie Island",
+            "time": "2026-12-12T16:47:48.492Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wg"
+          },
+          {
+            "id": "us7000u5vq",
+            "magnitude": 4.5,
+            "place": "173 km N of Lospalos, Timor Leste",
+            "time": "2026-12-12T16:16:23.748Z",
+            "depth_km": 389,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vq"
           },
           {
             "id": "us7000u5i7",
@@ -1920,42 +1928,10 @@
             "time": "2026-11-29T06:15:08.302Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf38"
-          },
-          {
-            "id": "us6000ue8e",
-            "magnitude": 4.5,
-            "place": "152 km NW of Tobelo, Indonesia",
-            "time": "2026-11-29T01:04:21.332Z",
-            "depth_km": 35,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8e"
-          },
-          {
-            "id": "us6000ue6v",
-            "magnitude": 4.5,
-            "place": "10 km ENE of Ambon, Indonesia",
-            "time": "2026-11-28T20:20:34.457Z",
-            "depth_km": 90.6,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6v"
-          },
-          {
-            "id": "ci41581512",
-            "magnitude": 4.5,
-            "place": "7 km WSW of Manhattan Beach, CA",
-            "time": "2026-11-28T19:41:21.010Z",
-            "depth_km": 12.8,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512"
-          },
-          {
-            "id": "us6000ue69",
-            "magnitude": 4.5,
-            "place": "Bonin Islands, Japan region",
-            "time": "2026-11-28T19:25:35.317Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue69"
           }
         ],
-        "count_total": 237,
-        "count_m55_plus": 12,
+        "count_total": 234,
+        "count_m55_plus": 11,
         "count_m60_plus": 5,
         "count_m70_plus": 1,
         "count_m80_plus": 0,
@@ -1970,7 +1946,7 @@
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
-        "retrieved": "2026-12-12T14:40:53.154Z"
+        "retrieved": "2026-12-13T04:19:39.944Z"
       },
       "wildfire": {
         "events": [
@@ -2116,7 +2092,7 @@
     "atlas": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-12T14:55:39.579Z",
+        "generatedAt": "2026-12-13T04:39:14.408Z",
         "sourcesResolved": 3,
         "sourcesTotal": 6
       },
@@ -2388,14 +2364,34 @@
           ]
         },
         "hazards": {
-          "totalActive": 42,
+          "totalActive": 41,
           "byCategory": {
-            "Wildfires": 25,
+            "Sea and Lake Ice": 12,
+            "Wildfires": 23,
             "Severe Storms": 2,
-            "Volcanoes": 4,
-            "Sea and Lake Ice": 11
+            "Volcanoes": 4
           },
           "events": [
+            {
+              "id": "EONET_25268",
+              "title": "Iceberg B52",
+              "categories": [
+                "Sea and Lake Ice"
+              ],
+              "sources": [
+                "NATICE"
+              ],
+              "geometry": {
+                "magnitudeValue": 70,
+                "magnitudeUnit": "NM^2",
+                "date": "2026-12-11T00:00:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -131.38,
+                  -74.01
+                ]
+              }
+            },
             {
               "id": "EONET_27005",
               "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
@@ -2548,11 +2544,11 @@
               "geometry": {
                 "magnitudeValue": 125,
                 "magnitudeUnit": "kts",
-                "date": "2026-12-12T00:00:00Z",
+                "date": "2026-12-12T12:00:00Z",
                 "type": "Point",
                 "coordinates": [
-                  73.3,
-                  -11.4
+                  71.3,
+                  -12.6
                 ]
               }
             },
@@ -2788,11 +2784,11 @@
               "geometry": {
                 "magnitudeValue": 112,
                 "magnitudeUnit": "NM^2",
-                "date": "2026-12-04T00:00:00Z",
+                "date": "2026-12-11T00:00:00Z",
                 "type": "Point",
                 "coordinates": [
-                  -22.11,
-                  -58.07
+                  -21.77,
+                  -57.28
                 ]
               }
             },
@@ -2828,11 +2824,11 @@
               "geometry": {
                 "magnitudeValue": 54,
                 "magnitudeUnit": "NM^2",
-                "date": "2026-11-26T00:00:00Z",
+                "date": "2026-12-11T00:00:00Z",
                 "type": "Point",
                 "coordinates": [
-                  -40.36,
-                  -57.8
+                  -38.62,
+                  -58.1
                 ]
               }
             },
@@ -2975,26 +2971,6 @@
                   38.619383
                 ]
               }
-            },
-            {
-              "id": "EONET_26665",
-              "title": "Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana",
-              "categories": [
-                "Wildfires"
-              ],
-              "sources": [
-                "IRWIN"
-              ],
-              "geometry": {
-                "magnitudeValue": 542,
-                "magnitudeUnit": "acres",
-                "date": "2026-11-16T09:41:00Z",
-                "type": "Point",
-                "coordinates": [
-                  -114.752017,
-                  47.122717
-                ]
-              }
             }
           ]
         },
@@ -3004,55 +2980,55 @@
               "name": "Arctic",
               "lat": 80,
               "lon": 0,
-              "temperature_2m": -4.8,
-              "surface_pressure": 1002,
-              "wind_speed_10m": 7.08,
-              "relative_humidity_2m": 89
+              "temperature_2m": -10.2,
+              "surface_pressure": 1005.6,
+              "wind_speed_10m": 13.69,
+              "relative_humidity_2m": 88
             },
             {
               "name": "North Atlantic",
               "lat": 50,
               "lon": -30,
-              "temperature_2m": 10.5,
-              "surface_pressure": 1013,
-              "wind_speed_10m": 10.23,
-              "relative_humidity_2m": 87
+              "temperature_2m": 13.2,
+              "surface_pressure": 994.4,
+              "wind_speed_10m": 16.43,
+              "relative_humidity_2m": 95
             },
             {
               "name": "Tropics West",
               "lat": 5,
               "lon": -60,
-              "temperature_2m": 23.6,
-              "surface_pressure": 916.7,
-              "wind_speed_10m": 3.29,
-              "relative_humidity_2m": 82
+              "temperature_2m": 20.1,
+              "surface_pressure": 915.5,
+              "wind_speed_10m": 2.3,
+              "relative_humidity_2m": 97
             },
             {
               "name": "Tropics East",
               "lat": 5,
               "lon": 100,
-              "temperature_2m": 28.3,
-              "surface_pressure": 1011.8,
-              "wind_speed_10m": 1.43,
-              "relative_humidity_2m": 82
+              "temperature_2m": 28.7,
+              "surface_pressure": 1010.7,
+              "wind_speed_10m": 1.63,
+              "relative_humidity_2m": 78
             },
             {
               "name": "Southern Ocean",
               "lat": -55,
               "lon": 0,
-              "temperature_2m": 0.1,
-              "surface_pressure": 992.9,
-              "wind_speed_10m": 9.86,
-              "relative_humidity_2m": 90
+              "temperature_2m": 0.5,
+              "surface_pressure": 974.5,
+              "wind_speed_10m": 10.57,
+              "relative_humidity_2m": 97
             },
             {
               "name": "Antarctic",
               "lat": -80,
               "lon": 0,
-              "temperature_2m": -16.9,
-              "surface_pressure": 742,
-              "wind_speed_10m": 6.37,
-              "relative_humidity_2m": 70
+              "temperature_2m": -21.6,
+              "surface_pressure": 740.5,
+              "wind_speed_10m": 4.49,
+              "relative_humidity_2m": 71
             }
           ]
         },
@@ -3070,7 +3046,7 @@
     "root": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-12T15:03:41.654Z"
+        "generatedAt": "2026-12-13T04:53:49.167Z"
       },
       "health": {
         "score": 87,
