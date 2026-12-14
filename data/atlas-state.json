@@ -1,15 +1,28 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-13T13:37:36.656Z",
+    "generatedAt": "2026-12-14T03:50:29.481Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
   "layers": {
     "seismic": {
-      "count": 25,
+      "count": 26,
       "maxMagnitude": 7.4,
       "events": [
+        {
+          "id": "us7000u61t",
+          "magnitude": 5.4,
+          "place": "73 km ENE of Dingxi, China",
+          "time": "2026-12-13T21:13:20.947Z",
+          "coordinates": [
+            105.3684,
+            35.8443,
+            10
+          ],
+          "tsunami": false,
+          "significance": 652
+        },
         {
           "id": "aka2026yltogv",
           "magnitude": 5.2,
@@ -256,27 +269,14 @@
           ],
           "tsunami": false,
           "significance": 650
-        },
-        {
-          "id": "us6000ucij",
-          "magnitude": 6.8,
-          "place": "105 km NE of Lospalos, Timor Leste",
-          "time": "2026-11-21T09:42:09.120Z",
-          "coordinates": [
-            127.5407,
-            -7.7324,
-            132.055
-          ],
-          "tsunami": false,
-          "significance": 726
         }
       ]
     },
     "hazards": {
-      "totalActive": 40,
+      "totalActive": 37,
       "byCategory": {
         "Sea and Lake Ice": 11,
-        "Wildfires": 23,
+        "Wildfires": 20,
         "Severe Storms": 2,
         "Volcanoes": 4
       },
@@ -451,13 +451,13 @@
             "JTWC"
           ],
           "geometry": {
-            "magnitudeValue": 120,
+            "magnitudeValue": 105,
             "magnitudeUnit": "kts",
-            "date": "2026-12-13T00:00:00Z",
+            "date": "2026-12-13T12:00:00Z",
             "type": "Point",
             "coordinates": [
-              69.7,
-              -14.1
+              68.3,
+              -14.5
             ]
           }
         },
@@ -890,37 +890,55 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "error": "fetch_failed"
+          "temperature_2m": -14.2,
+          "surface_pressure": 1017.6,
+          "wind_speed_10m": 5.25,
+          "relative_humidity_2m": 89
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "error": "fetch_failed"
+          "temperature_2m": 9.2,
+          "surface_pressure": 999.7,
+          "wind_speed_10m": 14.59,
+          "relative_humidity_2m": 69
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "error": "fetch_failed"
+          "temperature_2m": 19.8,
+          "surface_pressure": 914.5,
+          "wind_speed_10m": 3.1,
+          "relative_humidity_2m": 96
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "error": "fetch_failed"
+          "temperature_2m": 28.6,
+          "surface_pressure": 1010.8,
+          "wind_speed_10m": 2.09,
+          "relative_humidity_2m": 80
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "error": "fetch_failed"
+          "temperature_2m": -0.5,
+          "surface_pressure": 955.5,
+          "wind_speed_10m": 22.09,
+          "relative_humidity_2m": 85
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "error": "fetch_failed"
+          "temperature_2m": -21,
+          "surface_pressure": 739.3,
+          "wind_speed_10m": 6.93,
+          "relative_humidity_2m": 66
         }
       ]
     },
