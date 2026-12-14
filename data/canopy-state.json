@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-13T13:57:13.456Z",
+    "generatedAt": "2026-12-14T04:00:03.561Z",
     "layersLoaded": 3,
     "layersTotal": 4,
     "layerStatus": {
@@ -13,21 +13,21 @@
   },
   "synthesis": {
     "hazardSummary": {
-      "totalEvents": 65,
+      "totalEvents": 63,
       "categories": {
         "Sea and Lake Ice": 11,
-        "Wildfires": 23,
+        "Wildfires": 20,
         "Severe Storms": 2,
         "Volcanoes": 4
       },
-      "seismicCount": 25,
+      "seismicCount": 26,
       "maxMagnitude": 7.4
     },
     "atmosphericSummary": {
       "referencePointCount": 6,
-      "avgTemperature_2m": null,
-      "minTemperature_2m": null,
-      "maxTemperature_2m": null
+      "avgTemperature_2m": 3.65,
+      "minTemperature_2m": -21,
+      "maxTemperature_2m": 28.6
     },
     "planetaryHealth": {
       "conscienceAvailable": false,
@@ -41,30 +41,22 @@
     },
     "shield": {
       "meta": {
-        "generated": "2026-12-13T13:12:53.875Z",
-        "generated_date": "2026-12-13",
+        "generated": "2026-12-14T03:43:47.607Z",
+        "generated_date": "2026-12-14",
         "script_version": "1.1",
         "window_days": 14,
-        "window_start": "2026-11-29",
-        "window_end": "2026-12-13",
-        "runtime_ms": 686,
+        "window_start": "2026-11-30",
+        "window_end": "2026-12-14",
+        "runtime_ms": 682,
         "seismic_live": true,
         "eonet_live": true
       },
       "threat": {
-        "level": "CRITICAL",
-        "score": 17.45
+        "level": "ELEVATED",
+        "score": 12.2
       },
       "seismic": {
         "events": [
-          {
-            "id": "us6000uee5",
-            "magnitude": 7.4,
-            "place": "295 km ESE of Attu Station, Alaska",
-            "time": "2026-11-30T03:07:41.480Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
-          },
           {
             "id": "us6000uei4",
             "magnitude": 6.8,
@@ -88,14 +80,6 @@
             "time": "2026-12-05T05:49:36.498Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
-          },
-          {
-            "id": "us6000uee7",
-            "magnitude": 6,
-            "place": "287 km ESE of Attu Station, Alaska",
-            "time": "2026-11-30T03:12:50.907Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7"
           },
           {
             "id": "us6000uh7x",
@@ -138,12 +122,20 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91"
           },
           {
-            "id": "us6000ueee",
-            "magnitude": 5.6,
-            "place": "287 km ESE of Attu Station, Alaska",
-            "time": "2026-11-30T03:35:07.213Z",
+            "id": "us7000u61t",
+            "magnitude": 5.4,
+            "place": "73 km ENE of Dingxi, China",
+            "time": "2026-12-13T21:13:20.947Z",
             "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee"
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+          },
+          {
+            "id": "us7000u61d",
+            "magnitude": 5.4,
+            "place": "266 km ESE of Attu Station, Alaska",
+            "time": "2026-12-13T19:45:44.514Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d"
           },
           {
             "id": "us7000u5ua",
@@ -184,14 +176,6 @@
             "time": "2026-11-30T06:52:54.844Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueg6"
-          },
-          {
-            "id": "us6000ueea",
-            "magnitude": 5.4,
-            "place": "284 km ESE of Attu Station, Alaska",
-            "time": "2026-11-30T03:18:11.468Z",
-            "depth_km": 19.3,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueea"
           },
           {
             "id": "us7000u5ws",
@@ -248,6 +232,22 @@
             "time": "2026-11-30T05:21:59.417Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefc"
+          },
+          {
+            "id": "us7000u62m",
+            "magnitude": 5.2,
+            "place": "77 km ENE of Hihifo, Tonga",
+            "time": "2026-12-14T02:09:23.581Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m"
+          },
+          {
+            "id": "us7000u61z",
+            "magnitude": 5.2,
+            "place": "5 km ESE of Santa Catarina Roatina, Mexico",
+            "time": "2026-12-13T22:09:50.202Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z"
           },
           {
             "id": "us7000u5u9",
@@ -330,12 +330,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegc"
           },
           {
-            "id": "us6000uecw",
-            "magnitude": 5.2,
-            "place": "173 km NW of Sola, Vanuatu",
-            "time": "2026-11-29T20:29:07.811Z",
+            "id": "us7000u616",
+            "magnitude": 5.1,
+            "place": "144 km ESE of Kimbe, Papua New Guinea",
+            "time": "2026-12-13T18:15:12.991Z",
             "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw"
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616"
           },
           {
             "id": "us7000u5za",
@@ -448,14 +448,6 @@
             "time": "2026-12-02T06:28:36.720Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf01"
-          },
-          {
-            "id": "us6000uee1",
-            "magnitude": 5.1,
-            "place": "78 km NNW of Thang, India",
-            "time": "2026-11-30T02:48:30.339Z",
-            "depth_km": 37.9,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1"
           },
           {
             "id": "us7000u5zg",
@@ -634,12 +626,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uef8"
           },
           {
-            "id": "us6000ued7",
-            "magnitude": 5,
-            "place": "104 km ENE of Georgetown, Saint Helena",
-            "time": "2026-11-29T21:48:19.438Z",
+            "id": "us7000u62v",
+            "magnitude": 4.9,
+            "place": "South Sandwich Islands region",
+            "time": "2026-12-14T03:07:57.988Z",
             "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7"
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v"
           },
           {
             "id": "us7000u5xn",
@@ -842,6 +834,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefv"
           },
           {
+            "id": "us7000u612",
+            "magnitude": 4.8,
+            "place": "150 km W of Houma, Tonga",
+            "time": "2026-12-13T17:13:02.362Z",
+            "depth_km": 232.8,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u612"
+          },
+          {
             "id": "us7000u5wn",
             "magnitude": 4.8,
             "place": "131 km WSW of Nikolski, Alaska",
@@ -872,6 +872,14 @@
             "time": "2026-12-12T07:59:20.916Z",
             "depth_km": 81.9,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th"
+          },
+          {
+            "id": "us7000u5wl",
+            "magnitude": 4.8,
+            "place": "Mauritius - Reunion region",
+            "time": "2026-12-12T00:38:23.724Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wl"
           },
           {
             "id": "us7000u5k4",
@@ -1048,6 +1056,22 @@
             "time": "2026-11-30T03:47:17.933Z",
             "depth_km": 10.8,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueem"
+          },
+          {
+            "id": "us7000u611",
+            "magnitude": 4.7,
+            "place": "19 km WNW of Ōtsuchi, Japan",
+            "time": "2026-12-13T16:53:55.190Z",
+            "depth_km": 66.1,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611"
+          },
+          {
+            "id": "us7000u60k",
+            "magnitude": 4.7,
+            "place": "43 km NNW of Malfa, Italy",
+            "time": "2026-12-13T13:27:12.235Z",
+            "depth_km": 299.1,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60k"
           },
           {
             "id": "us7000u5ta",
@@ -1242,20 +1266,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueey"
           },
           {
-            "id": "us6000uelm",
-            "magnitude": 4.7,
-            "place": "Rat Islands, Aleutian Islands, Alaska",
-            "time": "2026-11-30T03:16:45.916Z",
-            "depth_km": 11.7,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uelm"
-          },
-          {
-            "id": "us6000ugr9",
-            "magnitude": 4.7,
-            "place": "186 km NW of Tobelo, Indonesia",
-            "time": "2026-11-30T02:49:41.783Z",
-            "depth_km": 49.1,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugr9"
+            "id": "us7000u61x",
+            "magnitude": 4.6,
+            "place": "21 km ENE of Bagacay, Philippines",
+            "time": "2026-12-13T22:03:37.115Z",
+            "depth_km": 85.8,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x"
           },
           {
             "id": "us7000u609",
@@ -1272,6 +1288,14 @@
             "time": "2026-12-13T07:52:48.654Z",
             "depth_km": 7,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5z8"
+          },
+          {
+            "id": "us7000u5y4",
+            "magnitude": 4.6,
+            "place": "96 km ENE of Barcelona, Philippines",
+            "time": "2026-12-13T04:16:00.929Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y4"
           },
           {
             "id": "us7000u5vw",
@@ -1296,6 +1320,14 @@
             "time": "2026-12-12T03:25:35.187Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj"
+          },
+          {
+            "id": "us7000u5ln",
+            "magnitude": 4.6,
+            "place": "93 km WSW of Challapata, Bolivia",
+            "time": "2026-12-11T14:39:56.004Z",
+            "depth_km": 208.3,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln"
           },
           {
             "id": "us7000u5im",
@@ -1522,28 +1554,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrjakc"
           },
           {
-            "id": "us6000ueej",
-            "magnitude": 4.6,
-            "place": "280 km ESE of Attu Station, Alaska",
-            "time": "2026-11-30T03:24:42.679Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueej"
-          },
-          {
-            "id": "us6000ueci",
-            "magnitude": 4.6,
-            "place": "5 km SSW of Bayano, Panama",
-            "time": "2026-11-29T19:32:42.642Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci"
-          },
-          {
-            "id": "us6000ued3",
-            "magnitude": 4.6,
-            "place": "south of the Kermadec Islands",
-            "time": "2026-11-29T17:12:54.287Z",
-            "depth_km": 35.1,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued3"
+            "id": "us7000u60h",
+            "magnitude": 4.5,
+            "place": "253 km NNE of Lospalos, Timor Leste",
+            "time": "2026-12-13T13:06:26.617Z",
+            "depth_km": 304.5,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60h"
           },
           {
             "id": "us7000u5zs",
@@ -1592,6 +1608,14 @@
             "time": "2026-12-12T16:16:23.748Z",
             "depth_km": 389,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vq"
+          },
+          {
+            "id": "us7000u5lj",
+            "magnitude": 4.5,
+            "place": "south of the Fiji Islands",
+            "time": "2026-12-11T13:38:50.374Z",
+            "depth_km": 557.6,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lj"
           },
           {
             "id": "us7000u5i7",
@@ -1912,41 +1936,25 @@
             "time": "2026-11-30T07:07:25.195Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegb"
-          },
-          {
-            "id": "us6000uec7",
-            "magnitude": 4.5,
-            "place": "61 km NNW of Yelizovo, Russia",
-            "time": "2026-11-29T17:04:37.471Z",
-            "depth_km": 188.5,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uec7"
-          },
-          {
-            "id": "us6000uebr",
-            "magnitude": 4.5,
-            "place": "70 km WSW of Modisi, Indonesia",
-            "time": "2026-11-29T15:19:02.767Z",
-            "depth_km": 168.1,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uebr"
           }
         ],
-        "count_total": 234,
-        "count_m55_plus": 11,
-        "count_m60_plus": 5,
-        "count_m70_plus": 1,
+        "count_total": 235,
+        "count_m55_plus": 8,
+        "count_m60_plus": 3,
+        "count_m70_plus": 0,
         "count_m80_plus": 0,
         "largest": {
-          "id": "us6000uee5",
-          "magnitude": 7.4,
-          "place": "295 km ESE of Attu Station, Alaska",
-          "time": "2026-11-30T03:07:41.480Z",
-          "depth_km": 10,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
+          "id": "us6000uei4",
+          "magnitude": 6.8,
+          "place": "3 km S of Nueva Palestina, Mexico",
+          "time": "2026-11-30T13:35:59.722Z",
+          "depth_km": 127,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
         },
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
-        "retrieved": "2026-12-13T13:12:53.458Z"
+        "retrieved": "2026-12-14T03:43:47.077Z"
       },
       "wildfire": {
         "events": [
@@ -2092,15 +2100,28 @@
     "atlas": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-13T13:37:36.656Z",
+        "generatedAt": "2026-12-14T03:50:29.481Z",
         "sourcesResolved": 3,
         "sourcesTotal": 6
       },
       "layers": {
         "seismic": {
-          "count": 25,
+          "count": 26,
           "maxMagnitude": 7.4,
           "events": [
+            {
+              "id": "us7000u61t",
+              "magnitude": 5.4,
+              "place": "73 km ENE of Dingxi, China",
+              "time": "2026-12-13T21:13:20.947Z",
+              "coordinates": [
+                105.3684,
+                35.8443,
+                10
+              ],
+              "tsunami": false,
+              "significance": 652
+            },
             {
               "id": "aka2026yltogv",
               "magnitude": 5.2,
@@ -2347,27 +2368,14 @@
               ],
               "tsunami": false,
               "significance": 650
-            },
-            {
-              "id": "us6000ucij",
-              "magnitude": 6.8,
-              "place": "105 km NE of Lospalos, Timor Leste",
-              "time": "2026-11-21T09:42:09.120Z",
-              "coordinates": [
-                127.5407,
-                -7.7324,
-                132.055
-              ],
-              "tsunami": false,
-              "significance": 726
             }
           ]
         },
         "hazards": {
-          "totalActive": 40,
+          "totalActive": 37,
           "byCategory": {
             "Sea and Lake Ice": 11,
-            "Wildfires": 23,
+            "Wildfires": 20,
             "Severe Storms": 2,
             "Volcanoes": 4
           },
@@ -2542,13 +2550,13 @@
                 "JTWC"
               ],
               "geometry": {
-                "magnitudeValue": 120,
+                "magnitudeValue": 105,
                 "magnitudeUnit": "kts",
-                "date": "2026-12-13T00:00:00Z",
+                "date": "2026-12-13T12:00:00Z",
                 "type": "Point",
                 "coordinates": [
-                  69.7,
-                  -14.1
+                  68.3,
+                  -14.5
                 ]
               }
             },
@@ -2981,37 +2989,55 @@
               "name": "Arctic",
               "lat": 80,
               "lon": 0,
-              "error": "fetch_failed"
+              "temperature_2m": -14.2,
+              "surface_pressure": 1017.6,
+              "wind_speed_10m": 5.25,
+              "relative_humidity_2m": 89
             },
             {
               "name": "North Atlantic",
               "lat": 50,
               "lon": -30,
-              "error": "fetch_failed"
+              "temperature_2m": 9.2,
+              "surface_pressure": 999.7,
+              "wind_speed_10m": 14.59,
+              "relative_humidity_2m": 69
             },
             {
               "name": "Tropics West",
               "lat": 5,
               "lon": -60,
-              "error": "fetch_failed"
+              "temperature_2m": 19.8,
+              "surface_pressure": 914.5,
+              "wind_speed_10m": 3.1,
+              "relative_humidity_2m": 96
             },
             {
               "name": "Tropics East",
               "lat": 5,
               "lon": 100,
-              "error": "fetch_failed"
+              "temperature_2m": 28.6,
+              "surface_pressure": 1010.8,
+              "wind_speed_10m": 2.09,
+              "relative_humidity_2m": 80
             },
             {
               "name": "Southern Ocean",
               "lat": -55,
               "lon": 0,
-              "error": "fetch_failed"
+              "temperature_2m": -0.5,
+              "surface_pressure": 955.5,
+              "wind_speed_10m": 22.09,
+              "relative_humidity_2m": 85
             },
             {
               "name": "Antarctic",
               "lat": -80,
               "lon": 0,
-              "error": "fetch_failed"
+              "temperature_2m": -21,
+              "surface_pressure": 739.3,
+              "wind_speed_10m": 6.93,
+              "relative_humidity_2m": 66
             }
           ]
         },
@@ -3029,7 +3055,7 @@
     "root": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-13T13:51:24.001Z"
+        "generatedAt": "2026-12-14T03:58:48.259Z"
       },
       "health": {
         "score": 87,
