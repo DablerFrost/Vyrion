@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-14T14:32:17.728Z",
+    "generatedAt": "2026-12-15T10:08:30.704Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
@@ -21,7 +21,7 @@
             10
           ],
           "tsunami": false,
-          "significance": 652
+          "significance": 653
         },
         {
           "id": "aka2026yltogv",
@@ -273,14 +273,54 @@
       ]
     },
     "hazards": {
-      "totalActive": 37,
+      "totalActive": 41,
       "byCategory": {
+        "Severe Storms": 3,
+        "Wildfires": 23,
         "Sea and Lake Ice": 11,
-        "Wildfires": 20,
-        "Severe Storms": 2,
         "Volcanoes": 4
       },
       "events": [
+        {
+          "id": "EONET_27088",
+          "title": "Tropical Cyclone Yani",
+          "categories": [
+            "Severe Storms"
+          ],
+          "sources": [
+            "JTWC"
+          ],
+          "geometry": {
+            "magnitudeValue": 75,
+            "magnitudeUnit": "kts",
+            "date": "2026-12-14T18:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              -165.5,
+              -10.9
+            ]
+          }
+        },
+        {
+          "id": "EONET_27140",
+          "title": "Wildfire Marsh 2, Yuma, Arizona",
+          "categories": [
+            "Wildfires"
+          ],
+          "sources": [
+            "IRWIN"
+          ],
+          "geometry": {
+            "magnitudeValue": 908,
+            "magnitudeUnit": "acres",
+            "date": "2026-12-11T07:03:00Z",
+            "type": "Point",
+            "coordinates": [
+              -114.455283,
+              32.871133
+            ]
+          }
+        },
         {
           "id": "EONET_25268",
           "title": "Iceberg B52",
@@ -302,6 +342,26 @@
           }
         },
         {
+          "id": "EONET_27141",
+          "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+          "categories": [
+            "Wildfires"
+          ],
+          "sources": [
+            "IRWIN"
+          ],
+          "geometry": {
+            "magnitudeValue": 515,
+            "magnitudeUnit": "acres",
+            "date": "2026-12-10T11:47:00Z",
+            "type": "Point",
+            "coordinates": [
+              -117.206955,
+              48.41652
+            ]
+          }
+        },
+        {
           "id": "EONET_27005",
           "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
           "categories": [
@@ -318,6 +378,26 @@
             "coordinates": [
               -117.531232,
               48.808126
+            ]
+          }
+        },
+        {
+          "id": "EONET_27142",
+          "title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+          "categories": [
+            "Wildfires"
+          ],
+          "sources": [
+            "IRWIN"
+          ],
+          "geometry": {
+            "magnitudeValue": 687,
+            "magnitudeUnit": "acres",
+            "date": "2026-12-08T11:07:00Z",
+            "type": "Point",
+            "coordinates": [
+              -106.603477,
+              37.509806
             ]
           }
         },
@@ -451,13 +531,13 @@
             "JTWC"
           ],
           "geometry": {
-            "magnitudeValue": 100,
+            "magnitudeValue": 90,
             "magnitudeUnit": "kts",
-            "date": "2026-12-14T00:00:00Z",
+            "date": "2026-12-15T00:00:00Z",
             "type": "Point",
             "coordinates": [
-              67.8,
-              -15.5
+              67.6,
+              -18.9
             ]
           }
         },
@@ -801,86 +881,6 @@
               -59.05
             ]
           }
-        },
-        {
-          "id": "EONET_12618",
-          "title": "Iceberg A84",
-          "categories": [
-            "Sea and Lake Ice"
-          ],
-          "sources": [
-            "NATICE"
-          ],
-          "geometry": {
-            "magnitudeValue": 72,
-            "magnitudeUnit": "NM^2",
-            "date": "2026-12-04T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              -86.34,
-              -68.35
-            ]
-          }
-        },
-        {
-          "id": "EONET_12716",
-          "title": "Iceberg A85",
-          "categories": [
-            "Sea and Lake Ice"
-          ],
-          "sources": [
-            "NATICE"
-          ],
-          "geometry": {
-            "magnitudeValue": 24,
-            "magnitudeUnit": "NM^2",
-            "date": "2026-12-11T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              -44.02,
-              -53.76
-            ]
-          }
-        },
-        {
-          "id": "EONET_27011",
-          "title": "Pelorus Reef Volcano, Tonga",
-          "categories": [
-            "Volcanoes"
-          ],
-          "sources": [
-            "SIVolcano"
-          ],
-          "geometry": {
-            "magnitudeValue": null,
-            "magnitudeUnit": null,
-            "date": "2026-11-20T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              -176.43,
-              -22.846
-            ]
-          }
-        },
-        {
-          "id": "EONET_26568",
-          "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
-          "categories": [
-            "Wildfires"
-          ],
-          "sources": [
-            "IRWIN"
-          ],
-          "geometry": {
-            "magnitudeValue": 500,
-            "magnitudeUnit": "acres",
-            "date": "2026-11-18T14:11:00Z",
-            "type": "Point",
-            "coordinates": [
-              -82.7985,
-              36.36301667
-            ]
-          }
         }
       ]
     },
@@ -890,55 +890,55 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": -8.3,
-          "surface_pressure": 1014.3,
-          "wind_speed_10m": 3.82,
-          "relative_humidity_2m": 73
+          "temperature_2m": -4.3,
+          "surface_pressure": 1002.3,
+          "wind_speed_10m": 8.65,
+          "relative_humidity_2m": 91
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "temperature_2m": 6.8,
-          "surface_pressure": 1005,
-          "wind_speed_10m": 10.88,
-          "relative_humidity_2m": 79
+          "temperature_2m": 7.3,
+          "surface_pressure": 1013.1,
+          "wind_speed_10m": 11.87,
+          "relative_humidity_2m": 64
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 24,
-          "surface_pressure": 916.5,
-          "wind_speed_10m": 3.29,
-          "relative_humidity_2m": 70
+          "temperature_2m": 19.3,
+          "surface_pressure": 913.6,
+          "wind_speed_10m": 2.42,
+          "relative_humidity_2m": 97
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 28.5,
-          "surface_pressure": 1011.2,
-          "wind_speed_10m": 0.74,
-          "relative_humidity_2m": 81
+          "temperature_2m": 27.5,
+          "surface_pressure": 1008.5,
+          "wind_speed_10m": 1.98,
+          "relative_humidity_2m": 83
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": -0.7,
-          "surface_pressure": 963.3,
-          "wind_speed_10m": 20.03,
-          "relative_humidity_2m": 80
+          "temperature_2m": -0.9,
+          "surface_pressure": 967.5,
+          "wind_speed_10m": 16.02,
+          "relative_humidity_2m": 82
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -17.4,
-          "surface_pressure": 740.2,
-          "wind_speed_10m": 7.69,
-          "relative_humidity_2m": 67
+          "temperature_2m": -17.6,
+          "surface_pressure": 740.8,
+          "wind_speed_10m": 9.32,
+          "relative_humidity_2m": 66
         }
       ]
     },
