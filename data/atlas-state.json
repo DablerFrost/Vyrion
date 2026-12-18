@@ -1,15 +1,28 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-18T05:38:28.170Z",
+    "generatedAt": "2026-12-18T17:45:08.777Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
   "layers": {
     "seismic": {
-      "count": 24,
+      "count": 25,
       "maxMagnitude": 7.4,
       "events": [
+        {
+          "id": "us7000u727",
+          "magnitude": 7.1,
+          "place": "East of Hokkaido, Japan",
+          "time": "2026-12-18T12:54:45.853Z",
+          "coordinates": [
+            147.6085,
+            44.0264,
+            79.744
+          ],
+          "tsunami": true,
+          "significance": 797
+        },
         {
           "id": "us7000u61t",
           "magnitude": 5.4,
@@ -256,27 +269,14 @@
           ],
           "tsunami": true,
           "significance": 650
-        },
-        {
-          "id": "us6000ucly",
-          "magnitude": 5.7,
-          "place": "239 km SW of Yanglong, China",
-          "time": "2026-11-21T10:45:33.233Z",
-          "coordinates": [
-            96.6192,
-            37.2013,
-            10
-          ],
-          "tsunami": false,
-          "significance": 650
         }
       ]
     },
     "hazards": {
-      "totalActive": 37,
+      "totalActive": 33,
       "byCategory": {
         "Severe Storms": 2,
-        "Wildfires": 20,
+        "Wildfires": 16,
         "Sea and Lake Ice": 11,
         "Volcanoes": 4
       },
@@ -890,54 +890,54 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": 0.7,
-          "surface_pressure": 992.7,
-          "wind_speed_10m": 6.17,
-          "relative_humidity_2m": 92
+          "temperature_2m": -3.1,
+          "surface_pressure": 991.9,
+          "wind_speed_10m": 8.21,
+          "relative_humidity_2m": 96
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "temperature_2m": 11,
-          "surface_pressure": 987.9,
-          "wind_speed_10m": 22.88,
-          "relative_humidity_2m": 80
+          "temperature_2m": 7.4,
+          "surface_pressure": 1004.5,
+          "wind_speed_10m": 22.5,
+          "relative_humidity_2m": 74
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 19.9,
-          "surface_pressure": 912.1,
-          "wind_speed_10m": 2.61,
-          "relative_humidity_2m": 96
+          "temperature_2m": 25.3,
+          "surface_pressure": 912.6,
+          "wind_speed_10m": 2.16,
+          "relative_humidity_2m": 66
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 28.3,
-          "surface_pressure": 1011.2,
-          "wind_speed_10m": 3.65,
-          "relative_humidity_2m": 80
+          "temperature_2m": 26.7,
+          "surface_pressure": 1013.2,
+          "wind_speed_10m": 2.66,
+          "relative_humidity_2m": 87
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": -0.2,
-          "surface_pressure": 993.1,
-          "wind_speed_10m": 12.31,
-          "relative_humidity_2m": 93
+          "temperature_2m": 1.1,
+          "surface_pressure": 988.2,
+          "wind_speed_10m": 14.28,
+          "relative_humidity_2m": 94
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -20.2,
-          "surface_pressure": 733.4,
-          "wind_speed_10m": 5.73,
+          "temperature_2m": -17.4,
+          "surface_pressure": 732.4,
+          "wind_speed_10m": 6.35,
           "relative_humidity_2m": 70
         }
       ]
