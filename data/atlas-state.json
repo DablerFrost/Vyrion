@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-19T05:28:47.409Z",
+    "generatedAt": "2026-12-19T17:10:38.042Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
@@ -21,7 +21,7 @@
             79.744
           ],
           "tsunami": true,
-          "significance": 802
+          "significance": 804
         },
         {
           "id": "us7000u61t",
@@ -66,10 +66,10 @@
           "id": "us6000ufsm",
           "magnitude": 6.4,
           "place": "Fiji region",
-          "time": "2026-12-04T22:15:57.515Z",
+          "time": "2026-12-04T22:15:57.511Z",
           "coordinates": [
-            -179.6413,
-            -21.8333,
+            -179.6487,
+            -21.877,
             571
           ],
           "tsunami": false,
@@ -151,7 +151,7 @@
             10
           ],
           "tsunami": true,
-          "significance": 853
+          "significance": 862
         },
         {
           "id": "ci41582168",
@@ -273,14 +273,55 @@
       ]
     },
     "hazards": {
-      "totalActive": 37,
+      "totalActive": 39,
       "byCategory": {
+        "Sea and Lake Ice": 13,
         "Wildfires": 20,
         "Severe Storms": 2,
-        "Sea and Lake Ice": 11,
         "Volcanoes": 4
       },
       "events": [
+        {
+          "id": "EONET_2736",
+          "title": "Iceberg B22A",
+          "categories": [
+            "Sea and Lake Ice"
+          ],
+          "sources": [
+            "BYU_ICE",
+            "NATICE"
+          ],
+          "geometry": {
+            "magnitudeValue": 725,
+            "magnitudeUnit": "NM^2",
+            "date": "2026-12-18T00:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              161.99,
+              -69.36
+            ]
+          }
+        },
+        {
+          "id": "EONET_6474",
+          "title": "Iceberg D35",
+          "categories": [
+            "Sea and Lake Ice"
+          ],
+          "sources": [
+            "NATICE"
+          ],
+          "geometry": {
+            "magnitudeValue": 90,
+            "magnitudeUnit": "NM^2",
+            "date": "2026-12-18T00:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              -42.75,
+              -60.25
+            ]
+          }
+        },
         {
           "id": "EONET_27297",
           "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
@@ -840,46 +881,6 @@
               37.8422
             ]
           }
-        },
-        {
-          "id": "EONET_5359",
-          "title": "Iceberg A76C",
-          "categories": [
-            "Sea and Lake Ice"
-          ],
-          "sources": [
-            "NATICE"
-          ],
-          "geometry": {
-            "magnitudeValue": 112,
-            "magnitudeUnit": "NM^2",
-            "date": "2026-12-11T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              -21.77,
-              -57.28
-            ]
-          }
-        },
-        {
-          "id": "EONET_6051",
-          "title": "Iceberg C39",
-          "categories": [
-            "Sea and Lake Ice"
-          ],
-          "sources": [
-            "NATICE"
-          ],
-          "geometry": {
-            "magnitudeValue": 24,
-            "magnitudeUnit": "NM^2",
-            "date": "2026-11-20T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              54,
-              -65.32
-            ]
-          }
         }
       ]
     },
@@ -889,55 +890,55 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": -6.9,
-          "surface_pressure": 990.9,
-          "wind_speed_10m": 9.84,
-          "relative_humidity_2m": 93
+          "temperature_2m": -13.4,
+          "surface_pressure": 997.8,
+          "wind_speed_10m": 12.12,
+          "relative_humidity_2m": 88
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "temperature_2m": 7.8,
-          "surface_pressure": 1020.6,
-          "wind_speed_10m": 16.33,
-          "relative_humidity_2m": 71
+          "temperature_2m": 7.9,
+          "surface_pressure": 1023.8,
+          "wind_speed_10m": 9.22,
+          "relative_humidity_2m": 75
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 20,
-          "surface_pressure": 912.7,
-          "wind_speed_10m": 2.74,
-          "relative_humidity_2m": 98
+          "temperature_2m": 26.3,
+          "surface_pressure": 914.4,
+          "wind_speed_10m": 3.24,
+          "relative_humidity_2m": 61
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 29.1,
-          "surface_pressure": 1011.6,
-          "wind_speed_10m": 1.88,
-          "relative_humidity_2m": 80
+          "temperature_2m": 27.4,
+          "surface_pressure": 1013,
+          "wind_speed_10m": 1.7,
+          "relative_humidity_2m": 86
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": 1.1,
-          "surface_pressure": 989.3,
-          "wind_speed_10m": 12.14,
-          "relative_humidity_2m": 94
+          "temperature_2m": 1.4,
+          "surface_pressure": 989.2,
+          "wind_speed_10m": 14.33,
+          "relative_humidity_2m": 95
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -19.8,
-          "surface_pressure": 733.3,
-          "wind_speed_10m": 7.11,
-          "relative_humidity_2m": 72
+          "temperature_2m": -16.7,
+          "surface_pressure": 736.3,
+          "wind_speed_10m": 6.1,
+          "relative_humidity_2m": 71
         }
       ]
     },
