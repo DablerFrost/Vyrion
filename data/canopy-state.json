@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-21T06:33:45.685Z",
+    "generatedAt": "2026-12-21T21:19:06.822Z",
     "layersLoaded": 3,
     "layersTotal": 4,
     "layerStatus": {
@@ -13,21 +13,21 @@
   },
   "synthesis": {
     "hazardSummary": {
-      "totalEvents": 59,
+      "totalEvents": 57,
       "categories": {
+        "Wildfires": 20,
         "Sea and Lake Ice": 12,
-        "Wildfires": 19,
-        "Severe Storms": 2,
+        "Severe Storms": 1,
         "Volcanoes": 3
       },
-      "seismicCount": 23,
+      "seismicCount": 21,
       "maxMagnitude": 7.4
     },
     "atmosphericSummary": {
       "referencePointCount": 6,
-      "avgTemperature_2m": 3.67,
-      "minTemperature_2m": -18,
-      "maxTemperature_2m": 28.3
+      "avgTemperature_2m": 4.38,
+      "minTemperature_2m": -19.5,
+      "maxTemperature_2m": 27.5
     },
     "planetaryHealth": {
       "conscienceAvailable": false,
@@ -41,19 +41,19 @@
     },
     "shield": {
       "meta": {
-        "generated": "2026-12-21T05:20:44.602Z",
+        "generated": "2026-12-21T21:01:01.956Z",
         "generated_date": "2026-12-21",
         "script_version": "1.1",
         "window_days": 14,
         "window_start": "2026-12-07",
         "window_end": "2026-12-21",
-        "runtime_ms": 629,
+        "runtime_ms": 284,
         "seismic_live": true,
         "eonet_live": true
       },
       "threat": {
         "level": "ELEVATED",
-        "score": 12.9
+        "score": 11.65
       },
       "seismic": {
         "events": [
@@ -194,6 +194,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d"
           },
           {
+            "id": "us7000u7lg",
+            "magnitude": 5.3,
+            "place": "32 km ESE of Erciş, Turkey",
+            "time": "2026-12-21T12:40:37.432Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
+          },
+          {
             "id": "us7000u78b",
             "magnitude": 5.3,
             "place": "45 km SSE of Champerico, Guatemala",
@@ -232,6 +240,14 @@
             "time": "2026-12-09T11:07:18.213Z",
             "depth_km": 544.1,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77"
+          },
+          {
+            "id": "aka2026zfliol",
+            "magnitude": 5.2,
+            "place": "52 km W of Atka, Alaska",
+            "time": "2026-12-21T20:47:05.445Z",
+            "depth_km": 115.1,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfliol"
           },
           {
             "id": "us7000u7f6",
@@ -312,6 +328,14 @@
             "time": "2026-12-11T05:00:44.616Z",
             "depth_km": 5,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+          },
+          {
+            "id": "us7000u7pn",
+            "magnitude": 5.1,
+            "place": "Izu Islands, Japan region",
+            "time": "2026-12-21T18:55:31.717Z",
+            "depth_km": 54.1,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn"
           },
           {
             "id": "us7000u76t",
@@ -408,6 +432,14 @@
             "time": "2026-12-08T22:13:50.548Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2w"
+          },
+          {
+            "id": "us7000u7kb",
+            "magnitude": 5,
+            "place": "8 km NE of La Cocha, Argentina",
+            "time": "2026-12-21T07:23:11.957Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb"
           },
           {
             "id": "us7000u775",
@@ -546,12 +578,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww"
           },
           {
-            "id": "us6000ug9m",
-            "magnitude": 5,
-            "place": "133 km ENE of Diego de Almagro, Chile",
-            "time": "2026-12-07T13:12:14.683Z",
-            "depth_km": 106.6,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
+            "id": "us7000u7n8",
+            "magnitude": 4.9,
+            "place": "28 km W of Liuli, Tanzania",
+            "time": "2026-12-21T16:53:05.186Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8"
           },
           {
             "id": "us7000u7ir",
@@ -754,14 +786,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm"
           },
           {
-            "id": "us6000ug9d",
-            "magnitude": 4.9,
-            "place": "179 km NW of Port-Olry, Vanuatu",
-            "time": "2026-12-07T11:08:53.559Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d"
-          },
-          {
             "id": "us7000u7ic",
             "magnitude": 4.8,
             "place": "150 km NW of Puerto Villamil, Ecuador",
@@ -884,9 +908,9 @@
           {
             "id": "us7000u5wn",
             "magnitude": 4.8,
-            "place": "131 km WSW of Nikolski, Alaska",
-            "time": "2026-12-12T21:22:29.748Z",
-            "depth_km": 48.7,
+            "place": "132 km WSW of Nikolski, Alaska",
+            "time": "2026-12-12T21:22:29.694Z",
+            "depth_km": 50.9,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn"
           },
           {
@@ -912,14 +936,6 @@
             "time": "2026-12-12T07:59:20.916Z",
             "depth_km": 81.9,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th"
-          },
-          {
-            "id": "us7000u5wl",
-            "magnitude": 4.8,
-            "place": "Mauritius - Reunion region",
-            "time": "2026-12-12T00:38:23.724Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wl"
           },
           {
             "id": "us7000u5k4",
@@ -1050,6 +1066,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta"
           },
           {
+            "id": "us7000u5wl",
+            "magnitude": 4.7,
+            "place": "Mauritius - Reunion region",
+            "time": "2026-12-12T00:38:23.660Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wl"
+          },
+          {
             "id": "us7000u5p8",
             "magnitude": 4.7,
             "place": "145 km S of Isangel, Vanuatu",
@@ -1082,20 +1106,20 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x"
           },
           {
-            "id": "us6000ugpu",
-            "magnitude": 4.7,
-            "place": "126 km NNE of Caluula, Somalia",
-            "time": "2026-12-07T15:23:20.387Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu"
+            "id": "us7000u7nf",
+            "magnitude": 4.6,
+            "place": "136 km S of Dampit, Indonesia",
+            "time": "2026-12-21T16:56:42.307Z",
+            "depth_km": 35,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf"
           },
           {
-            "id": "us6000ug9g",
-            "magnitude": 4.7,
-            "place": "91 km ESE of Madang, Papua New Guinea",
-            "time": "2026-12-07T12:14:08.465Z",
-            "depth_km": 92.1,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g"
+            "id": "us7000u7k7",
+            "magnitude": 4.6,
+            "place": "15 km S of Ōarai, Japan",
+            "time": "2026-12-21T06:54:06.166Z",
+            "depth_km": 40.2,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7"
           },
           {
             "id": "us7000u7fl",
@@ -1354,12 +1378,20 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs"
           },
           {
-            "id": "us6000ug8f",
-            "magnitude": 4.6,
-            "place": "71 km S of Gorontalo, Indonesia",
-            "time": "2026-12-07T07:10:25.624Z",
-            "depth_km": 127.8,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f"
+            "id": "us7000u7lr",
+            "magnitude": 4.5,
+            "place": "20 km SE of Ōfunato, Japan",
+            "time": "2026-12-21T13:15:54.068Z",
+            "depth_km": 56.7,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr"
+          },
+          {
+            "id": "us7000u7j0",
+            "magnitude": 4.5,
+            "place": "85 km SSW of Finschhafen, Papua New Guinea",
+            "time": "2026-12-21T04:11:00.728Z",
+            "depth_km": 46.9,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0"
           },
           {
             "id": "us7000u7fm",
@@ -1744,38 +1776,6 @@
             "time": "2026-12-08T11:59:43.885Z",
             "depth_km": 325.1,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx"
-          },
-          {
-            "id": "us6000ugi5",
-            "magnitude": 4.5,
-            "place": "114 km N of Bereeda, Somalia",
-            "time": "2026-12-07T14:34:34.071Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugi5"
-          },
-          {
-            "id": "us6000ugd1",
-            "magnitude": 4.5,
-            "place": "130 km NNE of Caluula, Somalia",
-            "time": "2026-12-07T14:16:56.916Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugd1"
-          },
-          {
-            "id": "us6000ug9i",
-            "magnitude": 4.5,
-            "place": "6 km SE of Jovellar, Philippines",
-            "time": "2026-12-07T12:22:31.761Z",
-            "depth_km": 149.8,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i"
-          },
-          {
-            "id": "us6000ug86",
-            "magnitude": 4.5,
-            "place": "15 km SSE of Nakashibetsu, Japan",
-            "time": "2026-12-07T05:57:10.027Z",
-            "depth_km": 113,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86"
           }
         ],
         "count_total": 215,
@@ -1794,10 +1794,21 @@
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
-        "retrieved": "2026-12-21T05:20:44.152Z"
+        "retrieved": "2026-12-21T21:01:01.806Z"
       },
       "wildfire": {
         "events": [
+          {
+            "id": "EONET_27375",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "type": "WILDFIRE",
+            "time": "2026-12-19T11:11:00.000Z",
+            "coords": [
+              -93.792,
+              31.124
+            ],
+            "closed": null
+          },
           {
             "id": "EONET_27297",
             "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
@@ -1885,31 +1896,9 @@
               37.51
             ],
             "closed": null
-          },
-          {
-            "id": "EONET_27006",
-            "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
-            "type": "WILDFIRE",
-            "time": "2026-12-07T09:39:00.000Z",
-            "coords": [
-              -95.264,
-              29.154
-            ],
-            "closed": null
-          },
-          {
-            "id": "EONET_27295",
-            "title": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
-            "type": "WILDFIRE",
-            "time": "2026-12-07T09:36:00.000Z",
-            "coords": [
-              -116.191,
-              44.14
-            ],
-            "closed": null
           }
         ],
-        "count": 10
+        "count": 9
       },
       "storm": {
         "events": [
@@ -1923,20 +1912,9 @@
               -7.7
             ],
             "closed": null
-          },
-          {
-            "id": "EONET_26869",
-            "title": "Tropical Cyclone Bertrand",
-            "type": "STORM",
-            "time": "2026-12-03T06:00:00.000Z",
-            "coords": [
-              91.1,
-              -5.9
-            ],
-            "closed": null
           }
         ],
-        "count": 2
+        "count": 1
       },
       "flood": {
         "events": [],
@@ -1962,13 +1940,13 @@
     "atlas": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-21T05:55:31.748Z",
+        "generatedAt": "2026-12-21T21:08:58.172Z",
         "sourcesResolved": 3,
         "sourcesTotal": 6
       },
       "layers": {
         "seismic": {
-          "count": 23,
+          "count": 21,
           "maxMagnitude": 7.4,
           "events": [
             {
@@ -2236,12 +2214,32 @@
         "hazards": {
           "totalActive": 36,
           "byCategory": {
+            "Wildfires": 20,
             "Sea and Lake Ice": 12,
-            "Wildfires": 19,
-            "Severe Storms": 2,
+            "Severe Storms": 1,
             "Volcanoes": 3
           },
           "events": [
+            {
+              "id": "EONET_27375",
+              "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+              "categories": [
+                "Wildfires"
+              ],
+              "sources": [
+                "IRWIN"
+              ],
+              "geometry": {
+                "magnitudeValue": 939,
+                "magnitudeUnit": "acres",
+                "date": "2026-12-19T11:11:00Z",
+                "type": "Point",
+                "coordinates": [
+                  -93.79166667,
+                  31.12416667
+                ]
+              }
+            },
             {
               "id": "EONET_2736",
               "title": "Iceberg B22A",
@@ -2664,26 +2662,6 @@
               }
             },
             {
-              "id": "EONET_26869",
-              "title": "Tropical Cyclone Bertrand",
-              "categories": [
-                "Severe Storms"
-              ],
-              "sources": [
-                "JTWC"
-              ],
-              "geometry": {
-                "magnitudeValue": 45,
-                "magnitudeUnit": "kts",
-                "date": "2026-12-16T12:00:00Z",
-                "type": "Point",
-                "coordinates": [
-                  68,
-                  -21.4
-                ]
-              }
-            },
-            {
               "id": "EONET_27009",
               "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
               "categories": [
@@ -2851,60 +2829,60 @@
               "name": "Arctic",
               "lat": 80,
               "lon": 0,
-              "temperature_2m": -16.2,
-              "surface_pressure": 999.9,
-              "wind_speed_10m": 12.81,
-              "relative_humidity_2m": 84
+              "temperature_2m": -19.5,
+              "surface_pressure": 1005.6,
+              "wind_speed_10m": 15.72,
+              "relative_humidity_2m": 88
             },
             {
               "name": "North Atlantic",
               "lat": 50,
               "lon": -30,
-              "temperature_2m": 8.3,
-              "surface_pressure": 1023,
-              "wind_speed_10m": 8.58,
-              "relative_humidity_2m": 68
+              "temperature_2m": 12.3,
+              "surface_pressure": 1008.1,
+              "wind_speed_10m": 13.82,
+              "relative_humidity_2m": 95
             },
             {
               "name": "Tropics West",
               "lat": 5,
               "lon": -60,
-              "temperature_2m": 20.7,
-              "surface_pressure": 914.2,
-              "wind_speed_10m": 2.36,
-              "relative_humidity_2m": 95
+              "temperature_2m": 24.3,
+              "surface_pressure": 913.6,
+              "wind_speed_10m": 2.91,
+              "relative_humidity_2m": 74
             },
             {
               "name": "Tropics East",
               "lat": 5,
               "lon": 100,
-              "temperature_2m": 28.3,
-              "surface_pressure": 1011.3,
-              "wind_speed_10m": 4.13,
-              "relative_humidity_2m": 83
+              "temperature_2m": 27.5,
+              "surface_pressure": 1009.1,
+              "wind_speed_10m": 1.5,
+              "relative_humidity_2m": 81
             },
             {
               "name": "Southern Ocean",
               "lat": -55,
               "lon": 0,
-              "temperature_2m": -1.1,
-              "surface_pressure": 985.5,
-              "wind_speed_10m": 12.93,
+              "temperature_2m": -0.7,
+              "surface_pressure": 992.7,
+              "wind_speed_10m": 13.64,
               "relative_humidity_2m": 85
             },
             {
               "name": "Antarctic",
               "lat": -80,
               "lon": 0,
-              "temperature_2m": -18,
-              "surface_pressure": 732.1,
-              "wind_speed_10m": 7.9,
-              "relative_humidity_2m": 65
+              "temperature_2m": -17.6,
+              "surface_pressure": 731.6,
+              "wind_speed_10m": 5.94,
+              "relative_humidity_2m": 69
             }
           ]
         },
         "climate": {
-          "error": "[NOAA Climate (keyless)] fetch failed"
+          "error": "[NOAA Climate (keyless)] Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
         },
         "oceanHeat": {
           "error": "[NOAA CRW Ocean Heat] HTTP 404 Not Found"
@@ -2917,7 +2895,7 @@
     "root": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-21T06:17:18.108Z"
+        "generatedAt": "2026-12-21T21:17:07.629Z"
       },
       "health": {
         "score": 87,
