@@ -1,13 +1,13 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-21T05:55:31.748Z",
+    "generatedAt": "2026-12-21T21:08:58.172Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
   "layers": {
     "seismic": {
-      "count": 23,
+      "count": 21,
       "maxMagnitude": 7.4,
       "events": [
         {
@@ -275,12 +275,32 @@
     "hazards": {
       "totalActive": 36,
       "byCategory": {
+        "Wildfires": 20,
         "Sea and Lake Ice": 12,
-        "Wildfires": 19,
-        "Severe Storms": 2,
+        "Severe Storms": 1,
         "Volcanoes": 3
       },
       "events": [
+        {
+          "id": "EONET_27375",
+          "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+          "categories": [
+            "Wildfires"
+          ],
+          "sources": [
+            "IRWIN"
+          ],
+          "geometry": {
+            "magnitudeValue": 939,
+            "magnitudeUnit": "acres",
+            "date": "2026-12-19T11:11:00Z",
+            "type": "Point",
+            "coordinates": [
+              -93.79166667,
+              31.12416667
+            ]
+          }
+        },
         {
           "id": "EONET_2736",
           "title": "Iceberg B22A",
@@ -703,26 +723,6 @@
           }
         },
         {
-          "id": "EONET_26869",
-          "title": "Tropical Cyclone Bertrand",
-          "categories": [
-            "Severe Storms"
-          ],
-          "sources": [
-            "JTWC"
-          ],
-          "geometry": {
-            "magnitudeValue": 45,
-            "magnitudeUnit": "kts",
-            "date": "2026-12-16T12:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              68,
-              -21.4
-            ]
-          }
-        },
-        {
           "id": "EONET_27009",
           "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
           "categories": [
@@ -890,60 +890,60 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": -16.2,
-          "surface_pressure": 999.9,
-          "wind_speed_10m": 12.81,
-          "relative_humidity_2m": 84
+          "temperature_2m": -19.5,
+          "surface_pressure": 1005.6,
+          "wind_speed_10m": 15.72,
+          "relative_humidity_2m": 88
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "temperature_2m": 8.3,
-          "surface_pressure": 1023,
-          "wind_speed_10m": 8.58,
-          "relative_humidity_2m": 68
+          "temperature_2m": 12.3,
+          "surface_pressure": 1008.1,
+          "wind_speed_10m": 13.82,
+          "relative_humidity_2m": 95
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 20.7,
-          "surface_pressure": 914.2,
-          "wind_speed_10m": 2.36,
-          "relative_humidity_2m": 95
+          "temperature_2m": 24.3,
+          "surface_pressure": 913.6,
+          "wind_speed_10m": 2.91,
+          "relative_humidity_2m": 74
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 28.3,
-          "surface_pressure": 1011.3,
-          "wind_speed_10m": 4.13,
-          "relative_humidity_2m": 83
+          "temperature_2m": 27.5,
+          "surface_pressure": 1009.1,
+          "wind_speed_10m": 1.5,
+          "relative_humidity_2m": 81
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": -1.1,
-          "surface_pressure": 985.5,
-          "wind_speed_10m": 12.93,
+          "temperature_2m": -0.7,
+          "surface_pressure": 992.7,
+          "wind_speed_10m": 13.64,
           "relative_humidity_2m": 85
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -18,
-          "surface_pressure": 732.1,
-          "wind_speed_10m": 7.9,
-          "relative_humidity_2m": 65
+          "temperature_2m": -17.6,
+          "surface_pressure": 731.6,
+          "wind_speed_10m": 5.94,
+          "relative_humidity_2m": 69
         }
       ]
     },
     "climate": {
-      "error": "[NOAA Climate (keyless)] fetch failed"
+      "error": "[NOAA Climate (keyless)] Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "oceanHeat": {
       "error": "[NOAA CRW Ocean Heat] HTTP 404 Not Found"
