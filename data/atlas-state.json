@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-21T21:08:58.172Z",
+    "generatedAt": "2026-12-22T06:51:08.986Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
@@ -21,7 +21,7 @@
             10
           ],
           "tsunami": false,
-          "significance": 656
+          "significance": 661
         },
         {
           "id": "us7000u727",
@@ -273,11 +273,10 @@
       ]
     },
     "hazards": {
-      "totalActive": 36,
+      "totalActive": 35,
       "byCategory": {
         "Wildfires": 20,
         "Sea and Lake Ice": 12,
-        "Severe Storms": 1,
         "Volcanoes": 3
       },
       "events": [
@@ -419,26 +418,6 @@
             "coordinates": [
               -95.271117,
               29.098483
-            ]
-          }
-        },
-        {
-          "id": "EONET_27088",
-          "title": "Tropical Cyclone Yani",
-          "categories": [
-            "Severe Storms"
-          ],
-          "sources": [
-            "JTWC"
-          ],
-          "geometry": {
-            "magnitudeValue": 35,
-            "magnitudeUnit": "kts",
-            "date": "2026-12-16T18:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              -165.7,
-              -10.5
             ]
           }
         },
@@ -881,6 +860,27 @@
               -52.65
             ]
           }
+        },
+        {
+          "id": "EONET_6523",
+          "title": "Iceberg A83",
+          "categories": [
+            "Sea and Lake Ice"
+          ],
+          "sources": [
+            "EO",
+            "NATICE"
+          ],
+          "geometry": {
+            "magnitudeValue": 84,
+            "magnitudeUnit": "NM^2",
+            "date": "2026-12-04T00:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              -48.47,
+              -59.05
+            ]
+          }
         }
       ]
     },
@@ -890,55 +890,55 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": -19.5,
-          "surface_pressure": 1005.6,
-          "wind_speed_10m": 15.72,
-          "relative_humidity_2m": 88
+          "temperature_2m": -21.8,
+          "surface_pressure": 1008.7,
+          "wind_speed_10m": 8.59,
+          "relative_humidity_2m": 86
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "temperature_2m": 12.3,
-          "surface_pressure": 1008.1,
-          "wind_speed_10m": 13.82,
-          "relative_humidity_2m": 95
+          "temperature_2m": 12.4,
+          "surface_pressure": 1004.3,
+          "wind_speed_10m": 15.62,
+          "relative_humidity_2m": 77
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 24.3,
-          "surface_pressure": 913.6,
-          "wind_speed_10m": 2.91,
-          "relative_humidity_2m": 74
+          "temperature_2m": 19.6,
+          "surface_pressure": 913.4,
+          "wind_speed_10m": 2.36,
+          "relative_humidity_2m": 96
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 27.5,
-          "surface_pressure": 1009.1,
-          "wind_speed_10m": 1.5,
+          "temperature_2m": 28.3,
+          "surface_pressure": 1009.3,
+          "wind_speed_10m": 1.75,
           "relative_humidity_2m": 81
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": -0.7,
-          "surface_pressure": 992.7,
-          "wind_speed_10m": 13.64,
-          "relative_humidity_2m": 85
+          "temperature_2m": 0.3,
+          "surface_pressure": 988.3,
+          "wind_speed_10m": 12.32,
+          "relative_humidity_2m": 95
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -17.6,
-          "surface_pressure": 731.6,
-          "wind_speed_10m": 5.94,
-          "relative_humidity_2m": 69
+          "temperature_2m": -18.7,
+          "surface_pressure": 730.6,
+          "wind_speed_10m": 7.51,
+          "relative_humidity_2m": 67
         }
       ]
     },
