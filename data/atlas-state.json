@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-22T06:51:08.986Z",
+    "generatedAt": "2026-12-22T19:27:12.131Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
@@ -221,11 +221,11 @@
         {
           "id": "us6000ue3p",
           "magnitude": 6.7,
-          "place": "62 km NNW of Yelizovo, Russia",
-          "time": "2026-11-28T13:15:07.475Z",
+          "place": "60 km NNW of Yelizovo, Russia",
+          "time": "2026-11-28T13:15:07.416Z",
           "coordinates": [
-            157.9928,
-            53.7048,
+            157.9814,
+            53.6813,
             191
           ],
           "tsunami": true,
@@ -275,11 +275,32 @@
     "hazards": {
       "totalActive": 35,
       "byCategory": {
-        "Wildfires": 20,
+        "Severe Storms": 1,
+        "Wildfires": 19,
         "Sea and Lake Ice": 12,
         "Volcanoes": 3
       },
       "events": [
+        {
+          "id": "EONET_27376",
+          "title": "Tropical Cyclone 08P",
+          "categories": [
+            "Severe Storms"
+          ],
+          "sources": [
+            "JTWC"
+          ],
+          "geometry": {
+            "magnitudeValue": 35,
+            "magnitudeUnit": "kts",
+            "date": "2026-12-22T06:00:00Z",
+            "type": "Point",
+            "coordinates": [
+              -147,
+              -10.3
+            ]
+          }
+        },
         {
           "id": "EONET_27375",
           "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
@@ -860,27 +881,6 @@
               -52.65
             ]
           }
-        },
-        {
-          "id": "EONET_6523",
-          "title": "Iceberg A83",
-          "categories": [
-            "Sea and Lake Ice"
-          ],
-          "sources": [
-            "EO",
-            "NATICE"
-          ],
-          "geometry": {
-            "magnitudeValue": 84,
-            "magnitudeUnit": "NM^2",
-            "date": "2026-12-04T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              -48.47,
-              -59.05
-            ]
-          }
         }
       ]
     },
@@ -890,55 +890,55 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": -21.8,
-          "surface_pressure": 1008.7,
-          "wind_speed_10m": 8.59,
-          "relative_humidity_2m": 86
+          "temperature_2m": -20.9,
+          "surface_pressure": 1011.3,
+          "wind_speed_10m": 12.31,
+          "relative_humidity_2m": 76
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
           "temperature_2m": 12.4,
-          "surface_pressure": 1004.3,
-          "wind_speed_10m": 15.62,
-          "relative_humidity_2m": 77
+          "surface_pressure": 1009.7,
+          "wind_speed_10m": 16.38,
+          "relative_humidity_2m": 86
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 19.6,
-          "surface_pressure": 913.4,
-          "wind_speed_10m": 2.36,
-          "relative_humidity_2m": 96
+          "temperature_2m": 25.7,
+          "surface_pressure": 912.9,
+          "wind_speed_10m": 3.42,
+          "relative_humidity_2m": 65
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 28.3,
-          "surface_pressure": 1009.3,
-          "wind_speed_10m": 1.75,
-          "relative_humidity_2m": 81
+          "temperature_2m": 28.8,
+          "surface_pressure": 1010.3,
+          "wind_speed_10m": 2.41,
+          "relative_humidity_2m": 74
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": 0.3,
-          "surface_pressure": 988.3,
-          "wind_speed_10m": 12.32,
-          "relative_humidity_2m": 95
+          "temperature_2m": 1.1,
+          "surface_pressure": 988.8,
+          "wind_speed_10m": 15.88,
+          "relative_humidity_2m": 93
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -18.7,
-          "surface_pressure": 730.6,
-          "wind_speed_10m": 7.51,
-          "relative_humidity_2m": 67
+          "temperature_2m": -13.2,
+          "surface_pressure": 723.2,
+          "wind_speed_10m": 8.4,
+          "relative_humidity_2m": 69
         }
       ]
     },
