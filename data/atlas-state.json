@@ -1,13 +1,13 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-24T06:24:50.417Z",
+    "generatedAt": "2026-12-24T18:55:23.360Z",
     "sourcesResolved": 3,
     "sourcesTotal": 6
   },
   "layers": {
     "seismic": {
-      "count": 20,
+      "count": 18,
       "maxMagnitude": 7.4,
       "events": [
         {
@@ -243,32 +243,6 @@
           ],
           "tsunami": true,
           "significance": 656
-        },
-        {
-          "id": "aka2026xhgksb",
-          "magnitude": 4.2,
-          "place": "10 km WSW of Point MacKenzie, Alaska",
-          "time": "2026-11-24T16:37:31.591Z",
-          "coordinates": [
-            -150.154,
-            61.32,
-            44.6
-          ],
-          "tsunami": false,
-          "significance": 637
-        },
-        {
-          "id": "us6000ud6h",
-          "magnitude": 6.4,
-          "place": "Mauritius - Reunion region",
-          "time": "2026-11-24T11:06:13.590Z",
-          "coordinates": [
-            65.6899,
-            -17.7384,
-            10
-          ],
-          "tsunami": false,
-          "significance": 630
         }
       ]
     },
@@ -291,13 +265,13 @@
             "JTWC"
           ],
           "geometry": {
-            "magnitudeValue": 65,
+            "magnitudeValue": 55,
             "magnitudeUnit": "kts",
-            "date": "2026-12-23T18:00:00Z",
+            "date": "2026-12-24T06:00:00Z",
             "type": "Point",
             "coordinates": [
               -149,
-              -13.6
+              -14.6
             ]
           }
         },
@@ -439,6 +413,46 @@
             "coordinates": [
               -95.271117,
               29.098483
+            ]
+          }
+        },
+        {
+          "id": "EONET_27421",
+          "title": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+          "categories": [
+            "Wildfires"
+          ],
+          "sources": [
+            "IRWIN"
+          ],
+          "geometry": {
+            "magnitudeValue": 579,
+            "magnitudeUnit": "acres",
+            "date": "2026-12-15T10:30:00Z",
+            "type": "Point",
+            "coordinates": [
+              -106.524031,
+              38.001956
+            ]
+          }
+        },
+        {
+          "id": "EONET_27422",
+          "title": "Prescribed Fire RX - Spruce Stewardship Sub 1, Saguache, Colorado",
+          "categories": [
+            "Wildfires"
+          ],
+          "sources": [
+            "IRWIN"
+          ],
+          "geometry": {
+            "magnitudeValue": 774,
+            "magnitudeUnit": "acres",
+            "date": "2026-12-14T12:10:00Z",
+            "type": "Point",
+            "coordinates": [
+              -106.37187,
+              38.032249
             ]
           }
         },
@@ -841,46 +855,6 @@
               -56.58
             ]
           }
-        },
-        {
-          "id": "EONET_6288",
-          "title": "Iceberg D32",
-          "categories": [
-            "Sea and Lake Ice"
-          ],
-          "sources": [
-            "NATICE"
-          ],
-          "geometry": {
-            "magnitudeValue": 54,
-            "magnitudeUnit": "NM^2",
-            "date": "2026-12-18T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              -38.96,
-              -56.86
-            ]
-          }
-        },
-        {
-          "id": "EONET_6320",
-          "title": "Iceberg A81",
-          "categories": [
-            "Sea and Lake Ice"
-          ],
-          "sources": [
-            "NATICE"
-          ],
-          "geometry": {
-            "magnitudeValue": 700,
-            "magnitudeUnit": "NM^2",
-            "date": "2026-12-18T00:00:00Z",
-            "type": "Point",
-            "coordinates": [
-              -37.39,
-              -52.65
-            ]
-          }
         }
       ]
     },
@@ -890,55 +864,55 @@
           "name": "Arctic",
           "lat": 80,
           "lon": 0,
-          "temperature_2m": -20.4,
-          "surface_pressure": 1013.4,
-          "wind_speed_10m": 6.54,
-          "relative_humidity_2m": 86
+          "temperature_2m": -19.5,
+          "surface_pressure": 1017.5,
+          "wind_speed_10m": 4.59,
+          "relative_humidity_2m": 90
         },
         {
           "name": "North Atlantic",
           "lat": 50,
           "lon": -30,
-          "temperature_2m": 8.3,
-          "surface_pressure": 1004.4,
-          "wind_speed_10m": 13.43,
-          "relative_humidity_2m": 65
+          "temperature_2m": 6.6,
+          "surface_pressure": 1010,
+          "wind_speed_10m": 10.12,
+          "relative_humidity_2m": 68
         },
         {
           "name": "Tropics West",
           "lat": 5,
           "lon": -60,
-          "temperature_2m": 19.9,
-          "surface_pressure": 912.7,
-          "wind_speed_10m": 2.33,
-          "relative_humidity_2m": 96
+          "temperature_2m": 27,
+          "surface_pressure": 913.9,
+          "wind_speed_10m": 2.25,
+          "relative_humidity_2m": 55
         },
         {
           "name": "Tropics East",
           "lat": 5,
           "lon": 100,
-          "temperature_2m": 29.3,
-          "surface_pressure": 1010.3,
-          "wind_speed_10m": 4.6,
-          "relative_humidity_2m": 76
+          "temperature_2m": 28.3,
+          "surface_pressure": 1010.7,
+          "wind_speed_10m": 2.99,
+          "relative_humidity_2m": 82
         },
         {
           "name": "Southern Ocean",
           "lat": -55,
           "lon": 0,
-          "temperature_2m": -0.9,
-          "surface_pressure": 997,
-          "wind_speed_10m": 7.2,
-          "relative_humidity_2m": 85
+          "temperature_2m": -0.6,
+          "surface_pressure": 999.9,
+          "wind_speed_10m": 11.11,
+          "relative_humidity_2m": 84
         },
         {
           "name": "Antarctic",
           "lat": -80,
           "lon": 0,
-          "temperature_2m": -15.1,
-          "surface_pressure": 730.1,
-          "wind_speed_10m": 9.57,
-          "relative_humidity_2m": 61
+          "temperature_2m": -14.9,
+          "surface_pressure": 732.1,
+          "wind_speed_10m": 7.81,
+          "relative_humidity_2m": 62
         }
       ]
     },
