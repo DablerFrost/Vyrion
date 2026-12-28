@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-27T18:15:37.255Z",
+    "generatedAt": "2026-12-28T07:32:41.996Z",
     "layersLoaded": 3,
     "layersTotal": 4,
     "layerStatus": {
@@ -13,21 +13,21 @@
   },
   "synthesis": {
     "hazardSummary": {
-      "totalEvents": 51,
+      "totalEvents": 50,
       "categories": {
         "Severe Storms": 1,
         "Wildfires": 18,
         "Sea and Lake Ice": 12,
         "Volcanoes": 2
       },
-      "seismicCount": 18,
+      "seismicCount": 17,
       "maxMagnitude": 7.4
     },
     "atmosphericSummary": {
       "referencePointCount": 6,
-      "avgTemperature_2m": 6.33,
-      "minTemperature_2m": -18,
-      "maxTemperature_2m": 26.9
+      "avgTemperature_2m": 4.35,
+      "minTemperature_2m": -20.8,
+      "maxTemperature_2m": 29.1
     },
     "planetaryHealth": {
       "conscienceAvailable": false,
@@ -41,19 +41,19 @@
     },
     "shield": {
       "meta": {
-        "generated": "2026-12-27T18:00:51.489Z",
-        "generated_date": "2026-12-27",
+        "generated": "2026-12-28T06:03:05.074Z",
+        "generated_date": "2026-12-28",
         "script_version": "1.1",
         "window_days": 14,
-        "window_start": "2026-12-13",
-        "window_end": "2026-12-27",
-        "runtime_ms": 20040,
+        "window_start": "2026-12-14",
+        "window_end": "2026-12-28",
+        "runtime_ms": 272,
         "seismic_live": true,
-        "eonet_live": false
+        "eonet_live": true
       },
       "threat": {
-        "level": "WATCH",
-        "score": 6.75
+        "level": "ELEVATED",
+        "score": 10.35
       },
       "seismic": {
         "events": [
@@ -72,6 +72,22 @@
             "time": "2026-12-18T07:06:48.168Z",
             "depth_km": 104.5,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
+          },
+          {
+            "id": "us7000u8wl",
+            "magnitude": 5.8,
+            "place": "234 km WSW of Kavieng, Papua New Guinea",
+            "time": "2026-12-27T21:43:33.640Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl"
+          },
+          {
+            "id": "us7000u8wj",
+            "magnitude": 5.8,
+            "place": "211 km SE of Lorengau, Papua New Guinea",
+            "time": "2026-12-27T21:29:19.544Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
           },
           {
             "id": "us7000u7ci",
@@ -120,14 +136,6 @@
             "time": "2026-12-14T10:08:23.499Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y"
-          },
-          {
-            "id": "us7000u76p",
-            "magnitude": 5.6,
-            "place": "244 km N of Saipan, Northern Mariana Islands",
-            "time": "2026-12-18T22:28:12.078Z",
-            "depth_km": 112.6,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p"
           },
           {
             "id": "us7000u8pf",
@@ -210,20 +218,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb"
           },
           {
-            "id": "us7000u61t",
-            "magnitude": 5.4,
-            "place": "75 km ENE of Dingxi, China",
-            "time": "2026-12-13T21:13:20.863Z",
+            "id": "us7000u8wr",
+            "magnitude": 5.3,
+            "place": "43 km NW of Fry, Greece",
+            "time": "2026-12-27T22:04:06.382Z",
             "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
-          },
-          {
-            "id": "us7000u61d",
-            "magnitude": 5.4,
-            "place": "266 km ESE of Attu Station, Alaska",
-            "time": "2026-12-13T19:45:44.514Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d"
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
           },
           {
             "id": "us7000u8pv",
@@ -264,6 +264,14 @@
             "time": "2026-12-19T04:12:31.922Z",
             "depth_km": 35,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b"
+          },
+          {
+            "id": "us7000u76p",
+            "magnitude": 5.3,
+            "place": "240 km N of Saipan, Northern Mariana Islands",
+            "time": "2026-12-18T22:28:12.748Z",
+            "depth_km": 118.9,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p"
           },
           {
             "id": "us7000u6e1",
@@ -346,6 +354,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw"
           },
           {
+            "id": "us7000u8wk",
+            "magnitude": 5.1,
+            "place": "133 km SW of Merizo Village, Guam",
+            "time": "2026-12-27T21:40:07.858Z",
+            "depth_km": 35,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk"
+          },
+          {
             "id": "us7000u8ra",
             "magnitude": 5.1,
             "place": "115 km E of Sarangani, Philippines",
@@ -418,36 +434,12 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1"
           },
           {
-            "id": "us7000u639",
-            "magnitude": 5.1,
-            "place": "108 km WNW of Gizo, Solomon Islands",
-            "time": "2026-12-14T04:55:58.474Z",
-            "depth_km": 95.5,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639"
-          },
-          {
-            "id": "us7000u62m",
-            "magnitude": 5.1,
-            "place": "79 km ENE of Hihifo, Tonga",
-            "time": "2026-12-14T02:09:23.586Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m"
-          },
-          {
-            "id": "us7000u61z",
-            "magnitude": 5.1,
-            "place": "5 km NE of San Andrés Paxtlán, Mexico",
-            "time": "2026-12-13T22:09:50.130Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z"
-          },
-          {
-            "id": "us7000u616",
-            "magnitude": 5.1,
-            "place": "144 km ESE of Kimbe, Papua New Guinea",
-            "time": "2026-12-13T18:15:12.991Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616"
+            "id": "us7000u8wt",
+            "magnitude": 5,
+            "place": "31 km SW of Ashkāsham, Afghanistan",
+            "time": "2026-12-27T22:11:38.834Z",
+            "depth_km": 223.9,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt"
           },
           {
             "id": "us7000u8tj",
@@ -584,6 +576,22 @@
             "time": "2026-12-16T04:53:17.389Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6"
+          },
+          {
+            "id": "us7000u8ww",
+            "magnitude": 4.9,
+            "place": "31 km WNW of Fry, Greece",
+            "time": "2026-12-27T22:30:36.739Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww"
+          },
+          {
+            "id": "us7000u8wi",
+            "magnitude": 4.9,
+            "place": "36 km WNW of Fry, Greece",
+            "time": "2026-12-27T21:06:45.110Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wi"
           },
           {
             "id": "us7000u8tp",
@@ -770,14 +778,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f"
           },
           {
-            "id": "us7000u62v",
-            "magnitude": 4.9,
-            "place": "South Sandwich Islands region",
-            "time": "2026-12-14T03:07:57.988Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v"
-          },
-          {
             "id": "us7000u8ek",
             "magnitude": 4.8,
             "place": "17 km WSW of Orkney, South Africa",
@@ -858,6 +858,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m"
           },
           {
+            "id": "us7000u71h",
+            "magnitude": 4.8,
+            "place": "South Sandwich Islands region",
+            "time": "2026-12-17T18:57:19.148Z",
+            "depth_km": 94.5,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71h"
+          },
+          {
             "id": "us7000u6td",
             "magnitude": 4.8,
             "place": "94 km N of Ruteng, Indonesia",
@@ -928,6 +936,14 @@
             "time": "2026-12-14T08:56:37.070Z",
             "depth_km": 52.9,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r"
+          },
+          {
+            "id": "us7000u8wa",
+            "magnitude": 4.7,
+            "place": "Banda Sea",
+            "time": "2026-12-27T20:32:58.193Z",
+            "depth_km": 177.3,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wa"
           },
           {
             "id": "us7000u8tg",
@@ -1080,6 +1096,22 @@
             "time": "2026-12-15T02:19:59.892Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693"
+          },
+          {
+            "id": "us7000u8y8",
+            "magnitude": 4.6,
+            "place": "24 km WSW of Apongo, Peru",
+            "time": "2026-12-28T02:10:39.402Z",
+            "depth_km": 84.6,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8"
+          },
+          {
+            "id": "us7000u8y2",
+            "magnitude": 4.6,
+            "place": "Chagos Archipelago region",
+            "time": "2026-12-28T01:37:14.901Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y2"
           },
           {
             "id": "us7000u8qf",
@@ -1386,6 +1418,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82x"
           },
           {
+            "id": "us7000u86v",
+            "magnitude": 4.5,
+            "place": "260 km ESE of Attu Station, Alaska",
+            "time": "2026-12-23T13:01:43.140Z",
+            "depth_km": 15.2,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u86v"
+          },
+          {
             "id": "us7000u82k",
             "magnitude": 4.5,
             "place": "33 km NE of Okhotsk, Russia",
@@ -1640,18 +1680,10 @@
             "time": "2026-12-14T07:01:52.067Z",
             "depth_km": 142.7,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h"
-          },
-          {
-            "id": "us7000u61x",
-            "magnitude": 4.5,
-            "place": "22 km ENE of Bagacay, Philippines",
-            "time": "2026-12-13T22:03:36.327Z",
-            "depth_km": 77,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x"
           }
         ],
-        "count_total": 199,
-        "count_m55_plus": 14,
+        "count_total": 203,
+        "count_m55_plus": 15,
         "count_m60_plus": 1,
         "count_m70_plus": 1,
         "count_m80_plus": 0,
@@ -1666,23 +1698,125 @@
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
-        "retrieved": "2026-12-27T18:00:31.593Z"
+        "retrieved": "2026-12-28T06:03:05.011Z"
       },
-      "wildfire": null,
-      "storm": null,
-      "flood": null,
-      "volcanic": null
+      "wildfire": {
+        "events": [
+          {
+            "id": "EONET_27375",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "type": "WILDFIRE",
+            "time": "2026-12-19T11:11:00.000Z",
+            "coords": [
+              -93.792,
+              31.124
+            ],
+            "closed": null
+          },
+          {
+            "id": "EONET_27297",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "type": "WILDFIRE",
+            "time": "2026-12-15T16:30:00.000Z",
+            "coords": [
+              -93.94,
+              29.692
+            ],
+            "closed": null
+          },
+          {
+            "id": "EONET_27298",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "type": "WILDFIRE",
+            "time": "2026-12-15T13:49:00.000Z",
+            "coords": [
+              -95.566,
+              28.914
+            ],
+            "closed": null
+          },
+          {
+            "id": "EONET_27299",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "type": "WILDFIRE",
+            "time": "2026-12-15T13:49:00.000Z",
+            "coords": [
+              -95.823,
+              28.761
+            ],
+            "closed": null
+          },
+          {
+            "id": "EONET_27300",
+            "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+            "type": "WILDFIRE",
+            "time": "2026-12-15T13:48:00.000Z",
+            "coords": [
+              -95.271,
+              29.098
+            ],
+            "closed": null
+          },
+          {
+            "id": "EONET_27421",
+            "title": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+            "type": "WILDFIRE",
+            "time": "2026-12-15T10:30:00.000Z",
+            "coords": [
+              -106.524,
+              38.002
+            ],
+            "closed": null
+          },
+          {
+            "id": "EONET_27422",
+            "title": "Prescribed Fire RX - Spruce Stewardship Sub 1, Saguache, Colorado",
+            "type": "WILDFIRE",
+            "time": "2026-12-14T12:10:00.000Z",
+            "coords": [
+              -106.372,
+              38.032
+            ],
+            "closed": null
+          }
+        ],
+        "count": 7
+      },
+      "storm": {
+        "events": [
+          {
+            "id": "EONET_27376",
+            "title": "Tropical Cyclone 08P",
+            "type": "STORM",
+            "time": "2026-12-22T06:00:00.000Z",
+            "coords": [
+              -147,
+              -10.3
+            ],
+            "closed": null
+          }
+        ],
+        "count": 1
+      },
+      "flood": {
+        "events": [],
+        "count": 0
+      },
+      "volcanic": {
+        "events": [],
+        "count": 0
+      }
     },
     "atlas": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-27T18:07:16.323Z",
+        "generatedAt": "2026-12-28T06:59:23.354Z",
         "sourcesResolved": 3,
         "sourcesTotal": 6
       },
       "layers": {
         "seismic": {
-          "count": 18,
+          "count": 17,
           "maxMagnitude": 7.4,
           "events": [
             {
@@ -1905,19 +2039,6 @@
               ],
               "tsunami": true,
               "significance": 691
-            },
-            {
-              "id": "aka2026xnvqjt",
-              "magnitude": 4,
-              "place": "10 km WSW of Point MacKenzie, Alaska",
-              "time": "2026-11-28T06:11:42.401Z",
-              "coordinates": [
-                -150.163,
-                61.333,
-                39.5
-              ],
-              "tsunami": true,
-              "significance": 656
             }
           ]
         },
@@ -2540,55 +2661,55 @@
               "name": "Arctic",
               "lat": 80,
               "lon": 0,
-              "temperature_2m": -8,
-              "surface_pressure": 991.7,
-              "wind_speed_10m": 8.01,
-              "relative_humidity_2m": 92
+              "temperature_2m": -13.3,
+              "surface_pressure": 993.4,
+              "wind_speed_10m": 10.7,
+              "relative_humidity_2m": 90
             },
             {
               "name": "North Atlantic",
               "lat": 50,
               "lon": -30,
-              "temperature_2m": 10.4,
-              "surface_pressure": 1031.5,
-              "wind_speed_10m": 4.41,
-              "relative_humidity_2m": 93
+              "temperature_2m": 11.1,
+              "surface_pressure": 1030.4,
+              "wind_speed_10m": 11.29,
+              "relative_humidity_2m": 91
             },
             {
               "name": "Tropics West",
               "lat": 5,
               "lon": -60,
-              "temperature_2m": 26.6,
-              "surface_pressure": 913.3,
-              "wind_speed_10m": 2.4,
-              "relative_humidity_2m": 53
+              "temperature_2m": 20.3,
+              "surface_pressure": 911.7,
+              "wind_speed_10m": 2.75,
+              "relative_humidity_2m": 95
             },
             {
               "name": "Tropics East",
               "lat": 5,
               "lon": 100,
-              "temperature_2m": 26.9,
-              "surface_pressure": 1013.9,
-              "wind_speed_10m": 1.5,
-              "relative_humidity_2m": 83
+              "temperature_2m": 29.1,
+              "surface_pressure": 1011.5,
+              "wind_speed_10m": 0.93,
+              "relative_humidity_2m": 71
             },
             {
               "name": "Southern Ocean",
               "lat": -55,
               "lon": 0,
-              "temperature_2m": 0.1,
-              "surface_pressure": 1001.9,
-              "wind_speed_10m": 3.77,
-              "relative_humidity_2m": 96
+              "temperature_2m": -0.3,
+              "surface_pressure": 1001.2,
+              "wind_speed_10m": 5.81,
+              "relative_humidity_2m": 97
             },
             {
               "name": "Antarctic",
               "lat": -80,
               "lon": 0,
-              "temperature_2m": -18,
-              "surface_pressure": 733.5,
-              "wind_speed_10m": 4.72,
-              "relative_humidity_2m": 73
+              "temperature_2m": -20.8,
+              "surface_pressure": 734.3,
+              "wind_speed_10m": 6.4,
+              "relative_humidity_2m": 67
             }
           ]
         },
@@ -2606,7 +2727,7 @@
     "root": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2026-12-27T18:13:44.498Z"
+        "generatedAt": "2026-12-28T07:22:22.670Z"
       },
       "health": {
         "score": 87,
