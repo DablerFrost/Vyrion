@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2027-01-01T07:44:27.569Z",
+    "generatedAt": "2027-01-01T20:33:37.934Z",
     "layersLoaded": 3,
     "layersTotal": 4,
     "layerStatus": {
@@ -13,9 +13,9 @@
   },
   "synthesis": {
     "hazardSummary": {
-      "totalEvents": 36,
+      "totalEvents": 35,
       "categories": {
-        "Wildfires": 16,
+        "Wildfires": 15,
         "Sea and Lake Ice": 12,
         "Volcanoes": 1
       },
@@ -24,9 +24,9 @@
     },
     "atmosphericSummary": {
       "referencePointCount": 6,
-      "avgTemperature_2m": 3.75,
-      "minTemperature_2m": -18.2,
-      "maxTemperature_2m": 27.9
+      "avgTemperature_2m": 4.3,
+      "minTemperature_2m": -18.1,
+      "maxTemperature_2m": 26.5
     },
     "planetaryHealth": {
       "conscienceAvailable": false,
@@ -40,30 +40,22 @@
     },
     "shield": {
       "meta": {
-        "generated": "2027-01-01T06:37:19.671Z",
+        "generated": "2027-01-01T19:51:53.840Z",
         "generated_date": "2027-01-01",
         "script_version": "1.1",
         "window_days": 14,
         "window_start": "2026-12-18",
         "window_end": "2027-01-01",
-        "runtime_ms": 166,
+        "runtime_ms": 3308,
         "seismic_live": true,
         "eonet_live": true
       },
       "threat": {
-        "level": "ELEVATED",
-        "score": 9.85
+        "level": "WATCH",
+        "score": 5.85
       },
       "seismic": {
         "events": [
-          {
-            "id": "us7000u727",
-            "magnitude": 7.1,
-            "place": "East of Hokkaido, Japan",
-            "time": "2026-12-18T12:54:45.853Z",
-            "depth_km": 79.7,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
-          },
           {
             "id": "us7000u9hv",
             "magnitude": 6,
@@ -79,14 +71,6 @@
             "time": "2026-12-30T13:08:41.538Z",
             "depth_km": 186.9,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
-          },
-          {
-            "id": "us7000u6yx",
-            "magnitude": 5.9,
-            "place": "76 km SSW of Ende, Indonesia",
-            "time": "2026-12-18T07:06:48.168Z",
-            "depth_km": 104.5,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
           },
           {
             "id": "us7000u8wj",
@@ -167,14 +151,6 @@
             "time": "2026-12-19T04:56:46.701Z",
             "depth_km": 35,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e"
-          },
-          {
-            "id": "us7000u75e",
-            "magnitude": 5.5,
-            "place": "central Mid-Atlantic Ridge",
-            "time": "2026-12-18T19:42:55.695Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e"
           },
           {
             "id": "us7000u9f6",
@@ -313,6 +289,14 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6"
           },
           {
+            "id": "us7000u9qg",
+            "magnitude": 5.1,
+            "place": "Macquarie Island region",
+            "time": "2027-01-01T06:44:49.406Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg"
+          },
+          {
             "id": "us7000u9kz",
             "magnitude": 5.1,
             "place": "248 km ESE of Biak, Indonesia",
@@ -423,6 +407,14 @@
             "time": "2026-12-18T22:38:17.823Z",
             "depth_km": 202.8,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t"
+          },
+          {
+            "id": "us7000u9qi",
+            "magnitude": 5,
+            "place": "southeast of the Loyalty Islands",
+            "time": "2027-01-01T06:54:15.215Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi"
           },
           {
             "id": "us7000u9an",
@@ -737,22 +729,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a"
           },
           {
-            "id": "us7000u72g",
-            "magnitude": 4.9,
-            "place": "100 km SSE of Lorengau, Papua New Guinea",
-            "time": "2026-12-18T13:23:51.558Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g"
-          },
-          {
-            "id": "us7000u71l",
-            "magnitude": 4.9,
-            "place": "180 km S of Lata, Solomon Islands",
-            "time": "2026-12-18T08:57:58.713Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l"
-          },
-          {
             "id": "us7000u9p8",
             "magnitude": 4.8,
             "place": "92 km SSE of Lakatoro, Vanuatu",
@@ -833,14 +809,6 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg"
           },
           {
-            "id": "us7000u71r",
-            "magnitude": 4.8,
-            "place": "296 km S of Sigatoka, Fiji",
-            "time": "2026-12-18T10:13:23.622Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r"
-          },
-          {
             "id": "us7000u9l8",
             "magnitude": 4.7,
             "place": "73 km SW of Lixoúri, Greece",
@@ -855,6 +823,14 @@
             "time": "2026-12-31T06:44:19.787Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0"
+          },
+          {
+            "id": "us7000u9rj",
+            "magnitude": 4.7,
+            "place": "178 km SE of Gizo, Solomon Islands",
+            "time": "2026-12-30T16:48:36.025Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rj"
           },
           {
             "id": "us7000u93a",
@@ -983,6 +959,14 @@
             "time": "2026-12-19T20:53:19.061Z",
             "depth_km": 62,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi"
+          },
+          {
+            "id": "us7000u9qy",
+            "magnitude": 4.6,
+            "place": "257 km WNW of Houma, Tonga",
+            "time": "2027-01-01T08:21:52.777Z",
+            "depth_km": 483.2,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy"
           },
           {
             "id": "us7000u9jb",
@@ -1193,12 +1177,20 @@
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j"
           },
           {
-            "id": "us7000u6yw",
-            "magnitude": 4.6,
+            "id": "us7000u9si",
+            "magnitude": 4.5,
             "place": "south of the Fiji Islands",
-            "time": "2026-12-18T06:52:10.377Z",
-            "depth_km": 523.5,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw"
+            "time": "2027-01-01T17:39:09.120Z",
+            "depth_km": 543.1,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9si"
+          },
+          {
+            "id": "us7000u9qv",
+            "magnitude": 4.5,
+            "place": "297 km ESE of Katobu, Indonesia",
+            "time": "2027-01-01T07:57:01.222Z",
+            "depth_km": 9.7,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv"
           },
           {
             "id": "us7000u9hu",
@@ -1215,6 +1207,14 @@
             "time": "2026-12-30T20:41:46.170Z",
             "depth_km": 72.8,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb"
+          },
+          {
+            "id": "us7000u9rh",
+            "magnitude": 4.5,
+            "place": "West Chile Rise",
+            "time": "2026-12-30T09:09:54.030Z",
+            "depth_km": 10,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rh"
           },
           {
             "id": "us7000u984",
@@ -1503,57 +1503,25 @@
             "time": "2026-12-18T22:05:27.314Z",
             "depth_km": 10,
             "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a"
-          },
-          {
-            "id": "us7000u74t",
-            "magnitude": 4.5,
-            "place": "123 km WSW of Gorontalo, Indonesia",
-            "time": "2026-12-18T18:03:22.303Z",
-            "depth_km": 193.3,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t"
-          },
-          {
-            "id": "us7000u72r",
-            "magnitude": 4.5,
-            "place": "90 km WNW of San Antonio de los Cobres, Argentina",
-            "time": "2026-12-18T14:24:18.411Z",
-            "depth_km": 179.3,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r"
-          },
-          {
-            "id": "us7000u72q",
-            "magnitude": 4.5,
-            "place": "11 km SW of Ha, Bhutan",
-            "time": "2026-12-18T14:20:33.848Z",
-            "depth_km": 10,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q"
-          },
-          {
-            "id": "us7000u71v",
-            "magnitude": 4.5,
-            "place": "48 km SE of San Pedro de Atacama, Chile",
-            "time": "2026-12-18T10:29:22.052Z",
-            "depth_km": 119.6,
-            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v"
           }
         ],
-        "count_total": 185,
-        "count_m55_plus": 15,
-        "count_m60_plus": 3,
-        "count_m70_plus": 1,
+        "count_total": 181,
+        "count_m55_plus": 12,
+        "count_m60_plus": 2,
+        "count_m70_plus": 0,
         "count_m80_plus": 0,
         "largest": {
-          "id": "us7000u727",
-          "magnitude": 7.1,
-          "place": "East of Hokkaido, Japan",
-          "time": "2026-12-18T12:54:45.853Z",
-          "depth_km": 79.7,
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+          "id": "us7000u9hv",
+          "magnitude": 6,
+          "place": "144 km S of Boyolangu, Indonesia",
+          "time": "2026-12-31T02:17:00.127Z",
+          "depth_km": 67,
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
         },
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
-        "retrieved": "2027-01-01T06:37:19.617Z"
+        "retrieved": "2027-01-01T19:51:50.672Z"
       },
       "wildfire": {
         "events": [
@@ -1587,7 +1555,7 @@
     "atlas": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2027-01-01T07:17:26.168Z",
+        "generatedAt": "2027-01-01T20:01:12.677Z",
         "sourcesResolved": 3,
         "sourcesTotal": 6
       },
@@ -1690,9 +1658,9 @@
           ]
         },
         "hazards": {
-          "totalActive": 29,
+          "totalActive": 28,
           "byCategory": {
-            "Wildfires": 16,
+            "Wildfires": 15,
             "Sea and Lake Ice": 12,
             "Volcanoes": 1
           },
@@ -2258,26 +2226,6 @@
                   37.0913
                 ]
               }
-            },
-            {
-              "id": "EONET_26866",
-              "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
-              "categories": [
-                "Wildfires"
-              ],
-              "sources": [
-                "IRWIN"
-              ],
-              "geometry": {
-                "magnitudeValue": 620,
-                "magnitudeUnit": "acres",
-                "date": "2026-12-02T08:15:00Z",
-                "type": "Point",
-                "coordinates": [
-                  -86.753737,
-                  31.0263
-                ]
-              }
             }
           ]
         },
@@ -2287,54 +2235,54 @@
               "name": "Arctic",
               "lat": 80,
               "lon": 0,
-              "temperature_2m": -18.2,
-              "surface_pressure": 1013.4,
-              "wind_speed_10m": 6,
-              "relative_humidity_2m": 85
+              "temperature_2m": -17.7,
+              "surface_pressure": 1013.9,
+              "wind_speed_10m": 10.53,
+              "relative_humidity_2m": 72
             },
             {
               "name": "North Atlantic",
               "lat": 50,
               "lon": -30,
-              "temperature_2m": 11,
-              "surface_pressure": 1009.7,
-              "wind_speed_10m": 10.87,
-              "relative_humidity_2m": 94
+              "temperature_2m": 9.1,
+              "surface_pressure": 1013.9,
+              "wind_speed_10m": 8.26,
+              "relative_humidity_2m": 86
             },
             {
               "name": "Tropics West",
               "lat": 5,
               "lon": -60,
-              "temperature_2m": 19.9,
-              "surface_pressure": 912.9,
-              "wind_speed_10m": 2.15,
-              "relative_humidity_2m": 97
+              "temperature_2m": 25.8,
+              "surface_pressure": 911.8,
+              "wind_speed_10m": 2.42,
+              "relative_humidity_2m": 70
             },
             {
               "name": "Tropics East",
               "lat": 5,
               "lon": 100,
-              "temperature_2m": 27.9,
-              "surface_pressure": 1009.8,
-              "wind_speed_10m": 3.04,
-              "relative_humidity_2m": 82
+              "temperature_2m": 26.5,
+              "surface_pressure": 1011.5,
+              "wind_speed_10m": 2.04,
+              "relative_humidity_2m": 84
             },
             {
               "name": "Southern Ocean",
               "lat": -55,
               "lon": 0,
-              "temperature_2m": -0.1,
-              "surface_pressure": 986.9,
-              "wind_speed_10m": 4.44,
-              "relative_humidity_2m": 95
+              "temperature_2m": 0.2,
+              "surface_pressure": 995.4,
+              "wind_speed_10m": 9.9,
+              "relative_humidity_2m": 87
             },
             {
               "name": "Antarctic",
               "lat": -80,
               "lon": 0,
-              "temperature_2m": -18,
-              "surface_pressure": 731.9,
-              "wind_speed_10m": 7.92,
+              "temperature_2m": -18.1,
+              "surface_pressure": 731,
+              "wind_speed_10m": 7.07,
               "relative_humidity_2m": 66
             }
           ]
@@ -2353,7 +2301,7 @@
     "root": {
       "meta": {
         "version": "1.0.0",
-        "generatedAt": "2027-01-01T07:37:49.296Z"
+        "generatedAt": "2027-01-01T20:29:26.574Z"
       },
       "health": {
         "score": 87,
